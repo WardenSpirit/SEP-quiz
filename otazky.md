@@ -2037,6 +2037,12 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 *Slide 40 · doplněno: slide uvádí jen název*
 
+**8.21** Co je Core test (CT) v testování IB (internetové bankovnictví)?
+- A) Test jádra aplikace, tedy spodních vrstev kódu bez uživatelského rozhraní
+- B) Kolo po regresních testech, které ověřuje hlavní scénáře i neměněných funkcí ✅
+
+*Slide 13 · doplněno: slide uvádí jen pořadí testovacích kol a jejich rozsah*
+
 ---
 
 ## 09 Rozvoj a údržba systémů
