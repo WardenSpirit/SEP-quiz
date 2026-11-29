@@ -1671,18 +1671,6 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 Soubor: `přednášky/09_Maintenance.pdf`
 
-**9.1** Co je adaptivní údržba (ISO/IEC 14764)?
-- A) Oprava chyb a problémů nalezených po nasazení
-- B) Udržení použitelnosti SW v měnícím se prostředí ✅
-
-*Slide 4*
-
-**9.2** Čím se liší preventivní a perfektivní údržba (ISO/IEC 14764)?
-- A) Preventivní detekuje a opravuje latentní chyby dřív, než se projeví; perfektivní zlepšuje výkonnost nebo udržovatelnost ✅
-- B) Preventivní zlepšuje výkonnost nebo udržovatelnost, perfektivní detekuje latentní chyby
-
-*Slide 4*
-
 **9.3** Graf růstu počtu řádků kódu jednoho systému (2003–2017) ukazuje, že po prvních letech iniciálního vývoje kód dál roste. Co z toho plyne pro životní cyklus SW?
 - A) Většina života SW probíhá v iniciálním vývoji, růst po dodání je dokončování zadání
 - B) Většina života SW probíhá v údržbě a rozvoji, ne v iniciálním vývoji ✅
@@ -1745,18 +1733,18 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 **9.13** Co dělá podpora L1 (first-line support)?
 - A) Je styčným bodem mezi uživateli a techniky: radí uživatelům a přijímá hlášení o chybách ✅
-- B) Řeší základní incidenty (zpravidla restartem komponenty) a aktivně monitoruje systém
+- B) Jako první zasahuje u incidentů: restartuje komponenty a aktivně monitoruje systém
 
 *Slide 25*
 
 **9.14** Kdo tvoří podporu L3 (third-line support)?
-- A) Administrátoři, kteří restartují komponenty a řeší základní incidenty
+- A) Nejzkušenější provozní administrátoři zákazníka, kteří systém dlouhodobě monitorují
 - B) Experti s detailní znalostí systému, zpravidla vývojáři, kteří se podíleli na jeho tvorbě ✅
 
 *Slide 25*
 
 **9.15** Co typicky dělá podpora L2 (second-line support)?
-- A) Experti s detailní znalostí systému, zpravidla původní vývojáři, řeší nejtěžší incidenty
+- A) Vývojáři opravují v kódu chyby (zpravidla novým buildem), které první linie nevyřeší radou
 - B) Technici řeší základní incidenty (zpravidla restartem komponenty) a aktivně monitorují systém ✅
 
 *Slide 25*
@@ -1764,12 +1752,6 @@ Soubor: `přednášky/09_Maintenance.pdf`
 **9.16** Kolik lidí je minimálně potřeba pro podporu 24/7 (on-site)?
 - A) Čtyři lidé (při 42hodinovém pracovním týdnu) ✅
 - B) Dva lidé, kteří se střídají po 12 hodinách
-
-*Slide 26*
-
-**9.17** Čím se liší on-site a on-call podpora?
-- A) On-call jsou pracovníci dedikovaní u zákazníka, typicky L1 (first-line support) hotline; on-site se drží z domova a je levnější
-- B) On-site jsou pracovníci dedikovaní u zákazníka, typicky L1 (first-line support) hotline; on-call je dostupný na telefonu a je výrazně levnější ✅
 
 *Slide 26*
 
@@ -1787,7 +1769,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 **9.21** Co je reakční doba?
 - A) Doba (v rámci pokrytí podporou) od nahlášení problému do předání první informace o stavu řešení ✅
-- B) Doba v rámci pokrytí podporou od nahlášení problému až do jeho úplného vyřešení a uzavření
+- B) Doba (v kalendářním čase) od nahlášení problému do předání první informace o stavu řešení
 
 *Slide 32*
 
@@ -1798,7 +1780,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 33*
 
 **9.23** Co je údržba?
-- A) Krátké období po dodání, kdy dodavatel opravuje chyby zdarma v rámci záruky
+- A) Schopnost dlouhodobě udržet systém v chodu a opravovat jeho chyby beze změn jeho funkcí
 - B) Schopnost dlouhodobě udržet systém v chodu, opravovat jeho chyby a dál ho rozvíjet ✅
 
 *Slide 34*
@@ -1808,12 +1790,6 @@ Soubor: `přednášky/09_Maintenance.pdf`
 - B) Service Level Agreement (dohoda o úrovni služeb, např. dostupnost a doby reakce) ✅
 
 *Slide 27*
-
-**9.25** Co je korektivní údržba (ISO/IEC 14764)?
-- A) Zlepšení výkonnosti nebo udržovatelnosti systému (např. refaktoring)
-- B) Oprava nalezených chyb a problémů (např. chyba nahlášená v provozu) ✅
-
-*Slide 4*
 
 **9.26** Co je rámcová smlouva mezi dodavatelem a zákazníkem po dodání systému?
 - A) Smlouva definující záruku na dodaný systém (např. dobu záruky, bezplatné opravy vad a nároky při neodstranění vady)
@@ -1826,6 +1802,24 @@ Soubor: `přednášky/09_Maintenance.pdf`
 - B) Podle závažnosti jeho dopadu na provoz ✅
 
 *Slide 27*
+
+**9.28** Do které kategorie údržby podle ISO/IEC 14764 patří oprava latentní chyby odhalené dřív, než se projevila?
+- A) Do korektivní údržby
+- B) Do preventivní údržby ✅
+
+*Slide 4*
+
+**9.29** Do které kategorie údržby podle ISO/IEC 14764 patří úprava, která zrychlí systém nebo zlepší jeho udržovatelnost, aniž opravuje chybu?
+- A) Do perfektivní údržby ✅
+- B) Do preventivní údržby
+
+*Slide 4*
+
+**9.30** Pro kterou úroveň technické podpory je typická dedikovaná on-site podpora?
+- A) Pro L3 (third-line support)
+- B) Pro L1 (first-line support) ✅
+
+*Slide 26*
 
 ---
 
