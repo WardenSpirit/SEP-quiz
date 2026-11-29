@@ -1843,6 +1843,72 @@ Soubor: `přednášky/06_Testing.pdf`
 
 *Slide 22*
 
+**6.49** Co je QA (Quality Assurance), tedy zajišťování kvality?
+- A) Činnosti, které prokazují, že produkt splní požadovanou kvalitu; patří k nim testování ✅
+- B) Závazek dodavatele, že po dobu záruky bezplatně opraví vady; patří k němu hotline
+
+*Slide 4 · doplněno: slide uvádí jen „zajišťování / prokazování kvality“*
+
+**6.50** Co je unit test?
+- A) Test jedné dodávané jednotky, např. modulu i s jeho napojením na okolní systémy
+- B) Test nejmenší samostatné části kódu, např. metody, odděleně od zbytku systému ✅
+
+*Slide 8 · doplněno: slide unit testy jen uvádí ve schématu*
+
+**6.51** Co ověřuje integrační test?
+- A) Že spolu komponenty nebo systémy správně komunikují přes svá rozhraní ✅
+- B) Že se po sloučení změn do hlavní větve aplikace bez chyb zkompiluje
+
+*Slide 20 · doplněno: slide integrační testy jen zmiňuje*
+
+**6.52** Co je systémový test?
+- A) Ověření, že operační systém a infrastruktura pod aplikací fungují správně
+- B) Ověření funkčnosti programu jako celku, případně i jeho vazeb na okolí ✅
+
+*Slide 20*
+
+**6.53** Co je penetrační test?
+- A) Ověření odolnosti systému proti narušení hackerským útokem ✅
+- B) Ověření, do jaké hloubky testy pronikly do vnitřních větví kódu
+
+*Slide 22*
+
+**6.54** Co je white box testování?
+- A) Testování, při kterém zadavatel vidí do jeho průběhu i dílčích výsledků
+- B) Testování se znalostí toho, jak je testovaný software implementován ✅
+
+*Slide 25*
+
+**6.55** Co vyjadřuje pokrytí příkazů?
+- A) Jaký podíl příkazů ve zdrojovém kódu testy alespoň jednou provedly ✅
+- B) Jaký podíl příkazů, které může uživatel aplikaci zadat, testy zkusily
+
+*Slide 30 · doplněno: slide pojem nedefinuje*
+
+**6.56** Co znamená 100% pokrytí rozhodování?
+- A) Testy prošly všemi kombinacemi dílčích podmínek v rozhodovacích místech kódu
+- B) Testy prošly všemi možnými výsledky rozhodovacích míst v kódu ✅
+
+*Slide 30 · doplněno: slide popisuje jen ověření všech možností v místech rozhodování*
+
+**6.57** Co je třída ekvivalence?
+- A) Skupina vstupních hodnot, u nichž se čeká stejné zpracování i stejný výsledek ✅
+- B) Skupina testovacích případů, které ověřují stejnou funkci a lze je zaměnit
+
+*Slide 26*
+
+**6.58** Co obsahuje rozhodovací tabulka při testování?
+- A) Varianty technického řešení a bodovaná kritéria, podle kterých se vybírá
+- B) Kombinace vstupních podmínek a ke každé výsledek, který má nastat ✅
+
+*Slide 28*
+
+**6.59** Co je průzkumné (exploratory) testování?
+- A) Neformální testy, které se navrhují a vyhodnocují dynamicky během testování ✅
+- B) Úvodní testy před projektem, které zkoumají zadání a hledají v něm nejasnosti
+
+*Slide 31*
+
 ---
 
 ## 08 Jak efektivně testovat internetové bankovnictví
