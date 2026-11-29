@@ -1286,7 +1286,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 7*
 
 **6.5** Jaký je cíl statického testování?
-- A) Změřit výkon aplikace při zátěži ještě před dokončením implementace
+- A) Ověřit, že testovací prostředí a testovací data zůstávají po celou dobu testů neměnná
 - B) Brzy odhalit problémy v každé fázi SW cyklu, a tím zabránit zdražení a prodloužení dodávky ✅
 
 *Slide 7*
@@ -1305,12 +1305,12 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.8** Co je testovací případ (test case)?
 - A) Množina podmínek, za nichž tester určí, zda systém funguje; vstupní podmínky a kroky akce/reakce ✅
-- B) Dokument s harmonogramem testování, rozdělením odpovědností v týmu a použitými nástroji
+- B) Stručný popis oblasti, která se bude testovat; co se má ověřit, bez kroků a očekávaných reakcí
 
 *Slide 10*
 
 **6.9** Co je testovací prostředí?
-- A) Produkční prostředí používané mimo provozní dobu pro ověření nové verze
+- A) Neprodukční prostředí s přesnou kopií produkce a reálnými daty
 - B) Neprodukční prostředí, na kterém běží vývojová verze aplikace ✅
 
 *Slide 10*
@@ -1322,7 +1322,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 11 · doplněno: slide jen klade otázku*
 
 **6.11** Co v testovacím procesu vyžaduje iterativní vývoj?
-- A) Jedno dlouhé testovací kolo po poslední iteraci, v němž se otestuje celý systém
+- A) Nový testovací plán v každém cyklu, aby se pokaždé znovu stanovily cíle a nástroje testování
 - B) Množství regresních testů v každém cyklu, aby se opakovaně ověřily dříve hotové funkce ✅
 
 *Slide 13*
@@ -1347,7 +1347,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.15** Které testy patří mezi funkční?
 - A) Systémové, akceptační a regresní ✅
-- B) Výkonové, zátěžové a penetrační
+- B) Systémové, akceptační a testy použitelnosti
 
 *Slide 19*
 
@@ -1364,22 +1364,10 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 20*
 
 **6.18** Co ověřuje regresní test?
-- A) Že zadavatel potvrdí, že systém funguje tak, jak si ho představoval
+- A) Že nahlášená chyba je po opravě skutečně pryč v místě, kde se projevila
 - B) Že části systému, které měly zůstat nedotčeny, zůstaly nedotčeny ✅
 
 *Slide 21*
-
-**6.19** Co ověřuje výkonový (performance) test?
-- A) Že výpočty netrvají déle, než se požaduje, že systém obslouží stanovený počet uživatelů a zátěž se správně rozloží ✅
-- B) Že systém odolá vyčerpání paměti či disku, zvládne víc uživatelů, než je povoleno, a správně ošetří chybové stavy
-
-*Slide 22*
-
-**6.20** Co ověřuje zátěžový (stress) test?
-- A) Robustnost: odolnost vůči vyčerpání zdrojů a pádu částí, zvládnutí většího než povoleného počtu uživatelů a error handling ✅
-- B) Že systém v běžném provozu obslouží stanovený počet uživatelů v požadované době a zátěž se správně rozloží
-
-*Slide 22*
 
 **6.21** Jak se provádějí výkonové testy?
 - A) Výhradně automatickými nástroji, např. JMeter, dieseltest nebo qaload ✅
@@ -1388,8 +1376,8 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 22*
 
 **6.22** Registr vozidel (2012) byl vyvinut, otestován a nasazen, ale po ranním náběhu uživatelů se zpomalil a nakonec zastavil. Jaký typ testů pravděpodobně chyběl?
-- A) Penetrační testy, které ověřují odolnost systému proti útoku zvenčí
-- B) Výkonové a zátěžové testy s reálným počtem současných uživatelů ✅
+- A) Jednouživatelské testy rychlosti, které najdou pomalá místa v kódu aplikace
+- B) Testy s reálným počtem současných uživatelů, které odhalí limity systému ✅
 
 *Slide 23 · doplněno: slide jen klade otázku „Co se stalo?“*
 
@@ -1400,7 +1388,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 25*
 
 **6.24** Co platí pro black box testování?
-- A) Testuje se se znalostí implementace; důkladnost se měří strukturálním pokrytím kódu
+- A) Testuje se proti rozhraní bez znalosti implementace; důkladnost se měří strukturálním pokrytím kódu
 - B) Testuje se proti rozhraní bez znalosti implementace; testy vycházejí z požadavků a jsou robustnější ✅
 
 *Slide 25*
@@ -1532,10 +1520,22 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 20 · doplněno: zkratka SIT je na slidu 13 přednášky 08*
 
 **6.46** Co je testovací plán (test plan)?
-- A) Soubor testovacích případů s kroky a očekávanými výsledky (akce/reakce) a vstupními daty
+- A) Dokument s rozpisem exekuce testů: které testovací případy kdo a kdy spustí a jak jednotlivé běhy dopadly
 - B) Dokument s cíli a přístupem k testování: nástroje, techniky, prostředí, co testovat a co ne, harmonogram a role ✅
 
 *Slide 10*
+
+**6.47** Kterým testem se ověřuje, že se zátěž správně rozloží mezi servery?
+- A) Výkonovým (performance) testem ✅
+- B) Zátěžovým (stress) testem
+
+*Slide 22*
+
+**6.48** Kterým testem se ověřuje, jak systém ošetří chybové stavy (error handling)?
+- A) Výkonovým (performance) testem
+- B) Zátěžovým (stress) testem ✅
+
+*Slide 22*
 
 ---
 
