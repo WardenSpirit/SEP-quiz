@@ -439,6 +439,60 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 7 · doplněno: slide uvádí jen název*
 
+**2.32** Co je COCOMO?
+- A) Parametrický model, který z počtu řádků kódu počítá pracnost, dobu vývoje a počet lidí ✅
+- B) Expertní metoda, při které tým o ceně opakovaně hlasuje, dokud se na ní neshodne
+
+*Slide 15 · doplněno: slide uvádí jen vzorce*
+
+**2.33** Co v modelu COCOMO (Constructive Cost Model) znamená typ projektu organic?
+- A) Projekt, jehož rozsah během vývoje postupně narůstá podle nových požadavků
+- B) Menší projekt zkušeného týmu ve známém prostředí s volnějšími požadavky ✅
+
+*Slide 15 · doplněno: slide uvádí jen název typu a koeficienty*
+
+**2.34** Co v modelu COCOMO (Constructive Cost Model) znamená typ projektu semi-detached?
+- A) Mezistupeň mezi typy organic a embedded velikostí týmu i přísností omezení ✅
+- B) Projekt, jehož část týmu pracuje odděleně od zbytku, například u zákazníka
+
+*Slide 15 · doplněno: slide uvádí jen název typu a koeficienty*
+
+**2.35** Co v modelu COCOMO (Constructive Cost Model) znamená typ projektu embedded?
+- A) Projekt vestavěný do většího programu, jehož plánem a rozpočtem se řídí
+- B) Projekt svázaný přísnými omezeními hardwaru, softwaru, předpisů a provozu ✅
+
+*Slide 15 · doplněno: slide uvádí jen název typu a koeficienty*
+
+**2.36** Co jsou funkční body?
+- A) Míra velikosti software podle funkcí poskytovaných uživateli, nezávislá na technologii ✅
+- B) Míra velikosti software podle počtu funkcí a metod naprogramovaných ve zdrojovém kódu
+
+*Slide 15 · doplněno: slide uvádí jen název*
+
+**2.37** Co popisuje Putnamův model?
+- A) Rozdělení projektů do tří typů podle omezení, z nichž každý má vlastní koeficienty
+- B) Vztah velikosti systému k pracnosti, produktivitě týmu a době vývoje v jedné rovnici ✅
+
+*Slide 15 · doplněno: slide uvádí jen vzorec*
+
+**2.38** Co je závazná pracnost?
+- A) Pracnost, ke které se dodavatel zavázal a za jejíž překročení nese odpovědnost ✅
+- B) Pracnost, kterou zákazník podle smlouvy zaplatí bez ohledu na odpracovaný čas
+
+*Slide 13 · doplněno: slide uvádí jen pojem*
+
+**2.39** K čemu slouží RFQ?
+- A) K poptání orientační ceny ve chvíli, kdy zadavatel teprve zjišťuje, co by chtěl
+- B) K poptání cenové nabídky na plnění, které už má zadavatel přesně specifikované ✅
+
+*Slide 6 · doplněno: slidy RFQ neuvádějí*
+
+**2.40** Co je application management outsourcing?
+- A) Převzetí podpory a správy aplikace zákazníka externím dodavatelem ✅
+- B) Pronájem vývojářů aplikací, jejichž práci po dobu zakázky řídí zákazník
+
+*Slide 7 · doplněno: slide uvádí jen „aplikační podpora / převzetí“*
+
 ---
 
 ## 03 Requirements Engineering
