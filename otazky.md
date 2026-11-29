@@ -2601,6 +2601,30 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 *Slide 39 · doplněno: slide uvádí jen název „revision number“ mezi prostředky kontroly verzí*
 
+**11.31** Co popisuje metodická dokumentace?
+- A) Obecný způsob tvorby software, tedy praktiky a postupy společné pro projekty ✅
+- B) Metody tříd a postupy v kódu konkrétního produktu, které využívají vývojáři
+
+*Slides 5–6*
+
+**11.32** Co popisuje produktová dokumentace?
+- A) Hotové produkty třetích stran, které projekt používá, a podmínky jejich licencí
+- B) Vyvíjený softwarový produkt pro potřeby uživatelů, správců a jeho údržby ✅
+
+*Slides 5, 10*
+
+**11.33** Co je tag ve verzovacím systému?
+- A) Pojmenované označení konkrétní revize, např. verze vydané zákazníkovi ✅
+- B) Štítek commitu s číslem požadavku, např. pro dohledání souvisejících změn
+
+*Slide 39 · doplněno: slide uvádí jen název*
+
+**11.34** Co je branch ve verzovacím systému?
+- A) Samostatná kopie repozitáře na jiném serveru, kterou spravuje jiný tým
+- B) Samostatná linie změn v repozitáři, kterou lze vyvíjet nezávisle na ostatních ✅
+
+*Slide 39 · doplněno: slide uvádí jen název*
+
 ---
 
 ## 12 Teamleading
