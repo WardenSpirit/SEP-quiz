@@ -403,9 +403,9 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 8*
 
-**3.4** Co je v požadavku „Systém musí do 3 sekund zobrazit seznam odběratelů“ vymezujícím kritériem?
-- A) „zobrazit seznam odběratelů“, protože popisuje, co systém dělá
-- B) „do 3 sekund“, protože kvantitativně omezuje, jak rychle se akce provede ✅
+**3.4** Jakého druhu mohou být vymezující kritéria (conditions & constraints) v požadavku na IT systém?
+- A) Kvantitativní, např. „do 3 sekund“; kvalitativní údaje patří do popisu akce
+- B) Kvantitativní i kvalitativní, např. „do 3 sekund“ nebo „v novém okně“ ✅
 
 *Slide 8*
 
@@ -421,15 +421,9 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 9*
 
-**3.7** Co jsou samozřejmé (expected) požadavky?
-- A) Ve splnění se příliš nedoufá, ale splnění je vnímáno výrazně pozitivně
-- B) Splnění se předpokládá automaticky a nesplnění je vnímáno výrazně negativně ✅
-
-*Slide 9*
-
-**3.8** Co jsou nevídané (exciting) požadavky?
-- A) Ve splnění se příliš nedoufá, ale splnění je vnímáno výrazně pozitivně ✅
-- B) Splnění se předpokládá automaticky a nesplnění je vnímáno výrazně negativně
+**3.7** Které kategorie požadavků se rozlišují podle míry očekávání?
+- A) Očekávané, neočekávané, vyslovené a nevyslovené
+- B) Běžné, nevídané, samozřejmé a zbytečné ✅
 
 *Slide 9*
 
@@ -465,7 +459,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.14** Jaké jsou fáze procesu RE (Requirements Engineering)?
 - A) Elicitace, analýza, specifikace a verifikace/validace, doplněné o management požadavků ✅
-- B) Specifikace, design, implementace a testování, doplněné o management požadavků
+- B) Plánování, odhad, prioritizace a schválení požadavků, doplněné o management požadavků
 
 *Slides 18–19*
 
@@ -475,11 +469,11 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 19*
 
-**3.16** Jaký je výstup elicitace?
-- A) Strukturované informace, tzv. real requirements, připravené k dokumentaci
-- B) Nestrukturované informace, tzv. stated requirements ✅
+**3.16** Ve které fázi procesu RE (Requirements Engineering) vznikají „real requirements“?
+- A) Ve fázi specifikace, při sepsání požadavků do dokumentu
+- B) Ve fázi analýzy, při zpracování zjištěných informací ✅
 
-*Slide 20*
+*Slide 22*
 
 **3.17** K čemu se při elicitaci odkazuje Johariho okno?
 - A) K rozdělení stakeholderů do čtyř skupin podle jejich vlivu na projekt a zájmu o něj
@@ -495,18 +489,18 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.19** Co je technika „zrcadla“ při elicitaci?
 - A) Zopakovat stakeholderovi vlastními slovy „tomu, co říkáte, rozumím takto…“ ✅
-- B) Ukázat stakeholderovi systém konkurence a zeptat se, co by chtěl jinak
+- B) Napodobovat postoj a tón řeči stakeholdera, aby se uvolnil a mluvil otevřeněji
 
 *Slide 20*
 
 **3.20** Jaký je cíl a výstup analýzy požadavků?
-- A) Shromáždit od stakeholderů co nejvíc informací; výstupem jsou nestrukturované stated requirements
+- A) Ověřit, zda jsou stated requirements formálně i věcně správné; výstupem je specifikace odsouhlasená zadavatelem
 - B) Dát stated requirements smysl a zjistit, co klient skutečně potřebuje; výstupem jsou strukturované real requirements ✅
 
 *Slide 22*
 
 **3.21** Jakým znázorněním se při analýze doporučuje modelovat procesy?
-- A) Datovým modelem procesů v ER (entity-relationship) diagramu, který zachycuje entity a jejich vazby
+- A) Vývojovými diagramy procesů (flowcharts), ideálně v jednoduché notaci bez drah, aby je přečetl i laik
 - B) Procesními mapami (workflows), ideálně swim lane diagramy v notaci BPMN (Business Process Model and Notation) ✅
 
 *Slides 22, 25*
@@ -524,7 +518,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 33*
 
 **3.24** Co je mockup?
-- A) Zpravidla první funkční verze systému nasazená ke vybraným uživatelům pro získání zpětné vazby
+- A) Prototyp se zjednodušenou logikou a zpravidla testovacími daty, ze kterého se postupně vyvine produkt
 - B) Model budoucího systému: obrazovky, jejich tok a prokliky, bez funkcionalit a zpravidla bez dat ✅
 
 *Slide 33*
@@ -572,13 +566,13 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slides 41–43*
 
 **3.32** Co je trasovatelnost požadavků (IEEE)?
-- A) Schopnost systému zaznamenávat, kdo a kdy změnil data v produkčním provozu
+- A) Míra, do jaké lze zjistit, kdo a kdy který požadavek v procesu RE (Requirements Engineering) změnil
 - B) Míra, do jaké lze stanovit vztah mezi dvěma či více produkty procesu RE (Requirements Engineering) ✅
 
 *Slide 44*
 
 **3.33** Na jaké otázky pomáhá odpovědět trasovatelnost požadavků?
-- A) Kolik bude realizace stát, kdo ji bude dělat a za jak dlouho bude hotová
+- A) Kdo požadavek naprogramoval a kdy ho nasadil, kolik hodin zabral a kolik chyb v něm našli všichni testeři
 - B) Kdo požadavek zadal a proč, zda návrh pokrývá všechny požadavky, jaký dopad má změna a zda existují testy ✅
 
 *Slide 44*
@@ -590,7 +584,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 46*
 
 **3.35** Co se při verifikaci a validaci zkoumá otázkou „Gold-plating?“
-- A) Zda jsou požadavky formálně správné a bez gramatických chyb
+- A) Zda mají požadavky se „zlatou“, tedy nejvyšší prioritou zajištěné pokrytí návrhem i testy
 - B) Zda požadavky popisují to, co je skutečně potřeba, a nepřidávají funkce navíc ✅
 
 *Slide 46*
@@ -626,8 +620,8 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 51*
 
 **3.41** Jaký přístup k analýze se doporučuje v agilní organizaci?
-- A) Big Design Up Front, tedy kompletní analýza celého systému před zahájením vývoje
-- B) Mít aspoň v hrubých obrysech jasný cílový stav a zbytek upřesňovat postupně, aby nevznikl „intelektuální dluh“ ✅
+- A) Cílový stav dopředu neřešit a nechat ho postupně vzniknout z iterací a zpětné vazby
+- B) Mít aspoň v hrubých obrysech jasný cílový stav a ostatní detaily upřesňovat postupně ✅
 
 *Slide 53*
 
@@ -642,12 +636,6 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 - B) Protože zadavatelé bývají netechničtí a nejlépe jim vyhovují obrázky, schémata a mockupy místo textu
 
 *Slide 55*
-
-**3.44** Co znamená zkratka RE v souvislosti se specifikací požadavků?
-- A) Release Engineering (inženýrství vydávání verzí a nasazení)
-- B) Requirements Engineering (inženýrství požadavků, tedy zjišťování a správa požadavků) ✅
-
-*Slide 3*
 
 **3.45** Co znamená zkratka BRD u vstupů do specifikace požadavků?
 - A) Business Requirements Document (dokument s byznysovými požadavky zadavatele) ✅
@@ -685,21 +673,15 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 27 · doplněno: slide uvádí „E-R diagram“ a „entitní modelování“*
 
-**3.51** Co znamená AS-IS a TO-BE při zjišťování požadavků?
-- A) AS-IS je cílový stav po změně, TO-BE je stav, jak věc funguje dnes
-- B) AS-IS je stav, jak věc funguje dnes, TO-BE je stav, jak má fungovat po změně ✅
-
-*Slide 20*
-
 **3.52** Co je stakeholder?
 - A) Kdokoli, koho projekt či systém ovlivňuje nebo kdo je může ovlivnit (např. zákazník, uživatel, investor, regulátor) ✅
-- B) Zaměstnanec zadavatele, který s projektem komunikuje a předává dodavateli požadavky (např. kontaktní osoba nebo vedoucí oddělení)
+- B) Kdokoli, kdo má o projektu rozhodovací pravomoc nebo ho financuje (např. sponzor, investor, vedení zadavatele)
 
 *Slide 15 · doplněno: slide uvádí jen pojem*
 
 **3.53** Co je elicitace požadavků?
-- A) Ověřování, zda jsou požadavky formálně správné (např. úplnost a bezrozpornost)
-- B) Vyzvídání, zjišťování a shromažďování informací o požadavcích (např. rozhovory, workshopy) ✅
+- A) Shromažďování informací o požadavcích, jehož výstupem jsou strukturované a ověřené požadavky (real requirements)
+- B) Shromažďování informací o požadavcích, jehož výstupem jsou zatím nestrukturované informace (stated requirements) ✅
 
 *Slide 20*
 
