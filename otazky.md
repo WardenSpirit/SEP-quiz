@@ -945,25 +945,25 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.1** Čím se zabývá business (process) architecture?
 - A) Obchodní strategií, řízením, organizací a obchodními procesy ✅
-- B) HW a SW infrastrukturou nutnou pro chod organizace
+- B) Správou obchodních dat a jejich analýzou pro rozhodování vedení
 
 *Slide 2*
 
 **5.2** Čím se zabývá information architecture?
-- A) HW a SW infrastrukturou, např. servery (fyzické i virtuální), sítěmi (místními i rozlehlými) a aplikačními platformami (middleware), nutnou pro chod organizace
-- B) Organizací a správou dat, např. MDM (Master Data Management), BI (Business Intelligence) a DWH (Data Warehouse) ✅
+- A) Informačními systémy a jejich propojením, např. rozhraními, výměnou zpráv a integrací
+- B) Organizací a správou dat, např. referenčními daty, jejich analýzou a datovým skladem ✅
 
 *Slide 2*
 
 **5.3** Čím se liší softwarová architektura od designu?
-- A) Architektura realizuje nefunkční požadavky (strategický design), design funkční požadavky (taktický design) ✅
-- B) Architektura realizuje funkční požadavky (taktický design), design nefunkční požadavky (strategický design)
+- A) Architektura (strategický design) realizuje nefunkční požadavky, design (taktický) funkční požadavky ✅
+- B) Architektura (strategický design) realizuje funkční požadavky, design (taktický) nefunkční požadavky
 
 *Slide 3*
 
 **5.4** Co patří do taktického designu?
-- A) Programovací paradigmata, architektonické styly, principy a standardy
-- B) Design patterns, programovací idiomy a refaktoring ✅
+- A) Programovací paradigmata, styly, principy a standardy
+- B) Vzory, programovací idiomy a postupy refaktoringu ✅
 
 *Slide 3*
 
@@ -1016,7 +1016,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 14*
 
 **5.13** Co zachycuje fyzická struktura (deployment diagram) systému, např. PaySec?
-- A) Logické vrstvy aplikace (prezentační, aplikační, datovou) bez vazby na konkrétní servery
+- A) Postup nasazení nové verze (build, testovací, akceptační a produkční prostředí) a návaznost jeho kroků
 - B) Rozmístění komponent na servery (frontend, aplikační, databázový, backoffice, reporting) a komunikaci mezi nimi ✅
 
 *Slides 15–20*
@@ -1047,7 +1047,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.18** Co je skrytá vazba, na kterou je třeba si dát pozor?
 - A) Časová vazba: metoda musí být volána až po jiné metodě, což plyne jen z komentáře ✅
-- B) Implementace rozhraní, kdy třída závisí na rozhraní místo na konkrétní třídě
+- B) Vazba přes rozhraní: třída volá implementaci, kterou ve svém kódu vůbec nevidí
 
 *Slide 30*
 
@@ -1077,7 +1077,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.23** Co je technický dluh?
 - A) Volba snadného řešení místo koncepčního, za kterou se v budoucnu platí pracností ✅
-- B) Přesčasy nasbírané kvůli zpožděným dodávkám, které je nutné později nahradit volnem
+- B) Souhrn známých, zatím neopravených chyb v produktu, které čekají v backlogu na vývojáře
 
 *Slide 33*
 
@@ -1093,9 +1093,9 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 *Slide 35*
 
-**5.26** Co charakterizuje kvadrant technického dluhu prudent + inadvertent („Now we know how we should have done it“)?
-- A) Typický projev zkušeností získaných realizací projektu ✅
-- B) Vědomé zanedbání designu kvůli termínu bez plánu na pozdější nápravu
+**5.26** Co charakterizuje kvadrant technického dluhu prudent + inadvertent?
+- A) Typický projev zkušeností získaných až při realizaci projektu ✅
+- B) Dluh ze změny zadání po dodání, kterou tým nemohl předvídat
 
 *Slide 35*
 
@@ -1104,12 +1104,6 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 - B) Na počáteční nadšení a nadbytečné užívání: přibývá indirection, úrovní abstrakce a složitosti ✅
 
 *Slide 36*
-
-**5.28** Klíč `"axis_length"` je v kódu na třech místech zapsaný jako řetězec a na jednom z nich s překlepem `"axis_lenght"`. Který princip se tím porušuje a jak mu předejít?
-- A) SRP (Single Responsibility Principle): každé z míst dělá víc než jednu věc, proto je potřeba je rozdělit na samostatné metody
-- B) DRY (Don't Repeat Yourself): opakovaný literál na více místech; řešením je jedna sdílená konstanta ✅
-
-*Slide 38*
 
 **5.29** Co je typický symptom porušení SRP (Single Responsibility Principle)?
 - A) Inline komentáře typu „// krok 2: teď uděláme …“ uvnitř jedné metody ✅
@@ -1124,7 +1118,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slides 40–41*
 
 **5.31** Co říká princip Fail Fast?
-- A) Chybu zachytit a rychle pokračovat s náhradní hodnotou, aby program nespadl a uživatel nic nepoznal
+- A) Při chybě selhat co nejdříve; čím dřív program skončí, tím méně výkonu zbytečně spotřebuje
 - B) Při chybě selhat co nejdříve; čím dřív se chyba zachytí, tím víc informací lze poskytnout ✅
 
 *Slide 42*
@@ -1189,32 +1183,14 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 *Slide 63*
 
-**5.42** Co říká pravidlo „One Word per Concept“?
-- A) Každý název metody má obsahovat jediné slovo (např. get, run), aby byl stručný a snadno zapamatovatelný
-- B) Pro jeden koncept používat v celém kódu jedno slovo, ne střídat fetch, retrieve, get, read a find ✅
-
-*Slide 65*
-
-**5.43** Co je „stringly typed“ kód?
-- A) Data se předávají jako řetězce místo typů, např. `"abc_42_666"` a `split("_")[1]` ✅
-- B) Kód, který pro každou hodnotu používá vlastní třídu (např. `FirstName`, `Price`) místo `String` a `double`
-
-*Slide 66*
-
 **5.44** Proč nejsou vhodné parametry typu boolean?
 - A) Zabírají v paměti víc místa než výčtový typ (enum) a zpomalují volání, např. `newTable(name, db, true)`
 - B) Při volání není zřejmé, co `true` znamená; čitelnější je enum, např. `TableType.GLOBAL_TEMPORARY` ✅
 
 *Slide 68*
 
-**5.45** Co je Primitive Obsession?
-- A) Nadměrné používání primitivních typů (String, int, double) místo doménových typů, např. FirstName nebo PriceRange ✅
-- B) Nadměrné používání návrhových vzorů (např. Factory, Singleton), kvůli kterému kód obsahuje zbytečné úrovně abstrakce
-
-*Slides 69–72*
-
 **5.46** Co znamená zkratka MDM v oblasti information architecture?
-- A) Mobile Device Management (správa mobilních zařízení zaměstnanců)
+- A) Master Document Management (správa závazných verzí dokumentů organizace)
 - B) Master Data Management (správa referenčních dat organizace) ✅
 
 *Slide 2 · doplněno: slide uvádí jen zkratku*
@@ -1256,10 +1232,28 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 39*
 
 **5.53** Co je návrhový vzor (design pattern)?
-- A) Hotová knihovna tříd, kterou stačí přidat do projektu a volat její funkce (např. framework nebo balík pro práci s daty)
+- A) Vzorová ukázka kódu pro běžnou úlohu, kterou vývojář zkopíruje do projektu a upraví podle potřeby (např. z dokumentace knihovny)
 - B) Znovupoužitelné řešení opakujícího se problému v návrhu, které slouží jako společný jazyk vývojářů (např. vzory z knihy Gang of Four) ✅
 
 *Slide 36*
+
+**5.54** Kdy dva stejně vypadající úseky kódu neporušují princip DRY (Don't Repeat Yourself)?
+- A) Když leží v různých třídách nebo modulech, které na sobě navzájem nezávisejí
+- B) Když vyjadřují dvě různá pravidla, která se mohou měnit nezávisle na sobě ✅
+
+*Slide 38 · doplněno: slide ukazuje jen příklad s opakovaným řetězcem*
+
+**5.55** Proč je „stringly typed“ kód problém?
+- A) Špatný formát ani záměnu hodnot nezachytí kompilátor a projeví se až za běhu ✅
+- B) Řetězce zabírají hodně paměti a jejich zpracování znatelně zpomaluje celý program
+
+*Slide 66 · doplněno: slide dopad výslovně neuvádí*
+
+**5.56** Jaké riziko přináší Primitive Obsession?
+- A) Vzniká mnoho drobných objektů, které zatěžují paměť a zpomalují běh celého programu
+- B) Kontroly a pravidla hodnot se rozptýlí po kódu a opakují se na více místech ✅
+
+*Slides 69–72 · doplněno: slidy riziko výslovně neuvádějí*
 
 ---
 
