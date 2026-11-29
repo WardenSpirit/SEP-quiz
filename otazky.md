@@ -205,6 +205,66 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 *Slide 22*
 
+**1.34** Co je vodopádový model?
+- A) Model s oddělenými fázemi, které jdou po sobě od analýzy požadavků po provoz a údržbu ✅
+- B) Model s fázemi, které běží souběžně a plynule se přelévají od analýzy požadavků po údržbu
+
+*Slide 4*
+
+**1.35** Co je agilní vývoj?
+- A) Přístup bez iterací a plánu, v němž tým průběžně řeší to, co byznys zrovna nejvíc potřebuje
+- B) Přístup s velmi krátkými iteracemi, ne vždy produkčními verzemi a se stálým zapojením týmu ✅
+
+*Slide 6 · doplněno: slide popisuje agilní přístup jen jako změny oproti iterativnímu*
+
+**1.36** Co je Scrum?
+- A) Agilní rámec s časově pevnými sprinty a s vlastními rolemi, událostmi a backlogy ✅
+- B) Agilní metoda bez sprintů, která plynule řídí tok úkolů a omezuje rozpracovanou práci
+
+*Slide 8 · doplněno: slide obsahuje jen schéma*
+
+**1.37** Co je sprint ve Scrumu?
+- A) Závěrečná zrychlená etapa před releasem, v níž tým dokončí a opraví celý produkt
+- B) Časově pevná iterace, na jejímž konci má vzniknout použitelný přírůstek produktu ✅
+
+*Slide 8 · doplněno: slide obsahuje jen schéma*
+
+**1.38** Co je daily scrum?
+- A) Krátká denní synchronizace vývojářů, kteří si upraví plán práce k cíli sprintu ✅
+- B) Krátká denní porada, na které vedoucí zkontroluje práci vývojářů a rozdá jim úkoly
+
+*Slide 8 · doplněno: slide obsahuje jen schéma*
+
+**1.39** Co je product owner ve Scrumu?
+- A) Zástupce zákazníka jako vlastníka produktu, který hotový produkt na konci převezme
+- B) Role odpovědná za hodnotu produktu, která určuje pořadí položek v product backlogu ✅
+
+*Slide 14 · doplněno: slide uvádí jen vlastnosti product ownera*
+
+**1.40** Co je cyklus PDCA?
+- A) Opakovaný cyklus průběžného zlepšování: naplánovat, vyzkoušet, vyhodnotit a zavést ✅
+- B) Opakovaný cyklus vývoje verzí software: naplánovat, naprogramovat, otestovat a nasadit
+
+*Slide 20*
+
+**1.41** Co hodnotí modely CMM (Capability Maturity Model) a CMMI (Capability Maturity Model Integration)?
+- A) Zralost vyvíjeného produktu, tedy jeho připravenost k nasazení, v postupných úrovních
+- B) Zralost procesů organizace, tedy jak řízeně a opakovatelně pracuje, v postupných úrovních ✅
+
+*Slide 23 · doplněno: slidy uvádějí jen úrovně a nástupnictví modelů*
+
+**1.42** Čím se u CMMI (Capability Maturity Model Integration) liší reprezentace staged a continuous?
+- A) Staged hodnotí zralost organizace jako celku, continuous schopnost v jednotlivých procesních oblastech ✅
+- B) Staged hodnotí organizaci jednorázovým auditem po etapách, continuous ji hodnotí průběžně po celý rok
+
+*Slide 24 · doplněno: slide uvádí jen názvy*
+
+**1.43** Z jaké premisy vychází induktivní přístup k SPI (Software Process Improvement)?
+- A) Zlepšovat se má podle praktik, které se osvědčily ve velkém počtu jiných organizací
+- B) Zlepšovat se má to, co odpovídá stavu, cílům a problémům konkrétní organizace ✅
+
+*Slide 22*
+
 ---
 
 ## 02 Odhady, nabídky, měření a historie
