@@ -9,7 +9,7 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 2. **Zadání je srozumitelné samo o sobě a určuje odpověď jednoznačně.** Žádné „podle shrnutí“, „na slidu“, „v příkladu“, „v ukázce“, „podle přednášky“. Týká-li se otázka příkladu, grafu nebo případové studie, zadání ji pojmenuje (např. „v případové studii IB České spořitelny“) a uvede údaje potřebné k odpovědi (čísla, kód, zadání). Závisí-li správná odpověď na okolnosti (o jaký systém jde, o jaký druh chyby), zadání ji uvede; u jedné hodnoty za různorodé případy řekne, že jde o průměr (nestačí „Kolik stála jedna chyba?“, když jsou chyby různých druhů). Zadání je gramaticky správně (ne „Kolik a jaká prostředí…“, protože „kolik“ a „jaká“ chtějí jiný pád).
 3. **Ptát se na pojem nebo fakt, ne na to, co řekla přednáška.** Zdroj uvést jen u tvrzení konkrétního autora nebo standardu (Fowler, IEEE, ISO/IEC 14764, metodika Profinitu) a pojmenovat ho.
 4. **Obě možnosti zhruba stejně dlouhé a stejně konkrétní.** Rozdíl délky do cca 25 %. V celém souboru nesmí být správná možnost systematicky delší ani kratší: tam, kde se délky liší, je správná delší zhruba v polovině otázek, a to i mezi otázkami s nápadnějším rozdílem (nad 10 %). Jinak se dá tipovat podle délky. Má-li jedna možnost konkrétní údaje (čísla, roky, příklady, citace, rozvinutí v závorkách), má je i druhá, jinak správnou odpověď prozradí právě podrobnost.
-5. **Špatná odpověď je věrohodná**, ne zjevný nesmysl: záměna se sousedním pojmem (ideálně z téže přednášky), opak, nebo správné tvrzení o něčem jiném. Zároveň nesmí být správná ani obhajitelná. To platí i pro její jednotlivé části: skládá-li se z více tvrzení, žádné nesmí na zadání pravdivě odpovídat jinými slovy než správná; pravdivou část smějí mít obě možnosti jen doslova stejnou (společný úvod, stejné položky výčtu). Ne „nehodí se pro všechny týmy“ proti správnému „nehodí se pro všechny situace“: týmy jsou situace, takže špatná možnost by byla zčásti správná.
+5. **Špatná odpověď je věrohodná**, ne zjevný nesmysl: záměna se sousedním pojmem (ideálně z téže přednášky), opak, nebo správné tvrzení o něčem jiném. Zároveň nesmí být správná ani obhajitelná jako celek. Pravdivou část obsahovat může, ale celek nesmí být možné považovat za pravdivý (skládá-li se z více tvrzení, nesmí být pravdivá všechna). Ne „nehodí se pro všechny týmy“ jako celá špatná možnost proti správnému „nehodí se pro všechny situace“: týmy jsou situace, takže by celek byl pravdivý.
 6. **Možnosti na sobě nezávisí.** Žádné „A i B“, „žádná z uvedených“ ani odkazy na písmeno, skript pořadí míchá.
 7. **Pozice správné odpovědi se v souboru střídá** (A a B zhruba půl na půl).
 8. **Původ odpovědi patří na řádek se slidem, ne do zadání.** Pokud slide odpověď neuvádí a je doplněná z obecných znalostí nebo vyplývá z čísel, napsat za číslo slidu `· doplněno: důvod`. Zadání tak nic neprozradí.
@@ -1333,6 +1333,36 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slide 8*
 
+**4.48** Čím se zabývá strategická úroveň řízení?
+- A) Dlouhodobými cíli a směrem organizace, rozhodnutími s dopadem na roky dopředu ✅
+- B) Denním přidělováním úkolů členům týmu a kontrolou jejich plnění
+
+*Slide 20 · doplněno: slide uvádí jen názvy úrovní*
+
+**4.49** Čím se zabývá taktická úroveň řízení?
+- A) Stanovováním dlouhodobé vize a směru, na který navazují všechny plány
+- B) Převodem strategických cílů do střednědobých plánů a programů a přidělením zdrojů ✅
+
+*Slide 20 · doplněno: slide uvádí jen názvy úrovní*
+
+**4.50** Čím se zabývá operativní úroveň řízení?
+- A) Každodenním řízením práce týmu: přidělováním úkolů, kontrolou plnění a řešením překážek ✅
+- B) Stanovováním směru organizace a rozhodováním o investicích na roky dopředu
+
+*Slide 20 · doplněno: slide uvádí jen názvy úrovní*
+
+**4.51** Co se podle principu 4D dělá s úkolem, který je důležitý i urgentní?
+- A) Udělá se ihned a osobně, protože je důležitý a urgentní ✅
+- B) Předá se jinému člověku, protože je urgentní, ale nemusí ho dělat PM
+
+*Slide 23 · doplněno: slide ukazuje jen matici a názvy kvadrantů*
+
+**4.52** Co se podle principu 4D dělá s úkolem, který je důležitý, ale není urgentní?
+- A) Smaže se ze seznamu úkolů, protože není urgentní a netřeba ho dělat
+- B) Odloží se na pozdější termín, kdy se mu dá věnovat čas a pozornost ✅
+
+*Slide 23 · doplněno: slide ukazuje jen matici a názvy kvadrantů*
+
 ---
 
 ## 05 Architektura a design
@@ -1801,6 +1831,12 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 *Slide 35*
 
+**5.81** Komu slouží development view v modelu 4+1 a co řeší?
+- A) Programátorům a správcům softwaru; řeší jeho členění do modulů, balíčků a knihoven ✅
+- B) Koncovým uživatelům; řeší, jaké funkce systém uživatelům poskytuje a jak s ním pracují
+
+*Slide 5 · doplněno: slide uvádí jen názvy pohledů*
+
 ---
 
 ## 06 Testování
@@ -2167,6 +2203,36 @@ Soubor: `přednášky/06_Testing.pdf`
 
 *Slides 26–31*
 
+**6.63** Co se dělá při průběžném vyhodnocování a řízení testování?
+- A) Porovnává se, jak testování postupuje oproti plánu testů, a řízení zasahuje tak, aby se plán naplnil ✅
+- B) Sepisují se testovací scénáře z testovací analýzy a určují se k nim testovací data
+
+*Slide 14*
+
+**6.64** Co se dělá při napsání testů?
+- A) Spouštějí se testy a vyhodnocuje se, zda se aplikace chová podle očekávání; chyby se hlásí a retestují
+- B) Napíšou se testovací scénáře z testovací analýzy včetně testovacích dat, obvykle v nástroji typu HP ALM ✅
+
+*Slide 15*
+
+**6.65** Co se dělá při provedení (exekuci) testů?
+- A) Spouštějí se testy a vyhodnocuje se, zda se aplikace chová podle očekávání; chyby se hlásí a retestují ✅
+- B) Napíšou se testovací scénáře z testovací analýzy včetně testovacích dat, obvykle v nástroji typu HP ALM
+
+*Slide 16*
+
+**6.66** Co patří k dokončení a reportování testování?
+- A) Plánuje se harmonogram testů a stanoví se, které nástroje a techniky se použijí
+- B) Dokončí se testy před koncem milníku, uzavřou se defekty a sepíše se report, co se stihlo ✅
+
+*Slide 16*
+
+**6.67** Co se dělá při plánování testování?
+- A) Definují se cíle a přístup k testování s ohledem na omezující podmínky, např. harmonogram a techniky ✅
+- B) Vyhodnocuje se, jak testování postupuje oproti plánu, a průběh se reportuje vyšším instancím
+
+*Slide 14*
+
 ---
 
 ## 08 Jak efektivně testovat internetové bankovnictví
@@ -2487,6 +2553,12 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 *Slide 33*
 
+**9.33** Do které kategorie údržby podle ISO/IEC 14764 patří oprava chyb, které se projevily v provozu?
+- A) Do perfektivní údržby, která zlepšuje výkon, aniž opravuje chybu
+- B) Do korektivní údržby, která opravuje chyby zjištěné v provozu ✅
+
+*Slide 4*
+
 ---
 
 ## 10 Release management, DevOps
@@ -2663,7 +2735,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.31** Čím se liší Continuous Delivery a Continuous Deployment?
 - A) Delivery: změna je připravena k nasazení, ale do produkce ji pouští člověk; Deployment: nasazení do produkce proběhne automaticky po průchodu pipeline ✅
-- B) Delivery: změna se automaticky ověří na testu, ale pro produkci se chystá až před releasem; Deployment: nasazení proběhne automaticky po průchodu pipeline
+- B) Delivery: změna se do produkce nasadí až po ručním testování; Deployment: změna se do produkce pouští ručně po schválení manažerem
 
 *Slide 31 · doplněno: slide ukazuje jen rozsah kroků (po Release, po Deploy)*
 
@@ -2724,6 +2796,12 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 **10.41** Jaké modely cloudových služeb se rozlišují a co v nich zákazník dostává jako službu?
 - A) IaaS (infrastrukturu), PaaS (platformu pro aplikace) a SaaS (hotový software) ✅
 - B) IaaS (integraci systémů), PaaS (balíčky knihoven) a SaaS (správu serverů)
+
+*Slide 7 · doplněno: slide uvádí jen „Cloud (SaaS, PaaS, …)“*
+
+**10.42** Co zákazník dostává jako službu v modelu IaaS (Infrastructure as a Service)?
+- A) Hotovou aplikaci přes internet, kterou si zákazník jen nakonfiguruje a používá dál
+- B) Infrastrukturu: virtuální servery, úložiště a sítě, na kterých si zákazník nasazuje systémy ✅
 
 *Slide 7 · doplněno: slide uvádí jen „Cloud (SaaS, PaaS, …)“*
 
