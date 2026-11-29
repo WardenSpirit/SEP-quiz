@@ -2769,3 +2769,21 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 *Slide 22 · doplněno: slide uvádí jen otázku „Co je utilizace?“*
 
+**12.27** Co zobrazuje Ganttův diagram?
+- A) Úlohy jako uzly síťového grafu spojené závislostmi, bez měřítka časové osy
+- B) Úlohy jako pruhy na časové ose podle jejich začátku, trvání a konce ✅
+
+*Slides 15–16 · doplněno: slidy diagram jen ukazují*
+
+**12.28** Co je user story?
+- A) Krátký popis jednoho požadavku z pohledu uživatele: kdo co chce a proč ✅
+- B) Vyprávěný popis toho, jak uživatel krok za krokem pracuje se systémem
+
+*Slide 31 · doplněno: slide user stories jen zmiňuje*
+
+**12.29** Co je story point?
+- A) Jeden bod zadání v rámci user story, který se musí splnit, aby prošla
+- B) Relativní jednotka velikosti položky ve srovnání s ostatními položkami ✅
+
+*Slide 30 · doplněno: slide story points jen zmiňuje*
+
