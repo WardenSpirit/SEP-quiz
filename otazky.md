@@ -27,7 +27,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.1** Co je softwarový proces neboli SDLC (Software Development Lifecycle)?
 - A) Množina aktivit nutných ke vzniku software včetně jejich souslednosti, opakování, vstupů a výstupů ✅
-- B) Konkrétní metodika řízení projektu, která předepisuje role, schůzky a nástroje týmu
+- B) Konkrétní metodika řízení softwarového projektu, která předepisuje role, schůzky a nástroje
 
 *Slide 2*
 
@@ -45,13 +45,13 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.4** Co patří mezi nevýhody vodopádu?
 - A) Nutnost chápat zadání už na začátku, špatná reakce na změny a pozdní první dodávka zákazníkovi ✅
-- B) Nutné kontinuální zapojení všech členů týmu a silný business vlastník, který průběžně rozhoduje
+- B) Nutné kontinuální zapojení členů týmu a silný business vlastník, který průběžně rozhoduje
 
 *Slide 4*
 
 **1.5** Čím se iterativní model liší od vodopádu?
-- A) Iterace jsou mnohem kratší a jednotlivé verze nemusí být produkční, protože se pracuje s vizí místo zadání
-- B) Systém vzniká v několika verzích, každá se dělá vodopádem a zákazník vidí prototypy dřív ✅
+- A) Kratší iterace s verzemi, které nemusí být produkční, a práce s vizí namísto zadání
+- B) Systém vzniká v několika verzích dělaných vodopádem a zákazník vidí prototypy dřív ✅
 
 *Slide 5*
 
@@ -81,7 +81,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.10** Co je podle 12 principů agilního vývoje primárním měřítkem pokroku?
 - A) Fungující software, který se průběžně dodává ✅
-- B) Splněné story points (velocity) za každou iteraci
+- B) Story points splněné v jednotlivých iteracích
 
 *Slide 11*
 
@@ -381,7 +381,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.7** Co je potřeba ujasnit, než se začne odhadovat pracnost?
 - A) Co přesně se odhaduje (jen implementace, nebo vše), jaké jsou omezující podmínky a jaká metoda odhadu se použije ✅
-- B) Kolik vývojářů bude na projektu pracovat, kolik bude stát jejich den práce a kdy projekt začne
+- B) Kolik lidí bude pracovat (jen vývojáři, nebo celý tým), kolik stojí jejich den a kdy projekt začne
 
 *Slide 12*
 
@@ -404,13 +404,13 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 15*
 
 **2.12** Kdy nejsou standardizované metodiky odhadu, např. funkční body, COCOMO (Constructive Cost Model) nebo Putnam, vhodné?
-- A) Při „sériové výrobě“ podobných projektů, kde platí ověřené koeficienty
+- A) Při sériové výrobě podobných projektů s ověřenými koeficienty
 - B) U nových technologií, jazyků nebo oblastí a podle fáze projektu ✅
 
 *Slide 16*
 
 **2.13** K čemu slouží okrajové podmínky v nabídce?
-- A) Určují minimální a maximální odhad pracnosti, mezi kterými se výsledná cena může pohybovat
+- A) Určují rozpětí, v němž se smí pohybovat pracnost a cena, např. dolní a horní mez v člověkodnech
 - B) Vymezují předpoklady, za nichž odhad a cena platí, např. co dodá zákazník a co se stane při změně požadavků ✅
 
 *Slide 18*
@@ -428,7 +428,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 20*
 
 **2.16** Jak se podle metodiky Profinitu prezentuje odhad?
-- A) Jedním číslem v MD (man-day), aby byl pro zákazníka jednoznačný a nevznikaly spory
+- A) Jedním číslem v člověkodnech, aby byl pro zákazníka jednoznačný
 - B) Rozsahem: minimum, maximum a expertní předpoklad, což vyjadřuje rizika ✅
 
 *Slide 20*
@@ -440,7 +440,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 22*
 
 **2.18** Proč vytvářet historii projektu?
-- A) Pro audit a archivaci smluv, aby šlo doložit, co bylo zákazníkovi dodáno a za kolik
+- A) Pro audit a archivaci smluv (records management), aby šlo doložit, co projekt dodal a za kolik
 - B) Jako zdroj metrik pro odhady, okrajových podmínek, rizik a poučení (lessons learned) pro další projekty ✅
 
 *Slide 24*
@@ -615,7 +615,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.1** Co pokrývá Requirements Engineering podle definice Kotonya a Sommerville?
 - A) Všechny aktivity spojené s objevováním, dokumentováním a udržováním množiny požadavků na systém ✅
-- B) Sepsání specifikace požadavků a její předání týmu před zahájením návrhu a implementace
+- B) Všechny kroky od sepsání specifikace požadavků po její předání týmu před návrhem a vývojem
 
 *Slide 3*
 
@@ -627,7 +627,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.3** Z čeho se skládá věcný obsah IT požadavku?
 - A) Z aktora, akce a vymezujících kritérií (conditions & constraints) ✅
-- B) Z priority, vlastníka požadavku a odhadu pracnosti jeho realizace
+- B) Z priority, vlastníka a odhadu pracnosti (priority, owner, effort)
 
 *Slide 8*
 
@@ -644,7 +644,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 9*
 
 **3.9** Jak se klasifikuje požadavek „Systém musí být k dispozici v režimu 24x7“ podle fokusu a zaměření?
-- A) Jako uživatelský a funkční, protože popisuje, co uživatel se systémem dělá
+- A) Jako uživatelský a funkční, protože popisuje činnost (práci), kterou uživatel se systémem dělá
 - B) Jako byznysový a nefunkční, protože vyjadřuje vlastnost (dostupnost) požadovanou organizací ✅
 
 *Slide 11*
@@ -669,7 +669,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.13** Jaký má být výstup requirements engineering?
 - A) Strukturovaný model systému v UML (Unified Modeling Language), srozumitelný především vývojářům a architektům
-- B) Uživatelsky srozumitelný dokument: funkční specifikace, katalog nefunkčních požadavků a často mockup ✅
+- B) Uživatelsky srozumitelný dokument: funkční specifikace, katalog nefunkčních požadavků a často mockup (model obrazovek) ✅
 
 *Slide 17*
 
@@ -686,7 +686,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 19*
 
 **3.17** Jakou výzvu při elicitaci požadavků připomíná Johariho okno?
-- A) Že stakeholdeři se k požadavkům často staví různě podle svého vlivu a zájmu
+- A) Že u požadavků často platí „co stakeholder, to jiný názor“ a priority se liší
 - B) Že „nevíme, že to nevíme“, což se často týká samozřejmých a nevídaných požadavků ✅
 
 *Slide 20*
@@ -699,7 +699,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.19** Co je technika „zrcadla“ při elicitaci?
 - A) Zopakovat stakeholderovi vlastními slovy „tomu, co říkáte, rozumím takto…“ ✅
-- B) Napodobovat postoj a tón řeči stakeholdera, aby se uvolnil a mluvil otevřeněji
+- B) Napodobovat stakeholdera a „mluvit jeho jazykem“, aby se uvolnil a mluvil
 
 *Slide 20*
 
@@ -717,7 +717,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.22** Co je výsledkem dekompozice požadavků?
 - A) Top-down struktura budoucí funkční specifikace, např. strom požadavků nebo mentální mapa ✅
-- B) Seznam tříd, metod a tabulek, které je třeba implementovat (např. diagram tříd nebo datový model)
+- B) Seznam tříd, metod a tabulek k implementaci požadavků, např. diagram tříd nebo datový model
 
 *Slides 22, 30*
 
@@ -747,7 +747,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.27** Co musí obsahovat nefunkční požadavek?
 - A) Metriku a měřitelná kritéria, např. „kratší než 30 s“ ✅
-- B) Aktora a akci, např. „Uživatel zadá heslo“
+- B) Aktora a akci, např. „Uživatel zadá 8místné heslo“
 
 *Slide 36*
 
@@ -765,12 +765,12 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.30** Která vlastnost patří mezi doporučení IEEE pro specifikaci požadavků?
 - A) Traceable: lze dohledat vazby k zdroji požadavku a k testům ✅
-- B) Minimal: obsahuje jen nejnutnější požadavky bez detailů
+- B) Minimal: obsahuje nejnutnější požadavky bez jejich detailů
 
 *Slide 40*
 
 **3.31** Co platí o formě specifikace, kterou čtou zadavatel, analytik a vývojář?
-- A) Vyjádření přizpůsobit publiku, nelpět na dogmatech a použít selský rozum ✅
+- A) Vyjádření přizpůsobit publiku, nelpět na dogmatech a použít selský rozum (common sense) ✅
 - B) Psát ji formálně v UML (Unified Modeling Language), aby byla jednoznačná
 
 *Slides 41–43*
@@ -788,20 +788,20 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 44*
 
 **3.34** Jaký je cíl verifikace a validace požadavků?
-- A) Minimalizovat pravděpodobnost „překvapení“ při vývoji a převzetí ✅
-- B) Získat od zadavatele podpis, kterým schvaluje a uzamyká rozsah díla
+- A) Minimalizovat pravděpodobnost překvapení při vývoji a převzetí ✅
+- B) Získat od zadavatele podpis, který schvaluje a uzamyká rozsah
 
 *Slide 46*
 
 **3.35** Co se při verifikaci a validaci zkoumá otázkou „Gold-plating?“
-- A) Zda mají požadavky se „zlatou“, tedy nejvyšší prioritou zajištěné pokrytí návrhem i testy
+- A) Zda návrh i testy pokrývají požadavky se zlatou, tedy nejvyšší prioritou
 - B) Zda požadavky popisují to, co je skutečně potřeba, a nepřidávají funkce navíc ✅
 
 *Slide 46*
 
 **3.36** Kdo vede workshop „Představení požadavků“ a jak se evidují připomínky stakeholderů?
-- A) Vede ho sponzor projektu; připomínky se sdělují ústně a zaznamenají se v zápisu
-- B) Vede ho autor požadavků; připomínky se vedou v katalogu (tabulce), aby byly trasovatelné ✅
+- A) Vede ho sponzor projektu; připomínky k požadavkům se pak píšou do zápisu
+- B) Vede ho autor požadavků; připomínky se vedou v tabulce, aby byly trasovatelné ✅
 
 *Slide 47*
 
@@ -812,8 +812,8 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slides 48, 51*
 
 **3.38** Lze proces specifikace požadavků odhadovat a plánovat?
-- A) Ano, stejně přesně jako vývoj, protože rozsah specifikace je dán počtem požadavků, který je typicky znám předem
-- B) Ano, ale jen do určité míry, protože rozsah typicky není jasný a staví se na předpokladech ✅
+- A) Ano, stejně přesně jako vývoj, protože rozsah typicky předem plyne z počtu požadavků
+- B) Ano, ale do určité míry, protože rozsah typicky není jasný a staví se na předpokladech ✅
 
 *Slide 48*
 
@@ -837,7 +837,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.42** Co platí o fixaci rozsahu u projektů?
 - A) U projektů s pevnou cenou je méně důležitá, protože cena hlídá rozsah sama; neúspěch bývá z odhadů
-- B) Je pro projekty zásadní a je nejčastější netriviální příčinou neúspěchu; i přes úsilí bývá „šedá zóna“ ✅
+- B) Je pro projekty zásadní a je nejčastější netriviální příčinou neúspěchu; i přes úsilí bývá šedá zóna ✅
 
 *Slide 54*
 
@@ -1101,7 +1101,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.15** Čím se projektové řízení primárně zabývá?
 - A) Plánováním: tvorbou detailních harmonogramů a jejich pravidelnou aktualizací
-- B) Komunikací: jasné informace nahoru i dolů a schopnost „prodat“ myšlenku týmu i klientům ✅
+- B) Komunikací: jasné informace nahoru i dolů a schopnost prodat myšlenku týmu i klientům ✅
 
 *Slide 25*
 
@@ -1113,13 +1113,13 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.17** Jak má PM (project manager) zacházet s informacemi?
 - A) Používat je pro řízení, ne z pozice síly; otevřenost je lepší, ale vyžaduje cit ✅
-- B) Používat je pro řízení, ne z pozice síly; otevřenost je riziko, proto je lepší informace dávkovat
+- B) Používat je pro řízení, ne z pozice síly; lepší je ale informace dávkovat
 
 *Slide 26*
 
 **4.18** Jak má PM (project manager) plánovat?
 - A) Podle požadavků zákazníka: tak podrobně a tak často aktualizovat, jak vyžaduje zadání nebo smlouva
-- B) Podle poměru úsilí a přínosu: podrobnost a aktualizace jen do té míry, kdy přínos převyšuje úsilí ✅
+- B) Podle poměru úsilí a přínosu: podrobnost a aktualizace, dokud jejich přínos převyšuje úsilí ✅
 
 *Slide 27*
 
@@ -1249,7 +1249,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slides 33–34*
 
-**4.41** Jak metodika PRINCE2 člení řízení projektu?
+**4.41** Jak metodika PRINCE2 (PRojects IN Controlled Environments) člení řízení projektu?
 - A) Na deset znalostních oblastí projektu (např. rozsah, čas a rizika), jejichž řízení běží souběžně
 - B) Na navazující procesy (např. zahájení, řízení etapy, dodávka produktu a uzavření projektu) ✅
 
@@ -1323,7 +1323,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.5** Kdo je autorem výroku „Architecture is about the important stuff. Whatever that is…“?
 - A) Martin Fowler, autor článku Who needs an Architect? ✅
-- B) Melvin Conway, autor zákona o komunikační struktuře organizací
+- B) Melvin Conway, autor zákona o architektuře systémů
 
 *Slide 3*
 
@@ -1341,7 +1341,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.8** Co říká Conwayův zákon?
 - A) Organizace navrhují systémy, které odrážejí jejich vlastní komunikační strukturu ✅
-- B) Složitý fungující systém se vždy vyvinul z jednoduchého fungujícího systému
+- B) Složitý fungující systém se vyvinul z jednoduchého fungujícího systému
 
 *Slide 7*
 
@@ -1388,7 +1388,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 27*
 
 **5.16** Je lepší rozdělit metody ověřHeslo, vytvořUživatele, tiskniFakturu a tiskniObjednávku do tříd Service1 (ověřHeslo + tiskniFakturu) a Service2 (vytvořUživatele + tiskniObjednávku), nebo do tříd UserService (ověřHeslo + vytvořUživatele) a PrintService (tiskniFakturu + tiskniObjednávku)?
-- A) První: každá třída pokrývá víc oblastí, takže je univerzálnější a lépe znovupoužitelná
+- A) První: metody v každé třídě pokrývají víc oblastí (širší záběr), takže třídy jsou univerzálnější
 - B) Druhé: metody ve třídě věcně souvisí (vysoká soudržnost) a každá třída závisí jen na jedné další třídě ✅
 
 *Slides 28–29*
@@ -1412,7 +1412,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 31*
 
 **5.20** Co je ultimátní podobou zapouzdření?
-- A) Gettery a settery, které řídí přístup k vnitřnímu stavu objektu
+- A) Gettery a settery (accessors), které hlídají veškerý přístup ke stavu
 - B) Rozhraní (interface), ve kterém implementační detaily vůbec nejsou ✅
 
 *Slide 31*
@@ -1514,13 +1514,13 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 46*
 
 **5.38** V kódu `if (typ == ZALOZENI_SMLOUVY) { zalozSmlouvu(); } else { zrusSmlouvu(); }` není ošetřen žádný jiný typ žádosti. Proč jde o „programming by coincidence“?
-- A) Podmínka funguje jen náhodou, protože typy žádostí řeší if místo polymorfismu; patří sem vzor Strategy
+- A) Podmínka funguje jen náhodou, protože typy žádostí ošetřuje if místo polymorfismu; patří sem vzor Strategy
 - B) Else větev mlčky předpokládá jen dva typy žádosti; správně se má ošetřit každý typ a pro neznámý vyhodit výjimku ✅
 
 *Slides 48–51*
 
 **5.39** Proč je řádek `entity.id = new EntityId(this.allEntities.size())` chyba?
-- A) Volání size() musí u velké kolekce projít všechny prvky, takže se ID generuje příliš dlouho
+- A) Volání size() musí projít všechny entity v kolekci, takže se ID generuje příliš dlouho
 - B) Po odebrání entity se velikost kolekce sníží a může vzniknout duplicitní ID; fungovalo to jen náhodou ✅
 
 *Slide 54 · doplněno: slide ukazuje jen kód*
@@ -1533,18 +1533,18 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.41** Co může znamenat, že se vám nedaří vymyslet vhodný název metody?
 - A) Špatný návrh: metoda dělá víc věcí, nebo nemáte jasno, co má dělat ✅
-- B) Že je potřeba název prodloužit, aby obsahoval všechny kroky, které metoda provádí
+- B) Že je potřeba název prodloužit, aby popsal jednotlivé kroky metody
 
 *Slide 63*
 
 **5.42** Co říká pravidlo „One Word per Concept“?
-- A) Každý koncept z domény má mít v kódu vlastní třídu pojmenovanou jediným slovem, např. Order nebo User
+- A) Koncept z domény má mít v celém kódu vlastní třídu pojmenovanou jediným slovem, např. Order nebo User
 - B) Pro jeden koncept používat v celém kódu jedno slovo, ne střídat fetch, retrieve, get, read a find ✅
 
 *Slide 65*
 
 **5.44** Proč nejsou vhodné parametry typu boolean?
-- A) Zabírají v paměti víc místa než výčtový typ (enum) a zpomalují volání, např. `newTable(name, db, true)`
+- A) Zabírají v paměti víc místa než enum a zpomalují volání, např. `newTable(name, db, true)`
 - B) Při volání není zřejmé, co `true` znamená; čitelnější je enum, např. `TableType.GLOBAL_TEMPORARY` ✅
 
 *Slide 68*
@@ -1574,7 +1574,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 32 · doplněno: slide uvádí jen zkratku*
 
 **5.50** Co je „GoF“ v souvislosti s návrhovými vzory?
-- A) Group of Frameworks (sada nejpoužívanějších programovacích frameworků a knihoven)
+- A) Group of Frameworks (sada frameworků a knihoven s hotovými návrhovými vzory)
 - B) Gang of Four (čtyři autoři knihy s katalogem základních návrhových vzorů) ✅
 
 *Slide 36 · doplněno: slide uvádí jen „GOF“*
@@ -1790,7 +1790,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 7*
 
 **6.5** Jaký je cíl statického testování?
-- A) Najít problémy, které se projeví za běhu v každém prostředí, např. pády a pomalou odezvu
+- A) Najít problémy, které se projeví teprve za běhu, a to v každém prostředí, kde SW poběží
 - B) Brzy odhalit problémy v každé fázi SW cyklu, a tím zabránit zdražení a prodloužení dodávky ✅
 
 *Slide 7*
@@ -1821,7 +1821,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.10** Co je problém při použití kopie produkčních dat jako testovacích dat?
 - A) Obsahují osobní a citlivé údaje a hrozí, že se test dotkne skutečných klientů (např. e-maily, SMS) ✅
-- B) Neobsahují okrajové a chybné hodnoty, protože v produkci jsou většinou platná data (např. neplatný formát telefonu)
+- B) Chybí v nich okrajové a chybné hodnoty, protože je produkce nepustí (např. špatný telefon)
 
 *Slide 11 · doplněno: slide jen klade otázku*
 
@@ -1899,7 +1899,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.25** Proč jsou white box testy křehčí než black box?
 - A) Protože změna implementace testy rozbije, jsou svázané s tím, jak je kód napsaný ✅
-- B) Protože vyžadují víc vstupních dat a jejich příprava se musí při změně zadání opakovat
+- B) Protože testy vyžadují víc vstupních dat, jejichž příprava se musí opakovat
 
 *Slide 25*
 
@@ -1910,14 +1910,14 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 26*
 
 **6.27** Systém prodává jízdenky: děti do 6 let zdarma, mládež a studenti do 26 let za 150 Kč, dospělí od 18 do 60 let za 800 Kč, důchodci od 60 let za 40 Kč. Co je na tomto zadání z hlediska tříd ekvivalence problém?
-- A) Třídy jsou příliš široké (např. dospělí od 18 do 60 let), takže je nutné je rozdělit na užší podtřídy po pěti letech
+- A) Třídy jsou příliš široké (např. dospělí do 60 let), takže zadání musí mládež i dospělé dělit po pěti letech
 - B) Třídy se překrývají (mládež do 26 zasahuje do dětí i dospělých, věk 60 patří dvěma třídám), takže zadání je nutné upřesnit ✅
 
 *Slide 26 · doplněno: slide jen klade otázku „Kolik testů?“*
 
 **6.28** Heslo musí mít 8 až 15 znaků. Které délky hesla ověří analýza hraničních hodnot?
 - A) Délky 7, 8, 15 a 16 znaků, tedy hranice a nejbližší hodnoty mimo třídu ✅
-- B) Délky 8 a 15 znaků a jednu prostřední hodnotu, např. 12, která zastupuje celou třídu
+- B) Hraniční délky 8 a 15 znaků a prostřední hodnotu 12, která zastupuje třídu
 
 *Slide 27 · doplněno: slide jen klade otázku „Kolik testů?“*
 
@@ -1947,13 +1947,13 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.33** Které techniky testování jsou založené na zkušenostech?
 - A) Odhadování chyb a průzkumné (exploratory) testování, které stojí na zkušenosti testera ✅
-- B) Třídy ekvivalence a analýza hraničních hodnot, které stojí na dlouholeté zkušenosti testerů
+- B) Testování tříd ekvivalence a hraničních hodnot (boundary values), které stojí na zkušenosti
 
 *Slide 31*
 
 **6.34** Varianta I našla před releasem 100 stejně závažných chyb (všechny ve funkci A) a později unikly 3 × 16 = 48 chyb (po 16 ve funkcích B, C, D). Varianta II našla před releasem 74 chyb (50 ve funkci A a po 8 ve funkcích B, C, D) a později unikla dalších 74 chyb. Která varianta je lepší?
-- A) Obě jsou stejně dobré, protože celkem našly stejný počet chyb (148)
-- B) Varianta I: našla víc chyb před releasem a méně jich uniklo ✅
+- A) Varianty jsou rovnocenné: co která našla před releasem a co jí později uniklo, dá stejný součet
+- B) Varianta I: našla před releasem víc chyb a později jich k uživatelům uniklo méně ✅
 
 *Slides 32–33 · doplněno: slide odpověď výslovně neuvádí, vyplývá z čísel*
 
@@ -2103,7 +2103,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.59** Co je průzkumné (exploratory) testování?
 - A) Neformální testy, které se navrhují a vyhodnocují dynamicky během testování ✅
-- B) Úvodní testy před projektem, které zkoumají zadání a hledají v něm nejasnosti
+- B) Úvodní testování před projektem, které zkoumá zadání a hledá v něm nejasnosti
 
 *Slide 31*
 
@@ -2159,7 +2159,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 **8.5** Jak vypadal původní stav projektu IB (internetové bankovnictví) před změnou metodiky?
 - A) Dokumentace v Enterprise Architectu, testy v HP ALM (Application Lifecycle Management) a miniteamy odpovědné za dodávku funkcionality
-- B) Textová dokumentace pouze inkrementálně, vývoj oddělený od testů a testy v Excelu s až 7 překrývajícími se koly ✅
+- B) Textová dokumentace psaná inkrementálně, vývoj oddělený od testů a testy v Excelu s až 7 překrývajícími se koly ✅
 
 *Slides 19–20*
 
@@ -2201,7 +2201,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 **8.12** Jaké nevýhody měla automatizace testů v IB (internetové bankovnictví)?
 - A) Velká pracnost (tvorba i údržba skriptů) a náchylnost na stav testovacího prostředí ✅
-- B) Nutnost drahých licencí a nižší pokrytí funkcí než při ručním testování
+- B) Nutnost drahých licencí (nákup i obnova) a nižší pokrytí funkcí než při ručním testování
 
 *Slide 42*
 
@@ -2218,7 +2218,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 *Slide 45*
 
 **8.15** Jaké byly přínosy organizačních změn (miniteamů) v projektu IB (internetové bankovnictví)?
-- A) Rychlejší vývoj nových funkcí, nižší náklady na licence nástrojů a méně defektů nalezených v produkci
+- A) Rychlejší vývoj funkcí, nižší náklady projektu na licence a méně defektů v produkci
 - B) Vyšší kvalita při předání do testů, méně kol a testů, nižší chybovost a méně lidí na projektu ✅
 
 *Slide 44*
@@ -2284,8 +2284,8 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 5*
 
 **9.4** Jaký model SDLC (Software Development Lifecycle) typicky odpovídá údržbě?
-- A) „Miniwaterfall“: velká znalost systému, menší rozsah změn a velká efektivita ✅
-- B) Agilní vývoj ve sprintech: malé změny, velká znalost systému a nízká potřeba plánování
+- A) Miniwaterfall: velká znalost systému, menší rozsah změn a velká efektivita ✅
+- B) Agilní sprinty: malé změny, velká znalost systému a málo plánování předem
 
 *Slide 8*
 
@@ -2321,7 +2321,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 **9.10** Co charakterizuje akceschopný tým údržby?
 - A) Pokrývá všechny aktivity SW inženýrství, zná systém, udržuje a předává know-how a dodává v podstatě konstantní výkon ✅
-- B) Skládá se z externích specialistů na jednotlivé technologie, kteří se podle potřeby střídají; znalost systému drží dokumentace
+- B) Skládá se z externích specialistů na všechny technologie, kteří se střídají; znalost drží v podstatě dokumentace
 
 *Slide 20*
 
@@ -2404,7 +2404,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 27*
 
 **9.26** Co je rámcová smlouva mezi dodavatelem a zákazníkem po dodání systému?
-- A) Smlouva definující záruku na dodaný systém (např. dobu záruky, bezplatné opravy vad a nároky při neodstranění vady)
+- A) Smlouva definující záruku dodavatele na systém (např. dobu záruky, opravy vad a nároky z nich)
 - B) Smlouva definující závazky dodavatele k údržbě a rozvoji systému (např. pohotovost, opravy chyb, změny aplikací) ✅
 
 *Slides 29–30*
@@ -2453,7 +2453,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.1** Co se musí stát, než se změna dostane do produkce?
 - A) Musí být implementována, někde otestována a akceptována a nasazena do produkce ✅
-- B) Musí být implementována a commitnuta do hlavní větve, odkud ji převezme provoz
+- B) Musí být implementována a commitnuta do větve, odkud ji do produkce převezme provoz
 
 *Slide 5*
 
@@ -2464,8 +2464,8 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 6 · doplněno: slide obsahuje jen obrázek*
 
 **10.3** Jaký problém nastává při testování opravy produkce, když se na akceptačním prostředí mezitím testuje novější verze?
-- A) Oprava produkční verze X se musí testovat na akceptačním prostředí, kde už je novější verze X+1 ✅
-- B) Testování opravy zdvojnásobí zátěž akceptačního prostředí, takže nestačí jeho výkon
+- A) Opravu produkční verze je nutné testovat na akceptačním prostředí, na kterém už běží novější verze ✅
+- B) Oprava produkční verze vedle testování novější zdvojnásobí zátěž akceptačního prostředí a přetíží ho
 
 *Slide 8*
 
@@ -2482,20 +2482,20 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 13*
 
 **10.6** Proč nedělat build, test a nasazení ručně?
-- A) Člověk se může „uklepnout“ a ruční práce je pomalejší, hůř opakovatelná a méně bezpečná než automatizace ✅
-- B) Ruční nasazení neumožňuje návrat k předchozí verzi a vynucuje odstávku, takže se nehodí pro nepřetržitý provoz
+- A) Člověk se může uklepnout a ruční práce je pomalejší, hůř opakovatelná a méně bezpečná než automatizace ✅
+- B) Ruční nasazení neumožňuje návrat k předchozí verzi a vynucuje odstávku i u systémů s nepřetržitým provozem
 
 *Slide 14*
 
 **10.7** Co by se mělo ve vývoji a provozu automatizovat?
-- A) Jen opakované testy a sestavení, protože nasazení vyžaduje lidský dohled
+- A) Automatizovat jen opakované testy a sestavení, protože nasazení vyžaduje lidský dohled
 - B) Vše, co lze automatizovat: generování kódu a dokumentace, testy, sestavení i nasazení ✅
 
 *Slide 16*
 
 **10.8** Co je DevOps?
 - A) Forma vývojového cyklu v malých, maximálně automatizovaných krocích (deployment pipeline) s jedním procesem pro všechna prostředí ✅
-- B) Samostatné oddělení provozu (operations), které přebírá hotový software od vývoje a zajišťuje jeho nasazení
+- B) Samostatné oddělení provozu (operations), které přebírá od vývoje veškerý hotový software a zajišťuje jeho nasazení
 
 *Slide 17*
 
@@ -2518,14 +2518,14 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 22*
 
 **10.12** Co je Strangler Pattern?
-- A) Omezení počtu souběžných požadavků: příliš zatížený monolit se „škrtí“, aby se nepřetížil
+- A) Omezení počtu souběžných požadavků: příliš zatížený monolit se škrtí, aby se nepřetížil
 - B) Postupná náhrada monolitu: za abstrakcí se části přesouvají do nových služeb, až starý systém zanikne ✅
 
 *Slide 26*
 
 **10.13** Jak začít se změnou architektury a release cyklu směrem k DevOps?
-- A) Vybrat oblasti, kde přinese změna nejvíc (podle metrik), a postupovat „z obou stran“ ✅
-- B) Nejdřív zkrátit release cyklus (např. na týden) a architekturu upravit až podle potíží
+- A) Vybrat oblasti, kde přinese změna nejvíc (podle metrik), a postupovat z obou stran ✅
+- B) Nejdřív zkrátit release cyklus (na týdenní) a architekturu upravit až podle potíží
 
 *Slide 28*
 
@@ -2542,8 +2542,8 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 38*
 
 **10.17** Co je nezbytnou prerekvizitou bezodstávkového nasazování?
-- A) Vyspělá automatizace nasazení („one click deployment“), aby šla verze nasadit na všechny nody bez ručních kroků ✅
-- B) Dostatečná rezerva výkonu serverů, aby nasazení neovlivnilo odezvu (např. dvojnásobná kapacita)
+- A) Vyspělá automatizace nasazení (one click deployment), aby šla verze nasadit na všechny nody bez ručních kroků ✅
+- B) Dostatečná rezerva serverů (dvojnásobná kapacita), aby všechny nody zvládly nasazení bez zpomalení
 
 *Slide 40*
 
@@ -2555,12 +2555,12 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.19** Jak funguje blue/green nasazení?
 - A) Verze B se nasadí vedle verze A a poté se provoz přepne na B ✅
-- B) Verze B se zpřístupní části uživatelů a poté všem ostatním
+- B) Verze B se zpřístupní části uživatelů a poté i zbytku
 
 *Slide 42*
 
 **10.20** Jak funguje canary nasazení?
-- A) Verze B dostává kopii reálného provozu, ale její odpovědi uživatelé nevidí
+- A) Verze B dostává kopii reálného provozu, a její odpovědi uživatelé nevidí
 - B) Verze B se nejdřív zpřístupní podmnožině uživatelů a poté se plně rozšíří ✅
 
 *Slide 42*
@@ -2603,7 +2603,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.28** Co je stage (staging) prostředí a kde v pipeline leží?
 - A) Předprodukční prostředí co nejvíc podobné produkci (konfigurace, data), kde se verze naposledy ověří před nasazením (např. akceptační test) ✅
-- B) Prostředí, kde vývojáři zkoušejí rozpracovaný kód ještě před odevzdáním do VCS (version control system) a před CI (continuous integration)
+- B) Prostředí co nejvíc podobné počítači vývojáře, kde se rozpracovaný kód zkouší před odevzdáním do VCS (version control system), např. unit testy
 
 *Slide 34 · doplněno: slide uvádí jen název „xStage Env.“ a význam „x“ nevysvětluje (předprodukční prostředí viz slide 5)*
 
@@ -2621,7 +2621,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.31** Čím se liší Continuous Delivery a Continuous Deployment?
 - A) Delivery: změna je připravena k nasazení, ale do produkce ji pouští člověk; Deployment: nasazení do produkce proběhne automaticky po průchodu pipeline ✅
-- B) Delivery: změna se automaticky ověří na testu a pro produkci se chystá až před releasem; Deployment: nasazení proběhne automaticky po průchodu pipeline
+- B) Delivery: změna se automaticky ověří na testu, ale pro produkci se chystá až před releasem; Deployment: nasazení proběhne automaticky po průchodu pipeline
 
 *Slide 31 · doplněno: slide ukazuje jen rozsah kroků (po Release, po Deploy)*
 
@@ -2692,7 +2692,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.1** Proč psát dokumentaci?
-- A) Aby šlo doložit zákazníkovi, že projekt probíhal podle schválené metodiky, a splnit požadavky auditu
+- A) Aby dokumenty zákazníkovi doložily, že projekt probíhal podle schválené metodiky, a prošel audit
 - B) Člověk zapomíná, dokumenty ne; je komunikačním prostředkem, záznamem dohod a zdrojem informací ✅
 
 *Slide 4*
@@ -2705,12 +2705,12 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.3** Co popisuje procesní dokumentace?
 - A) Proces vývoje a údržby konkrétního SW produktu: plány, odhady, zprávy a pracovní dokumenty ✅
-- B) Souhrn doporučených postupů a procesů tvorby SW používaný napříč organizací
+- B) Dokumentovaný souhrn doporučených postupů a procesů tvorby SW pro organizaci
 
 *Slides 5, 8*
 
 **11.4** Jaký je typický problém metodické dokumentace?
-- A) Jak propagovat změny v metodikách mezi všechny týmy ✅
+- A) Jak propagovat změny v metodikách mezi týmy ✅
 - B) Že zastarává stejně rychle jako pracovní dokumenty
 
 *Slide 6*
@@ -2722,7 +2722,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 9*
 
 **11.6** Co patří do systémové (ne uživatelské) produktové dokumentace?
-- A) Introductory manual, functional description, system reference manual a administrator’s manual
+- A) Dokumenty introductory manual, functional description, system reference manual a administrator’s manual
 - B) Specifikace, architektura, design, zdrojový kód s komentáři, validační dokumenty a dokumenty údržby ✅
 
 *Slide 10*
@@ -2740,7 +2740,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 11*
 
 **11.9** Proč je udržet dokumentaci konzistentní netriviální?
-- A) Protože vzniká v různých nástrojích a formátech, takže je nutné hlídat konzistentní převody mezi nimi
+- A) Protože dokumentace vzniká v různých nástrojích a formátech, takže je nutné hlídat konzistentní převody mezi nimi
 - B) Protože dokumentace nabízí mnoho pohledů na systém, které se v mnohém překrývají a musí zůstat konzistentní ✅
 
 *Slide 13*
@@ -2759,7 +2759,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.12** Co pomáhá orientaci v rychle rostoucí dokumentaci?
 - A) Jeden souhrnný dokument pro celý systém, společný jazyk, revize po releasu a fulltext
-- B) Jednotné šablony a jazyk, logická struktura, jasné místo uložení, generátory a „rozcestník“ ✅
+- B) Jednotné šablony a jazyk, logická struktura, jasné místo uložení, generátory a rozcestník ✅
 
 *Slide 18*
 
@@ -2770,7 +2770,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slides 21–23*
 
 **11.14** Vyžaduje agilní vývoj dokumentaci?
-- A) Ano: manifest upřednostňuje fungující software před obsáhlou (comprehensive) dokumentací, ne před dokumentací vůbec ✅
+- A) Ano: manifest upřednostňuje fungující software před obsáhlou (comprehensive) dokumentací, ne před dokumentací jako takovou ✅
 - B) Ne, manifest dává přednost fungujícímu software (working software) před dokumentací, takže ji nevyžaduje
 
 *Slide 24*
@@ -2788,14 +2788,14 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 31*
 
 **11.17** Co je smyslem konfiguračního řízení?
-- A) Nastavení parametrů prostředí a konfiguračních souborů (např. adres databází) pro všechna nasazení a verze
+- A) Nastavení a zálohování parametrů prostředí a konfiguračních souborů pro všechna nasazení a provozované verze
 - B) Identifikovat, evidovat a řídit SW položky, zajistit jejich integritu a to, že se použijí jen schválené položky a změny ✅
 
 *Slide 32*
 
 **11.18** Jak má vypadat jednotný název souboru dokumentu v konfiguračním řízení?
 - A) `YYYY-MM-DD_Unit-ProjectID-AreaID-version.extension`, s verzí shodnou s hlavičkou dokumentu ✅
-- B) `ProjectID_AreaID_Unit_YYYYMMDD.extension`, s verzí uvedenou jen v hlavičce dokumentu
+- B) `ProjectID_AreaID_Unit_YYYYMMDD.extension`, s verzí v hlavičce dokumentu místo v názvu
 
 *Slide 33*
 
@@ -2824,7 +2824,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 46*
 
 **11.23** Kdy se typicky ověří, zda konfigurační řízení funguje?
-- A) Při pravidelném auditu před každým release, kdy se kontroluje shoda verzí v dokumentaci
+- A) Při auditu před releasem, kdy se kontroluje shoda verzí v dokumentaci
 - B) Při havárii či selhání: vychází se ze stavu zálohy a aplikují se změny ✅
 
 *Slide 47*
@@ -2843,7 +2843,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.26** Co znamená zkratka ITSM v souvislosti s konfiguračním řízením?
 - A) IT Service Management (řízení IT služeb) ✅
-- B) IT System Modeling (modelování IT systémů)
+- B) IT System Modeling (modelování pro řízení IT)
 
 *Slide 36 · doplněno: slide uvádí jen „ITIL / ITSM“*
 
@@ -2867,7 +2867,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.30** Co je revision number ve verzovacím systému?
 - A) Identifikátor jedné uložené změny v repozitáři, který přidělí verzovací systém při commitu (např. r1042 v SVN (Subversion)) ✅
-- B) Číslo vydané verze produktu ve tvaru MAJOR.MINOR.PATCH, které tým zvolí a zapíše při jejím vydání (např. 2.4.1)
+- B) Číslo vydané verze ve tvaru MAJOR.MINOR.PATCH, které tým při vydání zapíše do verzovacího systému (např. 2.4.1)
 
 *Slide 39 · doplněno: slide uvádí jen název „revision number“ mezi prostředky kontroly verzí*
 
@@ -2914,7 +2914,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 5*
 
 **12.2** Jak se role TL (team leader) promítá do Scrumu?
-- A) TL odpovídá product ownerovi, který určuje priority a rozhoduje o rozsahu
+- A) TL za všechny „vývojáře“ zpravidla odpovídá product ownerovi, který určuje priority a rozsah
 - B) Všichni jsou „vývojáři“ v samoorganizujícím se týmu a ideálně má každý člen schopnosti TL ✅
 
 *Slide 7*
@@ -2968,8 +2968,8 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 18*
 
 **12.11** Úkol odhadnutý na 8,66 MD (man-day) byl hotový za 6,16 MD (o 30 % rychleji). Lze z toho usoudit, že i ostatní úkoly budou o 30 % rychlejší?
-- A) Ne, plán se neustále mění a TL (team leader) musí reagovat; jeden úkol nic nedokazuje ✅
-- B) Ano, rychlost týmu je zhruba konstantní, takže zbylé úkoly stačí odhadnout o 30 % níž a plán se zkrátí
+- A) Ne, plán se neustále mění a vedoucí týmu na to musí reagovat; jeden úkol nic nedokazuje ✅
+- B) Ano, tým pracuje neustále stejně rychle, takže zbylé úkoly stačí odhadnout o tolik níž
 
 *Slide 20*
 
@@ -2986,7 +2986,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 22*
 
 **12.14** Co je „šedá zóna“ při práci s rozsahem?
-- A) Nejasná hranice toho, co je a co není ve scope (změnový požadavek vs. „favour“); je potřeba to evidovat ✅
+- A) Nejasná hranice toho, co je a co není ve scope (změnový požadavek vs. favour); je potřeba to evidovat ✅
 - B) Nejasná hranice toho, kdo v týmu za kterou část scope odpovídá (vývojář vs. analytik); je potřeba to evidovat
 
 *Slide 24*
@@ -3022,7 +3022,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 36*
 
 **12.21** Jak se má TL (team leader) bránit přetížení a vyhoření?
-- A) Nenechat si „naložit“ (teorém plavajícího osla), vhodně volit odpovědnosti za úlohy, mít zástupce a delegovat ✅
+- A) Nenechat si naložit (teorém plavajícího osla), vhodně volit odpovědnosti za úlohy, mít zástupce a delegovat ✅
 - B) Mít přehled o dění v týmu (jít mu příkladem), být prvním místem pro jeho dotazy a mít zástupce na nepřítomnost
 
 *Slide 39*
