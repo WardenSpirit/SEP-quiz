@@ -5,8 +5,8 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 
 ## Pravidla pro podobu otázek
 
-1. **Formát.** Zadání `**N.M** text`, pod ním dvě možnosti `- A)` a `- B)`, správná je označená ` ✅` na konci řádku, pak řádek `*Slide N*`. Zatím jen dvě možnosti (skript zvládá i víc, ale nepřidávat). Číslo je identifikátor otázky, váží se na něj statistiky skriptu, a existující otázky se nepřečíslovávají. Přepsaná otázka dostane nové číslo (další volné na konci přednášky) jen tehdy, když se změní význam zadání nebo význam správné odpovědi (pomůcka: kdo znal správnou odpověď před úpravou, musí podle toho poznat i tu po úpravě). Úprava špatné možnosti ani přeformulování se stejným významem číslo nemění. Číslo smazané nebo nahrazené otázky se nepoužije pro jinou; vrátí-li se otázka se stejným významem zadání i správné odpovědi, dostane ho zpět.
-2. **Zadání je srozumitelné samo o sobě.** Žádné „podle shrnutí“, „na slidu“, „v příkladu“, „v ukázce“, „podle přednášky“. Týká-li se otázka příkladu, grafu nebo případové studie, zadání ji pojmenuje (např. „v případové studii IB České spořitelny“) a uvede údaje potřebné k odpovědi (čísla, kód, zadání).
+1. **Formát.** Zadání `**N.M** text`, pod ním dvě možnosti `- A)` a `- B)`, správná je označená ` ✅` na konci řádku, pak řádek `*Slide N*`. Zatím jen dvě možnosti (skript zvládá i víc, ale nepřidávat). Číslo je identifikátor otázky, váží se na něj statistiky skriptu. Dokud otázka zkouší tutéž znalost, číslo jí zůstává (i po přeformulování, výměně špatné možnosti nebo prohození zadání se správnou odpovědí). Začne-li zkoušet jinou, dostane nové (další volné na konci přednášky). Číslo se nepoužije pro jinou znalost; vrátí-li se otázka na tutéž, dostane ho zpět.
+2. **Zadání je srozumitelné samo o sobě a určuje odpověď jednoznačně.** Žádné „podle shrnutí“, „na slidu“, „v příkladu“, „v ukázce“, „podle přednášky“. Týká-li se otázka příkladu, grafu nebo případové studie, zadání ji pojmenuje (např. „v případové studii IB České spořitelny“) a uvede údaje potřebné k odpovědi (čísla, kód, zadání). Závisí-li správná odpověď na okolnosti (o jaký systém jde, o jaký druh chyby), zadání ji uvede; u jedné hodnoty za různorodé případy řekne, že jde o průměr (nestačí „Kolik stála jedna chyba?“, když jsou chyby různých druhů). Zadání je gramaticky správně (ne „Kolik a jaká prostředí…“, protože „kolik“ a „jaká“ chtějí jiný pád).
 3. **Ptát se na pojem nebo fakt, ne na to, co řekla přednáška.** Zdroj uvést jen u tvrzení konkrétního autora nebo standardu (Fowler, IEEE, ISO/IEC 14764, metodika Profinitu) a pojmenovat ho.
 4. **Obě možnosti zhruba stejně dlouhé a stejně konkrétní.** Rozdíl délky do cca 25 %. V celém souboru nesmí být správná možnost systematicky delší ani kratší: tam, kde se délky liší, je správná delší zhruba v polovině otázek, a to i mezi otázkami s nápadnějším rozdílem (nad 10 %). Jinak se dá tipovat podle délky. Má-li jedna možnost konkrétní údaje (čísla, roky, příklady, citace, rozvinutí v závorkách), má je i druhá, jinak správnou odpověď prozradí právě podrobnost.
 5. **Špatná odpověď je věrohodná**, ne zjevný nesmysl: záměna se sousedním pojmem (ideálně z téže přednášky), opak, nebo správné tvrzení o něčem jiném. Zároveň nesmí být správná ani obhajitelná.
@@ -17,7 +17,7 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 10. **Otázky na význam zkratky** mají obě možnosti ve tvaru rozvinutí a českého vysvětlení v závorce, aby se nelišily konkrétností. Špatné rozvinutí sedí na zkratku stejně dobře jako správné: každému písmenu odpovídá slovo (nebo část slova, jako W v SoftWare) na stejném místě, aby ho nešlo vyřadit pouhým porovnáním písmen (u SWEBOK nestačí „Software Engineering Benchmark Kit“, protože chybí slovo na O).
 11. **Špatná odpověď se správnou soutěží.** Popisuje totéž téma a stejný druh tvrzení (jiný obsah téhož pojmu, sousední pojem, opak), ne jiné téma. Nesmí jít vyřadit jen proto, že neladí s významem pojmu v zadání (např. „jednorázová“ u rámcové smlouvy, „jednou týdně“ u daily scrumu). Kdo látku nezná, nesmí správnou odpověď odvodit z překladu nebo doslovného významu názvů. To platí i pro opak a prohození definic dvou pojmů, když samy názvy říkají, co ke kterému patří (response time je o reakci, fix-time o opravě). Pak se ptát na to, co z názvu neplyne (např. podle čeho se fix-time stanovuje). Správná odpověď neopakuje slova ze zadání víc než špatná.
 12. **Obě možnosti mají stejný tón.** Umírněná slova (rozumně, přiměřeně, zpravidla, typicky, do určité míry, „ale“) mají obě možnosti, nebo žádná; totéž platí pro absolutní slova (vždy, nikdy, jen, pouze, každý, všechny, co nejvíc, automaticky). Jinak se správná odpověď pozná podle tónu, ne podle znalosti.
-13. **Každý pojem z látky jde z otázek definovat.** Kdo zná správné odpovědi na všechny otázky o pojmu (technice, roli, dokumentu, metrice apod.), musí umět říct, co to je a čím se liší od sousedních pojmů. Každý pojem, který se objeví v zadání nebo v možnostech, proto potřebuje otázku, jejíž správnou odpovědí je jeho definice (typicky „Co je X?“), nebo několik otázek, jejichž správné odpovědi ji dohromady pokryjí celou. Nestačí otázky jen na výhody, použití, příklady nebo dílčí vlastnosti, ani samotné rozvinutí zkratky. Definuje se pojem z látky, ne obecná slova (software, tým, zákazník). Plyne-li z názvu část definice, otázka rozlišuje ve zbytku (pravidlo 11); plyne-li z něj celá, definiční otázka potřeba není. Pokud definici neuvádí slidy, doplnit ji podle pravidla 8.
+13. **Každý pojem z látky jde z otázek definovat.** Kdo zná správné odpovědi na všechny otázky o pojmu (technice, roli, dokumentu, metrice apod.), musí umět říct, co to je a čím se liší od sousedních pojmů. Každý pojem, který se objeví v zadání nebo v možnostech, proto potřebuje otázku, která ho spojí s jeho definicí v kterémkoli směru („Co je X?“ i „Jak se říká tomu, že …?“), nebo několik otázek, jejichž správné odpovědi definici dohromady pokryjí celou. Nestačí otázky jen na výhody, použití, příklady nebo dílčí vlastnosti, ani samotné rozvinutí zkratky. Ptá-li se některá otázka na jednu část celku s danou skladbou (sloupce registru, fáze, role), musí správné odpovědi vyjmenovat i všechny jeho části (vedle otázky na sloupec „mitigace“ i otázka na seznam sloupců). Definuje se pojem z látky, ne obecná slova (software, tým, zákazník). Plyne-li z názvu část definice, otázka rozlišuje ve zbytku (pravidlo 11); plyne-li z něj celá, definiční otázka potřeba není. Pokud definici neuvádí slidy, doplnit ji podle pravidla 8.
 
 ---
 
@@ -307,9 +307,9 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 12*
 
-**2.9** Co vyjadřuje „kužel nejistoty“ u odhadů?
-- A) Nejistota odhadu roste s délkou projektu, takže nejpřesnější je odhad udělaný na samém začátku
-- B) Nejistota odhadu je největší na začátku a zužuje se, jak se upřesňuje zadání a projekt postupuje ✅
+**2.9** Jak se říká tomu, že nejistota odhadu je největší na začátku projektu a zužuje se, jak se upřesňuje zadání a projekt postupuje?
+- A) Klín nejistoty
+- B) Kužel nejistoty ✅
 
 *Slide 13 · doplněno: slide uvádí jen pojem*
 
@@ -1022,7 +1022,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slides 33–34*
 
 **4.23** Co patří k základní práci projektového manažera?
-- A) Osobně programovat nejnáročnější části systému, jít tak týmu příkladem a dohlížet, aby stihl daný termín
+- A) Řídit výkon svých lidí, držet se původního plánu, mít jasno v termínech, závazcích, zdrojích a rizicích, jasně reportovat nahoru a dolů předávat úkoly
 - B) Starat se o své lidi, mít aktuální plán, mít jasno v termínech, závazcích, zdrojích a rizicích a jasně reportovat dolů i nahoru ✅
 
 *Slide 36*
@@ -1947,7 +1947,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 *Slide 15*
 
-**8.4** Kolik a jaká testovací prostředí jsou potřeba minimálně?
+**8.4** Kolik testovacích prostředí je při testování IB (internetové bankovnictví) potřeba minimálně a která to jsou?
 - A) Tři: AT (vývojové), INT (integrační) a PRS (podpora produkce) ✅
 - B) Čtyři: DEV (vývoj), INT (integrace), PRE (test) a PROD (provoz)
 
@@ -2001,11 +2001,11 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 *Slide 42*
 
-**8.13** Kolik stála podle vyhodnocení příčin chyb v projektu IB (internetové bankovnictví) jedna chyba?
+**8.13** Kolik stála v projektu IB (internetové bankovnictví) jedna chyba v průměru přes všechny kategorie příčin?
 - A) Zhruba půl člověkodne, tedy 0,5 MD (man-day) ✅
 - B) Zhruba pět člověkodnů, tedy 5 MD (man-day)
 
-*Slide 43*
+*Slide 43 · doplněno: slide uvádí jednu cenu chyby nad grafem všech kategorií, že jde o průměr, z toho vyplývá*
 
 **8.14** Jak se v projektu IB (internetové bankovnictví) vyvíjel počet chyb na dev MD (man-day vývojáře) mezi verzemi v26 a v29?
 - A) Klesl z 2,48 (v26) na 0,81 (v29) ✅
@@ -2822,4 +2822,10 @@ Soubor: `přednášky/12_Teamleading.pdf`
 - B) Relativní jednotka velikosti položky ve srovnání s ostatními položkami ✅
 
 *Slide 30 · doplněno: slide story points jen zmiňuje*
+
+**12.30** Jaké sloupce má vzorový registr rizik Profinitu?
+- A) ID, popis rizika, odpovědnost, termín pro řešení, pravděpodobnost, závažnost, důsledek, mitigace, nahlášeno, aktualizováno a řešení rizika ✅
+- B) ID, popis rizika, kategorie, nahlašovatel, pravděpodobnost, náklady na dopad, priorita, mitigace, stav, datum uzavření a poučení z rizika
+
+*Slide 27*
 
