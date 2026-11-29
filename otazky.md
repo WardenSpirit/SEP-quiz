@@ -1057,8 +1057,8 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slide 45*
 
-**4.30** Co je potřeba zvládnout dřív, než PM (project manager) stihne všechny své povinnosti?
-- A) Ovládnutí nástrojů pro řízení projektů, aby šel každý plán rychle měnit
+**4.30** Co musí PM (project manager) zvládnout, aby stíhal všechny své povinnosti?
+- A) Práci s nástroji pro řízení projektů, aby šel každý plán rychle měnit
 - B) Organizaci vlastního času; každý má své limity a hrozí riziko vyhoření ✅
 
 *Slide 51*
@@ -1249,7 +1249,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 *Slide 27*
 
-**5.16** Metody ověřHeslo, vytvořUživatele, tiskniFakturu a tiskniObjednávku jsou rozdělené buď do Service1 (ověřHeslo + tiskniFakturu) a Service2 (vytvořUživatele + tiskniObjednávku), nebo do UserService (ověřHeslo + vytvořUživatele) a PrintService (tiskniFakturu + tiskniObjednávku). Které rozdělení je lepší?
+**5.16** Je lepší rozdělit metody ověřHeslo, vytvořUživatele, tiskniFakturu a tiskniObjednávku do tříd Service1 (ověřHeslo + tiskniFakturu) a Service2 (vytvořUživatele + tiskniObjednávku), nebo do tříd UserService (ověřHeslo + vytvořUživatele) a PrintService (tiskniFakturu + tiskniObjednávku)?
 - A) První: každá třída pokrývá víc oblastí, takže je univerzálnější a lépe znovupoužitelná
 - B) Druhé: metody ve třídě věcně souvisí (vysoká soudržnost) a každá třída závisí jen na jedné další třídě ✅
 
