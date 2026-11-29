@@ -5,7 +5,7 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 
 ## Pravidla pro podobu otázek
 
-1. **Formát.** Zadání `**N.M** text`, pod ním dvě možnosti `- A)` a `- B)`, správná je označená ` ✅` na konci řádku, pak řádek `*Slide N*`. Zatím jen dvě možnosti (skript zvládá i víc, ale nepřidávat). Čísla otázek se nepřečíslovávají, váží se na ně statistiky skriptu.
+1. **Formát.** Zadání `**N.M** text`, pod ním dvě možnosti `- A)` a `- B)`, správná je označená ` ✅` na konci řádku, pak řádek `*Slide N*`. Zatím jen dvě možnosti (skript zvládá i víc, ale nepřidávat). Číslo je identifikátor otázky, váží se na něj statistiky skriptu: existující otázky se nepřečíslovávají. Změní-li se význam samotného zadání, jde o jinou otázku: dostane nové číslo (další volné na konci přednášky). Samotná úprava možností nebo formulace se stejným významem číslo nemění. Čísla smazaných a nahrazených otázek se znovu nepoužívají.
 2. **Zadání je srozumitelné samo o sobě.** Žádné „podle shrnutí“, „na slidu“, „v příkladu“, „v ukázce“, „podle přednášky“. Týká-li se otázka příkladu, grafu nebo případové studie, zadání ji pojmenuje (např. „v případové studii IB České spořitelny“) a uvede údaje potřebné k odpovědi (čísla, kód, zadání).
 3. **Ptát se na pojem nebo fakt, ne na to, co řekla přednáška.** Zdroj uvést jen u tvrzení konkrétního autora nebo standardu (Fowler, IEEE, ISO/IEC 14764, metodika Profinitu) a pojmenovat ho.
 4. **Obě možnosti zhruba stejně dlouhé a stejně konkrétní.** Rozdíl délky do cca 25 %, správná nesmí být systematicky delší. Má-li jedna možnost konkrétní údaje (čísla, roky, příklady, citace, rozvinutí v závorkách), má je i druhá, jinak správnou odpověď prozradí právě podrobnost.
@@ -127,24 +127,6 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 *Slide 19*
 
-**1.18** Co se dělá ve fázi Act cyklu PDCA (Plan-Do-Check-Act, Demingův cyklus)?
-- A) Řešení se rozpracuje do podoby přístupu použitelného i jinde v organizaci ✅
-- B) Navržené řešení se poprvé vyzkouší v praxi, aby se ověřila jeho účinnost
-
-*Slide 20*
-
-**1.19** Co se dělá ve fázi Do cyklu PDCA (Plan-Do-Check-Act)?
-- A) Navržené řešení se vyzkouší, aby se ověřilo, zda je opravdu účinné ✅
-- B) Ověřené řešení se rozpracuje, aby šlo použít i v dalších útvarech
-
-*Slide 20*
-
-**1.20** Do které skupiny přístupů k SPI (Software Process Improvement) patří CMMI (Capability Maturity Model Integration)?
-- A) Mezi induktivní přístupy
-- B) Mezi preskriptivní přístupy ✅
-
-*Slide 22*
-
 **1.21** Jak jdou po sobě úrovně CMM (Capability Maturity Model)?
 - A) Initial, Defined, Repeatable, Managed, Optimizing
 - B) Initial, Repeatable, Defined, Managed, Optimizing ✅
@@ -204,6 +186,24 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 - B) Prioritizovaný seznam všeho, co se má v produktu udělat (např. požadavky, úpravy a opravy) ✅
 
 *Slide 8 · doplněno: slide ve schématu uvádí jen názvy Product Backlog a Sprint Backlog*
+
+**1.31** Co se dělá ve fázi Act cyklu PDCA (Plan-Do-Check-Act, Demingův cyklus)?
+- A) Řešení se rozpracuje do podoby přístupu použitelného i jinde v organizaci ✅
+- B) Navržené řešení se poprvé vyzkouší v praxi, aby se ověřila jeho účinnost
+
+*Slide 20*
+
+**1.32** Co se dělá ve fázi Do cyklu PDCA (Plan-Do-Check-Act)?
+- A) Navržené řešení se vyzkouší, aby se ověřilo, zda je opravdu účinné ✅
+- B) Ověřené řešení se rozpracuje, aby šlo použít i v dalších útvarech
+
+*Slide 20*
+
+**1.33** Do které skupiny přístupů k SPI (Software Process Improvement) patří CMMI (Capability Maturity Model Integration)?
+- A) Mezi induktivní přístupy
+- B) Mezi preskriptivní přístupy ✅
+
+*Slide 22*
 
 ---
 
@@ -343,12 +343,6 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 7 (zkratka FTFP: přednáška 03, slide 2)*
 
-**2.23** Kdo u módu spolupráce Time & Material nese riziko, že práce zabere víc času, než se čekalo?
-- A) Dodavatel
-- B) Zákazník ✅
-
-*Slide 7 · doplněno: slide uvádí jen název*
-
 **2.25** Co je team lease (bodyshop)?
 - A) Pronájem týmu zákazníkovi, který dodavatel sám řídí (dodavatel ručí za dohodnutý výsledek práce)
 - B) Pronájem lidí zákazníkovi, kteří pracují pod jeho vedením (dodavatel dodává kapacitu, ne výsledek) ✅
@@ -379,6 +373,12 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 14 · doplněno: slide uvádí jen název*
 
+**2.31** Kdo u módu spolupráce Time & Material nese riziko, že práce zabere víc času, než se čekalo?
+- A) Dodavatel
+- B) Zákazník ✅
+
+*Slide 7 · doplněno: slide uvádí jen název*
+
 ---
 
 ## 03 Requirements Engineering
@@ -403,12 +403,6 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 8*
 
-**3.4** Jakého druhu mohou být vymezující kritéria (conditions & constraints) v požadavku na IT systém?
-- A) Kvantitativní, např. „do 3 sekund“; kvalitativní údaje patří do popisu akce
-- B) Kvantitativní i kvalitativní, např. „do 3 sekund“ nebo „v novém okně“ ✅
-
-*Slide 8*
-
 **3.5** Jak se dělí požadavky podle fokusu (šíře záběru)?
 - A) Na funkční (capabilities) a nefunkční (conditions, constraints), tedy co systém dělá a jaký je
 - B) Na byznysové (high-level), uživatelské a systémové (technická realizace, low-level) ✅
@@ -418,12 +412,6 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 **3.6** Jak se dělí požadavky podle zaměření?
 - A) Na funkční (capabilities, conditions, constraints) a nefunkční (conditions, constraints, např. výkon a použitelnost) ✅
 - B) Na byznysové (pohled zadavatele), uživatelské (pohled uživatele) a systémové (pohled technické realizace, např. návrh řešení, platforma)
-
-*Slide 9*
-
-**3.7** Které kategorie požadavků se rozlišují podle míry očekávání?
-- A) Očekávané, neočekávané, vyslovené a nevyslovené
-- B) Běžné, nevídané, samozřejmé a zbytečné ✅
 
 *Slide 9*
 
@@ -468,12 +456,6 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 - B) Ne, každá fáze musí být uzavřena a schválena, než začne další, jinak vznikají chyby
 
 *Slide 19*
-
-**3.16** Ve které fázi procesu RE (Requirements Engineering) vznikají „real requirements“?
-- A) Ve fázi specifikace, při sepsání požadavků do dokumentu
-- B) Ve fázi analýzy, při zpracování zjištěných informací ✅
-
-*Slide 22*
 
 **3.17** K čemu se při elicitaci odkazuje Johariho okno?
 - A) K rozdělení stakeholderů do čtyř skupin podle jejich vlivu na projekt a zájmu o něj
@@ -690,6 +672,24 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 - B) Verifikace ověřuje, že požadavky odpovídají potřebám zákazníka (spokojenost), validace formální a technickou správnost (úplnost, slučitelnost, realizovatelnost)
 
 *Slide 46 · doplněno: slide uvádí verifikaci a validaci společně*
+
+**3.55** Jakého druhu mohou být vymezující kritéria (conditions & constraints) v požadavku na IT systém?
+- A) Kvantitativní, např. „do 3 sekund“; kvalitativní údaje patří do popisu akce
+- B) Kvantitativní i kvalitativní, např. „do 3 sekund“ nebo „v novém okně“ ✅
+
+*Slide 8*
+
+**3.56** Které kategorie požadavků se rozlišují podle míry očekávání?
+- A) Očekávané, neočekávané, vyslovené a nevyslovené
+- B) Běžné, nevídané, samozřejmé a zbytečné ✅
+
+*Slide 9*
+
+**3.57** Ve které fázi procesu RE (Requirements Engineering) vznikají „real requirements“?
+- A) Ve fázi specifikace, při sepsání požadavků do dokumentu
+- B) Ve fázi analýzy, při zpracování zjištěných informací ✅
+
+*Slide 22*
 
 ---
 
@@ -1779,12 +1779,6 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 *Slide 26*
 
-**9.18** Podle čeho se v SLA (Service Level Agreement) zpravidla stanovuje fix-time hlášeného incidentu?
-- A) Podle odhadované pracnosti jeho opravy
-- B) Podle závažnosti jeho dopadu na provoz ✅
-
-*Slide 27*
-
 **9.19** Jaká je reakční doba pro prioritu 1 (provoz zastaven, ztráta dat, významná část nefunkční bez náhradního řešení) v ukázkové rámcové smlouvě?
 - A) Jedna hodina po nahlášení problému ✅
 - B) Čtyři hodiny po nahlášení problému
@@ -1832,6 +1826,12 @@ Soubor: `přednášky/09_Maintenance.pdf`
 - B) Smlouva definující závazky dodavatele k údržbě a rozvoji systému (např. pohotovost, opravy chyb, změny aplikací) ✅
 
 *Slides 29–30*
+
+**9.27** Podle čeho se v SLA (Service Level Agreement) zpravidla stanovuje fix-time hlášeného incidentu?
+- A) Podle odhadované pracnosti jeho opravy
+- B) Podle závažnosti jeho dopadu na provoz ✅
+
+*Slide 27*
 
 ---
 
