@@ -1057,7 +1057,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slide 45*
 
-**4.30** Co musí PM (project manager) zvládnout, aby stihl všechny své povinnosti?
+**4.30** Co je potřeba zvládnout dřív, než PM (project manager) stihne všechny své povinnosti?
 - A) Ovládnutí nástrojů pro řízení projektů, aby šel každý plán rychle měnit
 - B) Organizaci vlastního času; každý má své limity a hrozí riziko vyhoření ✅
 
