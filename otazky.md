@@ -13,7 +13,7 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 6. **Možnosti na sobě nezávisí.** Žádné „A i B“, „žádná z uvedených“ ani odkazy na písmeno, skript pořadí míchá.
 7. **Pozice správné odpovědi se v souboru střídá** (A a B zhruba půl na půl).
 8. **Původ odpovědi patří na řádek se slidem, ne do zadání.** Pokud slide odpověď neuvádí a je doplněná z obecných znalostí nebo vyplývá z čísel, napsat za číslo slidu `· doplněno: důvod`. Zadání tak nic neprozradí.
-9. **Zkratky se rozvádějí.** Za zkratku se při prvním výskytu v otázce napíše do závorky její rozvinutí, např. WBS (Work Breakdown Structure); vyskytuje-li se jen v možnostech, rozvádí se v obou. Nerozvádějí se všeobecně známé zkratky (SW, HW, IT, ID, SMS), názvy organizací a norem (ISO, IEEE, NASA, MS) a zkratka, která je předmětem otázky („Co znamená zkratka X?“, „Co je ‚SEP management‘?“), protože její rozvinutí je součástí odpovědi. Nerozvádí se ani tehdy, když by rozvinutí prozradilo odpověď (4.8: PRINCE2 = „projekty v řízeném prostředí“).
+9. **Zkratky se rozvádějí.** Za zkratku se při prvním výskytu v otázce napíše do závorky její rozvinutí, např. WBS (Work Breakdown Structure); vyskytuje-li se jen v možnostech, rozvádí se v obou. Nerozvádějí se všeobecně známé zkratky (SW, HW, IT, ID, SMS), názvy organizací a norem (ISO, IEEE, NASA, MS) a zkratka, která je předmětem otázky („Co znamená zkratka X?“, „Co je ‚SEP management‘?“), protože její rozvinutí je součástí odpovědi. Nerozvádí se ani tehdy, když by rozvinutí prozradilo odpověď (např. PRINCE2 = „projekty v řízeném prostředí“ v otázce, pro jaké prostředí se metodika hodí).
 10. **Otázky na význam zkratky** mají obě možnosti ve tvaru rozvinutí a českého vysvětlení v závorce, aby se nelišily konkrétností. Špatné rozvinutí sedí na zkratku stejně dobře jako správné: každému písmenu odpovídá slovo (nebo část slova, jako W v SoftWare) na stejném místě, aby ho nešlo vyřadit pouhým porovnáním písmen (u SWEBOK nestačí „Software Engineering Benchmark Kit“, protože chybí slovo na O).
 11. **Špatná odpověď se správnou soutěží.** Popisuje totéž téma a stejný druh tvrzení (jiný obsah téhož pojmu, sousední pojem, opak), ne jiné téma. Nesmí jít vyřadit jen proto, že neladí s významem pojmu v zadání (např. „jednorázová“ u rámcové smlouvy, „jednou týdně“ u daily scrumu). Kdo látku nezná, nesmí správnou odpověď odvodit z překladu nebo doslovného významu názvů. To platí i pro opak a prohození definic dvou pojmů, když samy názvy říkají, co ke kterému patří (response time je o reakci, fix-time o opravě). Pak se ptát na to, co z názvu neplyne (např. podle čeho se fix-time stanovuje). Správná odpověď neopakuje slova ze zadání víc než špatná.
 12. **Obě možnosti mají stejný tón.** Umírněná slova (rozumně, přiměřeně, zpravidla, typicky, do určité míry, „ale“) mají obě možnosti, nebo žádná; totéž platí pro absolutní slova (vždy, nikdy, jen, pouze, každý, všechny, co nejvíc, automaticky). Jinak se správná odpověď pozná podle tónu, ne podle znalosti.
@@ -698,14 +698,14 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.1** Jak definuje projekt metodika PRINCE2 (PRojects IN Controlled Environments)?
-- A) Opakovaná sada aktivit, která pravidelně převádí vstupy na výstupy podle odsouhlaseného plánu
+- A) Dočasné úsilí vynaložené na vytvoření unikátního produktu, služby nebo jiného měřitelného výsledku
 - B) Dočasná organizace vytvořená za účelem dodání jednoho či více byznys produktů podle odsouhlaseného Business Case ✅
 
 *Slide 4*
 
 **4.2** Jaké jsou charakteristiky projektu (na rozdíl od procesu)?
 - A) Mění se, je dočasný, unikátní a obsahuje velkou míru nejistoty ✅
-- B) Je opakovaný, stabilní a dobře předvídatelný, protože vychází z ověřených postupů
+- B) Je dočasný, unikátní a má od začátku pevně daný plán, rozsah i postup
 
 *Slide 4*
 
@@ -734,16 +734,10 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 11*
 
 **4.7** Co platí o PMI (Project Management Institute) a PMBOK (Project Management Body of Knowledge)?
-- A) Je to spíše agilní framework pro škálování týmů než sada standardů
+- A) Je to spíše certifikační zkouška manažerů než sada standardů
 - B) Je to spíše sada standardů než metodika řízení projektů ✅
 
 *Slide 13*
-
-**4.8** Pro jaké prostředí je vhodná metodika PRINCE2?
-- A) Pro agilní prostředí malých týmů; v současnosti je velmi populární
-- B) Pro řízené prostředí; v současnosti je velmi populární ✅
-
-*Slide 14*
 
 **4.9** U jakého druhu projektu je hlavním měřítkem úspěchu nízká chybovost?
 - A) U sondy na Mars nebo u life-critical systémů ✅
@@ -769,12 +763,6 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slide 22*
 
-**4.13** Co se podle principu 4D dělá s úkolem, který je důležitý, ale ne urgentní?
-- A) Delegate: předá se někomu jinému
-- B) Delay: naplánuje se na později ✅
-
-*Slide 23*
-
 **4.14** Co platí o projektovém plánu při řízení projektu?
 - A) Plán typicky zastará velmi rychle, proto je potřeba prioritizovat, hlídat rizika a rychle reagovat ✅
 - B) Plán by se měl měnit výjimečně, proto je potřeba hlídat hlavně jeho dodržování a odchylky eskalovat
@@ -788,7 +776,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 25*
 
 **4.16** Co znamená „management by wandering around“?
-- A) PM (project manager) chodí za zákazníky a sbírá od nich nové požadavky, místo aby řídil tým
+- A) PM (project manager) obchází lidi a namátkově kontroluje, zda pracují na zadaných úkolech
 - B) PM (project manager) se pohybuje mezi lidmi a průběžně s nimi neformálně komunikuje ✅
 
 *Slide 25*
@@ -819,7 +807,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.21** Co je „SMTP management“?
 - A) PM (project manager), který jen přeposílá e-maily mezi týmem a zákazníkem ✅
-- B) PM (project manager), který řídí tým výhradně pomocí workshopů a schůzek
+- B) PM (project manager), který ke každému kroku týmu vyžaduje formální e-mailový protokol
 
 *Slides 33–34*
 
@@ -848,8 +836,8 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 41*
 
 **4.26** Jaký je vztah plánu projektu a harmonogramu?
-- A) Harmonogram zahrnuje plán, odhady, zdroje a milníky; plán je jen jeho zkrácená verze pro zákazníka (např. v MS Project)
-- B) Plán není jen harmonogram; zahrnuje WBS (Work Breakdown Structure), odhady, předpoklady, zdroje, milníky i nabídku ✅
+- A) Plán je širší: vedle harmonogramu obsahuje výkazy práce, hlášené chyby, reporty a zápisy ze schůzek
+- B) Plán je širší: vedle harmonogramu obsahuje rozpad práce, odhady, předpoklady, zdroje, milníky a nabídku ✅
 
 *Slide 45*
 
@@ -860,16 +848,10 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 45*
 
 **4.28** Co se sleduje vykazováním práce?
-- A) Docházka členů týmu a využití jejich dovolené v daném měsíci
-- B) Odvedená práce, zbývající práce a komentáře k výkyvům ✅
+- A) Pracovní doba lidí a práce přesčas jako podklad pro mzdy
+- B) Odvedená práce, zbývající práce a komentáře k jejím výkyvům ✅
 
 *Slide 45*
-
-**4.29** Která matice se používá k profesnímu rozvoji členů týmu?
-- A) Skill–will matice, která rozlišuje dovednost (skill) a ochotu či motivaci (will) člověka ✅
-- B) RACI (Responsible, Accountable, Consulted, Informed) matice, která určuje, kdo je za úkol odpovědný, kdo konzultován a kdo informován
-
-*Slide 49*
 
 **4.30** Co je potřeba zvládnout dřív, než PM (project manager) stihne všechny své povinnosti?
 - A) Ovládnutí nástrojů pro řízení projektů (např. MS Project), aby šel plán rychle aktualizovat
@@ -936,6 +918,24 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 - B) „Weekly status driven“: PM řídí projekt jen týdenními statusy
 
 *Slides 33–34*
+
+**4.41** Jak metodika PRINCE2 člení řízení projektu?
+- A) Na deset znalostních oblastí (např. rozsah, čas, náklady a rizika), které se řídí souběžně
+- B) Na navazující procesy (např. zahájení, řízení etapy, dodávka produktu a uzavření projektu) ✅
+
+*Slide 15 · doplněno: slide ukazuje jen diagram procesního modelu*
+
+**4.42** Co se podle principu 4D dělá s úkolem, který je urgentní, ale málo důležitý?
+- A) Delegate: předá se někomu jinému ✅
+- B) Delete: vypustí se ze seznamu úkolů
+
+*Slide 23*
+
+**4.43** K čemu slouží skill–will matice?
+- A) K volbě způsobu vedení a rozvoje člověka podle toho, co umí a o co má zájem ✅
+- B) K rozdělení úkolů v plánu projektu podle toho, kdo co umí a o co má zájem
+
+*Slide 49 · doplněno: slide uvádí jen název matice u profesního rozvoje*
 
 ---
 
