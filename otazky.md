@@ -110,7 +110,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 14*
 
 **1.15** Co znamená „doing agile“ místo „being agile“?
-- A) Soustředění na dodávky místo na metodiku: tým dodává funkční software, ale vynechává agilní praktiky
+- A) Soustředění na dodávky místo na metodiku: tým dodává funkční software a agilní praktiky vynechává
 - B) Soustředění na praktiky místo na podstatu: napodobování toho, co funguje jinde, aniž víme proč ✅
 
 *Slides 16–17*
@@ -255,7 +255,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.8** Jak spolu souvisí odhad, závazná pracnost a cena?
 - A) Jde o různé veličiny: závazek i cena se z odhadu spočítají pevným vzorcem se sazbou a rezervou
-- B) Jde o různé veličiny: závazek a cena z odhadu vycházejí, ale vznikají samostatným rozhodnutím ✅
+- B) Jde o různé veličiny: závazek a cena z odhadu vycházejí a vznikají samostatným rozhodnutím ✅
 
 *Slide 13 · doplněno: slide uvádí jen, že se tyto tři veličiny liší*
 
@@ -368,7 +368,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 19 · doplněno: slide uvádí jen zkratku*
 
 **2.30** Co je odhad metodou T-shirt?
-- A) Položkám se přiřadí velikosti (S, M, L, XL), z nichž každá má ve firemní tabulce pevný počet člověkodnů
+- A) Položkám se přiřadí velikosti (S, M, L, XL), které mají ve firemní tabulce předem daný počet člověkodnů
 - B) Položkám se přiřadí hrubé relativní velikosti (S, M, L, XL), které se na pracnost převedou až později ✅
 
 *Slide 14 · doplněno: slide uvádí jen název*
@@ -873,7 +873,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.33** Co znamená zkratka PRINCE2?
 - A) PRojects IN Controlled Environments (projekty v řízeném prostředí) ✅
-- B) PRoject Resources and INtegrated Cost Estimation (zdroje projektu a integrovaný odhad nákladů)
+- B) PRoject Resources and INtegrated Cost Estimation (zdroje a náklady)
 
 *Slides 14–15 · doplněno: slide uvádí jen zkratku*
 
@@ -1347,7 +1347,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.15** Které testy patří mezi funkční?
 - A) Systémové, akceptační a regresní ✅
-- B) Systémové, akceptační a testy použitelnosti
+- B) Systémové, akceptační a použitelnostní
 
 *Slide 19*
 
@@ -1601,7 +1601,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 **8.10** Co jsou Dry Run testy?
 - A) Neformální testy před SIT (systémové integrační testy): odstranění showstopperů a základní proklikání funkcionality, i na vývojovém prostředí s mocky ✅
-- B) Neformální testy po SIT2 (druhém kole systémových integračních testů): zákazník si v nich nanečisto vyzkouší akceptaci na integračním prostředí
+- B) Neformální testy po SIT (systémové integrační testy): zákazník si v nich nanečisto vyzkouší budoucí akceptaci na integračním prostředí
 
 *Slide 40*
 
@@ -1738,7 +1738,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 25*
 
 **9.14** Kdo tvoří podporu L3 (third-line support)?
-- A) Nejzkušenější provozní administrátoři zákazníka, kteří systém dlouhodobě monitorují
+- A) Nejzkušenější administrátoři, zpravidla z provozu zákazníka, kteří systém dlouhodobě monitorují
 - B) Experti s detailní znalostí systému, zpravidla vývojáři, kteří se podíleli na jeho tvorbě ✅
 
 *Slide 25*
