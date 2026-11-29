@@ -55,7 +55,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 *Slide 5*
 
-**1.6** Jak si iterativní model vede oproti vodopádu při reakci na změny a rychlosti dodávky?
+**1.6** Jak si iterativní model vede oproti vodopádu v reakci na změny a v rychlosti dodávky?
 - A) Lépe než vodopád: změny jdou do dalších verzí, ale jejich dodání není rychlé ✅
 - B) Lépe než vodopád: změny se zapracují průběžně a zákazník je dostane rychle
 
@@ -139,7 +139,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 *Slide 24*
 
-**1.23** Na co se podle přístupu SEL (Software Engineering Laboratory) při NASA musí vývojová organizace zaměřit při zkvalitňování?
+**1.23** Na co má podle přístupu SEL (Software Engineering Laboratory) při NASA vývojová organizace zaměřit své úsilí o zkvalitňování?
 - A) Na zamezení minulých problémů a opakování minulých úspěchů ✅
 - B) Na převzetí osvědčených praktik z norem ISO a jejich zavedení v týmech
 
@@ -295,8 +295,8 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 9*
 
-**2.6** Při otevírání obálek veřejné zakázky (portál MSp) se 14 nabídek na totéž zadání, seřazených podle soutěžené ceny, lišilo od 4,4 do 13,4 mil. Kč. Co to ilustruje?
-- A) Že se ceny nabídek na totéž zadání liší o desítky procent kvůli rozdílným sazbám
+**2.6** Při otevírání obálek veřejné zakázky (portál MSp) se ceny 14 nabídek na totéž zadání pohybovaly od 4,4 do 13,4 mil. Kč. Co to ilustruje?
+- A) Že dodavatelé pracnost odhadují podobně a rozdíly cen vznikají hlavně z jejich denních sazeb
 - B) Že se ceny nabídek na totéž zadání v realitě výběrových řízení liší i několikanásobně ✅
 
 *Slide 10*
@@ -537,7 +537,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.10** Z jakého typu požadavků a na jaký typ převádí analytik požadavky v procesu requirements engineering?
 - A) Z byznysových požadavků zadavatele na uživatelské požadavky ✅
-- B) Z uživatelských požadavků na systémové požadavky
+- B) Z uživatelských požadavků na byznysové požadavky zadavatele
 
 *Slides 12, 16–17*
 
@@ -571,9 +571,9 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 19*
 
-**3.17** K čemu se při elicitaci odkazuje Johariho okno?
-- A) K rozdělení stakeholderů do čtyř skupin podle jejich vlivu na projekt a zájmu o něj
-- B) K výzvě „nevíme, že to nevíme“, která se často týká samozřejmých a nevídaných požadavků ✅
+**3.17** Jakou výzvu při elicitaci požadavků připomíná Johariho okno?
+- A) Že stakeholdeři tvoří skupiny s různým vlivem na projekt a s různým zájmem o něj
+- B) Že „nevíme, že to nevíme“, což se často týká samozřejmých a nevídaných požadavků ✅
 
 *Slide 20*
 
@@ -949,15 +949,15 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slide 18*
 
-**4.10** Co musí znát každý PM (project manager)?
-- A) Definici úspěchu svého projektu (business case, termín, spokojenost klientů, nízká chybovost) ✅
-- B) Metodiku řízení projektů zavedenou ve firmě (role, procesy, šablony a reporty)
+**4.10** Co musí každý PM (project manager) vědět o tom, kdy jeho projekt uspěje?
+- A) Jak je úspěch právě jeho projektu definován (business case, termín, spokojenost klientů, nízká chybovost) ✅
+- B) Že se úspěch u jeho i jiných projektů měří stejně (dodržený termín, rozpočet, dohodnutý rozsah, kvalita)
 
 *Slide 18*
 
-**4.11** Podle čeho je nutné přizpůsobovat styl řízení?
-- A) Podle úrovně: strategická, taktická nebo operativní ✅
-- B) Podle technologie: webová, mobilní nebo datová
+**4.11** Mezi kterými třemi úrovněmi řízení je nutné styl řízení rozlišovat?
+- A) Mezi strategickou, taktickou a operativní ✅
+- B) Mezi portfoliovou, programovou a projektovou
 
 *Slide 20*
 
@@ -1639,7 +1639,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 *Slide 11 · doplněno: slide jen klade otázku*
 
-**6.11** Co v testovacím procesu vyžaduje iterativní vývoj?
+**6.11** Jaký nárok klade na testovací proces iterativní vývoj?
 - A) Nový testovací plán v každém cyklu, aby se pokaždé znovu stanovily cíle a nástroje testování
 - B) Množství regresních testů v každém cyklu, aby se opakovaně ověřily dříve hotové funkce ✅
 
@@ -2019,7 +2019,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 *Slide 44*
 
-**8.16** Čím lze podle závěru případové studie testování ještě zefektivnit?
+**8.16** Čím lze podle případové studie IB (internetové bankovnictví) ještě dál zefektivnit už dobře nastavené testování?
 - A) Měřením, vyhodnocováním a zlepšováním ✅
 - B) Rozšířením automatizace a mockování integrací
 
@@ -2145,9 +2145,9 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 *Slide 25*
 
-**9.16** Kolik lidí je minimálně potřeba pro podporu 24/7 (on-site)?
-- A) Čtyři lidé (při 42hodinovém pracovním týdnu) ✅
-- B) Dva lidé, kteří se střídají po 12 hodinách
+**9.16** Kolik lidí je minimálně potřeba, aby při 42hodinovém pracovním týdnu byl u on-site podpory 24/7 stále někdo přítomen?
+- A) Čtyři lidé, protože týden má 168 hodin ✅
+- B) Tři lidé, protože den má tři směny po 8 hodinách
 
 *Slide 26*
 
@@ -2769,15 +2769,15 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 *Slide 33*
 
-**12.20** Proč pozor na hodnocení testování jen podle počtu chyb?
-- A) Počet chyb stačí, protože čím víc chyb se najde, tím horší je kvalita (např. 100 chyb je hůř než 5)
+**12.20** Proč je potřeba opatrnost, když se testování hodnotí jen podle počtu nalezených chyb?
+- A) Bez znalosti týmu testerů nic neříká: 100 chyb od zkušených může být skvělé, od nováčků ne
 - B) Bez znalosti protestovanosti nic neříká: 100 chyb při 95 % otestování může být skvělé, při 5 % ne ✅
 
 *Slide 36*
 
-**12.21** Na co si má dát TL (team leader) pozor?
-- A) Nenechat si „naložit“ (teorém plavajícího osla), vhodně volit odpovědnosti, mít zástupce, delegovat; hrozí vyhoření ✅
-- B) Dělat osobně nejnáročnější úkoly (jít týmu příkladem), držet si přehled a zástupce jmenovat až v nouzi
+**12.21** Jak se má TL (team leader) bránit přetížení a vyhoření?
+- A) Nenechat si „naložit“ (teorém plavajícího osla), vhodně volit odpovědnosti za úlohy, mít zástupce a delegovat ✅
+- B) Mít přehled o všem, co se v týmu děje, být prvním místem pro jeho dotazy a mít zástupce na dobu své nepřítomnosti
 
 *Slide 39*
 
