@@ -33,7 +33,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.2** Které aktivity je v každém SW procesu nutné udělat vždy?
 - A) Specifikaci (co systém bude dělat), architekturu a design, implementaci a validaci ✅
-- B) Elicitaci, analýzu, specifikaci a validaci požadavků, tedy aktivity requirements engineeringu
+- B) Elicitaci, analýzu, specifikaci a validaci (aktivity práce s požadavky)
 
 *Slide 2*
 
@@ -98,7 +98,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 12 (slide 15: agile není omluva pro absenci procesu)*
 
 **1.13** Co znamená, že tvorba software „není nákup auta“?
-- A) Software se na rozdíl od auta platí průběžně po částech, ne jednorázově při převzetí hotového výsledku
+- A) Software se na rozdíl od auta platí průběžně po částech, ne při jeho převzetí
 - B) Business je součástí procesu tvorby software, zadavatel si nepřebírá jen hotový výsledek ✅
 
 *Slide 13*
@@ -147,7 +147,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.24** Co musí organizace při zlepšování softwarového procesu vědět na samém začátku?
 - A) Současný stav vlastního procesu vývoje a jeho charakteristiky ✅
-- B) Jaký proces vývoje používají nejúspěšnější firmy v odvětví a jak jej převzít
+- B) Proces vývoje nejúspěšnějších firem a jak ho převzít
 
 *Slide 27*
 
@@ -339,7 +339,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.14** Tým dostal od PM (project manager) úkol odhadnout změnové řízení a odpověděl „5,5 MD (man-day)“. Na dotazy PM přiznal, že se nezeptal klienta, nerozdělil analýzu a realizaci, nepočítal dodávku a rizika kryje „nějaká rezerva“. Jaký závěr z toho plyne?
 - A) Odhad bez metodiky snadno opomene části práce (ověření zadání, analýzu, dodávku, rizika) ✅
-- B) Odhad 5,5 MD je v pořádku, protože malý úkol metodiku nepotřebuje a rezerva pokryje analýzu, dodávku i rizika
+- B) Odhad 5,5 MD je v pořádku (malý úkol metodiku nepotřebuje a rezerva postačí)
 
 *Slide 19*
 
@@ -518,7 +518,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 8*
 
 **3.5** Jak se dělí požadavky podle fokusu (šíře záběru)?
-- A) Na funkční (capabilities) a nefunkční (conditions, constraints), tedy co systém dělá a jaký je
+- A) Na funkční (capabilities) a nefunkční (conditions, constraints) požadavky
 - B) Na byznysové (high-level), uživatelské a systémové (technická realizace, low-level) ✅
 
 *Slide 9*
@@ -537,7 +537,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.10** Z jakého typu požadavků a na jaký typ převádí analytik požadavky v procesu requirements engineering?
 - A) Z byznysových požadavků zadavatele na uživatelské požadavky ✅
-- B) Z uživatelských požadavků na systémové (návrh řešení, platforma, hardware)
+- B) Z uživatelských požadavků na systémové požadavky
 
 *Slides 12, 16–17*
 
@@ -567,7 +567,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.15** Mohou se fáze procesu RE (Requirements Engineering) překrývat?
 - A) Ano, mohou se překrývat a iterativně opakovat, jak se požadavky upřesňují ✅
-- B) Ne, každá fáze musí být uzavřena a schválena, než začne další, jinak vznikají chyby
+- B) Ne, fáze musí být postupně uzavírány a schvalovány, než začne další
 
 *Slide 19*
 
@@ -711,7 +711,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.40** Jak zacházet se změnami požadavků po schválení specifikace?
 - A) Spravovat je podle procesu řízení změn projektu, nebo alespoň ve sdíleném spreadsheetu ✅
-- B) Zapracovat je přímo do specifikace analytikem, bez zapojení projektového řízení, protože jde o věcnou změnu
+- B) Zapracovat je analytikem přímo do specifikace, bez zapojení projektového řízení
 
 *Slide 51*
 
@@ -933,7 +933,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.6** Které aspekty projektu se řídí (projektový trojúhelník)?
 - A) Čas, náklady a rozsah, s kvalitou uprostřed; vždy jde o kompromis s riziky i benefity ✅
-- B) Analýza, vývoj a testování, s kvalitou uprostřed; vždy jde o kompromis mezi pracností a termínem
+- B) Analýza, vývoj a testování s kvalitou uprostřed; vždy jde o jejich kompromis
 
 *Slide 11*
 
@@ -1005,7 +1005,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.20** Co chce nadřízený slyšet, když na projektu vznikne problém?
 - A) Návrhy, jak problém řešit, nejen informaci, že nastal, aby nadřízený mohl rozhodnout ✅
-- B) Podrobný rozbor příčin problému včetně toho, kdo ho způsobil, aby nadřízený mohl vyvodit důsledky
+- B) Rozbor příčin problému a jména viníků, aby nadřízený mohl vyvodit důsledky
 
 *Slide 30*
 
@@ -1376,7 +1376,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 46*
 
 **5.38** V kódu `if (typ == ZALOZENI_SMLOUVY) { zalozSmlouvu(); } else { zrusSmlouvu(); }` není ošetřen žádný jiný typ žádosti. Proč jde o „programming by coincidence“?
-- A) Podmínka funguje jen náhodou, protože typy žádostí se řeší ifem místo polymorfismu; správně se má použít návrhový vzor Strategy
+- A) Podmínka funguje jen náhodou, protože typy řeší if místo polymorfismu; správně patří vzor Strategy
 - B) Else větev mlčky předpokládá jen dva typy žádosti; správně se má ošetřit každý typ a pro neznámý vyhodit výjimku ✅
 
 *Slides 48–51*
@@ -1736,7 +1736,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 27 · doplněno: slide jen klade otázku „Kolik testů?“*
 
 **6.29** Kdy lze použít analýzu hraničních hodnot?
-- A) U libovolných dat, i nečíselných kategorií, pokud mají aspoň dvě třídy ekvivalence
+- A) U libovolných i nečíselných dat s aspoň dvěma třídami ekvivalence
 - B) Jen pokud jsou hodnoty ve třídě ekvivalence numerická nebo sekvenční data ✅
 
 *Slide 27*
@@ -1772,7 +1772,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slides 32–33 · doplněno: slide odpověď výslovně neuvádí, vyplývá z čísel*
 
 **6.35** Graf Lazice a Mastorakise zobrazuje relativní náklady na opravu defektu podle fáze jeho vzniku a fáze opravy. Co z něj plyne?
-- A) Nejdražší jsou defekty vzniklé při implementaci, protože se opravují nejobtížněji (až 40násobek základní ceny)
+- A) Nejdražší jsou defekty vzniklé při implementaci, protože se hůř opravují (až 40násobek ceny)
 - B) Čím později po svém vzniku se defekt opraví, tím dražší oprava je (až 368násobek základní ceny) ✅
 
 *Slide 34*
@@ -1898,7 +1898,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 30 · doplněno: slide pojem nedefinuje*
 
 **6.56** Co znamená 100% pokrytí rozhodování?
-- A) Testy prošly všemi kombinacemi dílčích podmínek v rozhodovacích místech kódu
+- A) Testy prošly všemi kombinacemi dílčích podmínek kódu
 - B) Testy prošly všemi možnými výsledky rozhodovacích míst v kódu ✅
 
 *Slide 30 · doplněno: slide popisuje jen ověření všech možností v místech rozhodování*
@@ -2068,7 +2068,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 4*
 
 **9.3** Graf růstu počtu řádků kódu jednoho systému (2003–2017) ukazuje, že po prvních letech iniciálního vývoje kód dál roste. Co z toho plyne pro životní cyklus SW?
-- A) Většina života SW probíhá v iniciálním vývoji, růst po dodání je dokončování zadání
+- A) Většina života SW probíhá v iniciálním vývoji, ne v údržbě
 - B) Většina života SW probíhá v údržbě a rozvoji, ne v iniciálním vývoji ✅
 
 *Slide 5*
@@ -2314,7 +2314,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 34*
 
 **10.16** Jak verzovat model databáze?
-- A) Ručními skripty v SQL (Structured Query Language) uloženými ve sdílené složce (např. na síťovém disku) a číslovanými podle data nasazení
+- A) Ručními skripty v SQL (Structured Query Language) ve sdílené složce, číslovanými podle data nasazení
 - B) Nástrojem typu Liquibase nebo Flyway, který drží verze změn schématu (i ve větvích), a přístupem „od teď“ (ne „od nuly“) ✅
 
 *Slide 38*
@@ -2777,7 +2777,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 **12.21** Na co si má dát TL (team leader) pozor?
 - A) Nenechat si „naložit“ (teorém plavajícího osla), vhodně volit odpovědnosti, mít zástupce, delegovat; hrozí vyhoření ✅
-- B) Dělat osobně nejnáročnější úkoly (aby šel týmu příkladem), mít přehled o všem sám a zástupce jmenovat až při dlouhé nepřítomnosti
+- B) Dělat osobně nejnáročnější úkoly (jít týmu příkladem), držet si přehled a zástupce jmenovat až v nouzi
 
 *Slide 39*
 
