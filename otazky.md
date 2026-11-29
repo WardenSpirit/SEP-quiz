@@ -213,7 +213,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.35** Co je agilní vývoj?
 - A) Přístup bez iterací a plánu, v němž tým průběžně řeší to, co byznys zrovna nejvíc potřebuje
-- B) Přístup s velmi krátkými iteracemi, ne vždy produkčními verzemi a se stálým zapojením týmu ✅
+- B) Přístup s velmi krátkými iteracemi, verzemi, které nemusí být produkční, a se stálým zapojením týmu ✅
 
 *Slide 6 · doplněno: slide popisuje agilní přístup jen jako změny oproti iterativnímu*
 
@@ -470,7 +470,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 15 · doplněno: slide uvádí jen název*
 
 **2.37** Co popisuje Putnamův model?
-- A) Rozdělení projektů do tří typů podle omezení, z nichž každý má vlastní koeficienty
+- A) Rozdělení projektů do tří typů podle omezení, které mají vlastní sady koeficientů
 - B) Vztah velikosti systému k pracnosti, produktivitě týmu a době vývoje v jedné rovnici ✅
 
 *Slide 15 · doplněno: slide uvádí jen vzorec*
@@ -596,7 +596,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 22*
 
 **3.21** Jakým znázorněním se při analýze doporučuje modelovat procesy?
-- A) Vývojovými diagramy procesů (flowcharts), ideálně v jednoduché notaci bez drah, aby je přečetl i laik
+- A) Vývojovými diagramy procesů (flowcharts), ideálně v jednoduché modelovací notaci bez drah, aby je přečetl i laik
 - B) Procesními mapami (workflows), ideálně swim lane diagramy v notaci BPMN (Business Process Model and Notation) ✅
 
 *Slides 22, 25*
@@ -932,7 +932,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 11*
 
 **4.7** Co platí o PMI (Project Management Institute) a PMBOK (Project Management Body of Knowledge)?
-- A) Je to spíše certifikační zkouška manažerů než sada standardů
+- A) Je to spíše zkouška pro vedoucí projektů než sada standardů
 - B) Je to spíše sada standardů než metodika řízení projektů ✅
 
 *Slide 13*
@@ -1094,7 +1094,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slides 33–34*
 
 **4.37** Co je „MSOD management“ jako způsob, jak nebýt dobrým PM (project manager)?
-- A) „Meetings, scheduling, ongoing delegation“: PM jen plánuje schůzky a průběžně deleguje
+- A) „Meetings, scheduling, ongoing delegation“: PM jen plánuje schůzky k projektu a deleguje
 - B) „Microsoft Office driven“: PM řídí projekt jen tabulkami a dokumenty z MS Office ✅
 
 *Slides 33–34*
@@ -1118,7 +1118,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slides 33–34*
 
 **4.41** Jak metodika PRINCE2 člení řízení projektu?
-- A) Na deset znalostních oblastí (např. rozsah, čas, náklady a rizika), které se řídí souběžně
+- A) Na deset znalostních oblastí projektu (např. rozsah, čas a rizika), jejichž řízení běží souběžně
 - B) Na navazující procesy (např. zahájení, řízení etapy, dodávka produktu a uzavření projektu) ✅
 
 *Slide 15 · doplněno: slide ukazuje jen diagram procesního modelu*
@@ -1142,7 +1142,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 23*
 
 **4.45** Co je Business Case projektu?
-- A) Popis obchodní situace zákazníka, ze které vzešly jeho požadavky na systém
+- A) Popis obchodní situace zákazníka, ze které vzešlo jeho zadání projektu
 - B) Zdůvodnění projektu porovnáním očekávaných přínosů s náklady a riziky ✅
 
 *Slide 18 · doplněno: slide Business Case jen zmiňuje*
@@ -1155,7 +1155,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.1** Čím se zabývá business (process) architecture?
 - A) Obchodní strategií, řízením, organizací a obchodními procesy ✅
-- B) Správou obchodních dat a jejich analýzou pro rozhodování vedení
+- B) Správou obchodních dat a jejich analýzou pro rozhodovací procesy
 
 *Slide 2*
 
@@ -1442,7 +1442,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 39*
 
 **5.53** Co je návrhový vzor (design pattern)?
-- A) Vzorová ukázka kódu pro běžnou úlohu, kterou vývojář zkopíruje do projektu a upraví podle potřeby (např. z dokumentace knihovny)
+- A) Vzorová ukázka kódu pro běžnou úlohu, kterou vývojář zkopíruje do svého návrhu a upraví podle potřeby (např. z dokumentace knihovny)
 - B) Znovupoužitelné řešení opakujícího se problému v návrhu, které slouží jako společný jazyk vývojářů (např. vzory z knihy Gang of Four) ✅
 
 *Slide 36*
@@ -1845,7 +1845,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.49** Co je QA (Quality Assurance), tedy zajišťování kvality?
 - A) Činnosti, které prokazují, že produkt splní požadovanou kvalitu; patří k nim testování ✅
-- B) Závazek dodavatele, že po dobu záruky bezplatně opraví vady; patří k němu hotline
+- B) Závazek dodavatele, že po dobu záruky bezplatně opraví vady kvality; patří k němu hotline
 
 *Slide 4 · doplněno: slide uvádí jen „zajišťování / prokazování kvality“*
 
@@ -1899,7 +1899,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.58** Co obsahuje rozhodovací tabulka při testování?
 - A) Varianty technického řešení a bodovaná kritéria, podle kterých se vybírá
-- B) Kombinace vstupních podmínek a ke každé výsledek, který má nastat ✅
+- B) Kombinace vstupních podmínek a k nim výsledky, které mají nastat ✅
 
 *Slide 28*
 
