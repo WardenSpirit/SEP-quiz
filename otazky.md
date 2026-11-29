@@ -1877,12 +1877,12 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.9** Co znamená princip „If you build it, you run it“?
 - A) Tým, který systém vyvinul, ho i provozuje a zvládá téměř všechny oblasti ✅
-- B) Kdo napíše kód, musí ho sám i ručně otestovat, než ho předá dál
+- B) Tým, který systém sestaví, ho poprvé sám spustí v produkci a pak ho celý předá provozu
 
 *Slide 18*
 
 **10.10** Jak šla po sobě evoluce automatizace?
-- A) Continuous delivery (počátek 90. let), continuous integration (konec 90. let), daily build (přelom století)
+- A) Daily build (konec 90. let), continuous integration (přelom století), continuous delivery (po roce 2010)
 - B) Daily build (počátek 90. let), continuous integration (konec 90. let), continuous delivery (přelom století) ✅
 
 *Slide 19*
@@ -1904,12 +1904,6 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 - B) Začít nejjednodušší aplikací a její postup zopakovat u dalších, bez ohledu na metriky
 
 *Slide 28*
-
-**10.14** Kam až sahá Continuous Delivery a kam Continuous Deployment?
-- A) Continuous Delivery až po Release, Continuous Deployment až po Deploy ✅
-- B) Continuous Delivery až po Deploy, Continuous Deployment jen po Release
-
-*Slide 31*
 
 **10.15** Jak vypadá ideální cesta jednoho řádku kódu do produkce?
 - A) Vývojář → VCS (version control system) → ruční build → testovací prostředí → ruční testy → ruční schválení manažerem → produkce
@@ -1948,14 +1942,14 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 42*
 
 **10.21** Která strategie nasazování umožňuje cílit na konkrétní uživatele podle zadané podmínky?
-- A) Shadow: verze B dostává kopii reálného provozu a neovlivňuje odpovědi (např. pro porovnání výkonu)
-- B) A/B testing: verze B se zpřístupní jen uživatelům, kteří splňují zvolené kritérium (např. země nebo typ zařízení) ✅
+- A) Canary release
+- B) A/B testing ✅
 
 *Slide 42*
 
 **10.22** K čemu slouží přepínače (feature flags)?
 - A) Ke zpřístupnění jedné funkcionality nebo skupině lidí bez nového nasazení ✅
-- B) K přepínání aplikace mezi produkčním a testovacím režimem podle konfigurace prostředí
+- B) K souběžnému provozu dvou verzí aplikace, mezi kterými se přepíná provoz uživatelů
 
 *Slide 43*
 
@@ -1973,21 +1967,15 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.25** Co je VCS (version control system) a k čemu slouží na cestě kódu do produkce?
 - A) Systém uchovávající historii změn zdrojového kódu, ze které lze obnovit kteroukoli verzi, např. Git nebo SVN (Subversion) ✅
-- B) Systém, který při každém commitu automaticky sestaví a nasadí aplikaci, např. Jenkins nebo GitLab CI (continuous integration)
+- B) Úložiště sestavených balíků (repozitář artefaktů), ze kterého lze kteroukoli verzi aplikace znovu nasadit, např. Nexus
 
 *Slide 34 · doplněno: slide uvádí jen zkratku VCS (verzovací systémy viz přednáška 11, slide 34 a 39)*
 
 **10.26** Co je quality gate v deployment pipeline?
-- A) Síťová brána mezi testovacím a produkčním prostředím, která blokuje spojení, dokud nepřijde schválení provozu
+- A) Schvalovací krok, v němž manažer kvality po prostudování reportů (testy, nálezy) pustí build dál jen svým podpisem
 - B) Automatická kontrola, která build propustí dál jen při splnění předem daných kritérií (testy, statická analýza) ✅
 
 *Slide 34 · doplněno: slide uvádí jen název „Quality Gate“ (SonarQube viz slide 46)*
-
-**10.27** Čím se v pipeline liší testovací prostředí od testů?
-- A) Prostředí je sada napsaných testovacích případů a dat; testy jsou server, na kterém aplikace běží
-- B) Prostředí je místo, kde aplikace běží; testy jsou činnost, při které se na ní spouští testovací případy ✅
-
-*Slide 34 · doplněno: slide uvádí jen názvy kroků „Test Env.“ a „Testing“ (definice testovacího prostředí viz přednáška 06, slide 10)*
 
 **10.28** Co je stage (staging) prostředí a kde v pipeline leží?
 - A) Předprodukční prostředí co nejvíc podobné produkci (konfigurace, data), kde se verze naposledy ověří před nasazením (např. akceptační test) ✅
@@ -2009,7 +1997,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.31** Čím se liší Continuous Delivery a Continuous Deployment?
 - A) Delivery: změna je připravena k nasazení, ale do produkce ji pouští člověk; Deployment: nasazení do produkce proběhne automaticky po průchodu pipeline ✅
-- B) Delivery: nasazení do produkce proběhne automaticky po průchodu pipeline; Deployment: změna je připravena k nasazení, ale do produkce ji pouští člověk
+- B) Delivery: změna se automaticky ověří na testu a pro produkci se chystá až před releasem; Deployment: nasazení proběhne automaticky po průchodu pipeline
 
 *Slide 31 · doplněno: slide ukazuje jen rozsah kroků (po Release, po Deploy)*
 
@@ -2024,12 +2012,6 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 - B) Package as a Service (balíčkovací systém pro distribuci knihoven)
 
 *Slide 7 · doplněno: slide uvádí jen zkratku*
-
-**10.34** Co je provoz on-premise?
-- A) Provoz u poskytovatele cloudu s platbou za skutečné využití (např. software jako služba)
-- B) Provoz na vlastní infrastruktuře organizace, ne v cloudu (např. vlastní datové centrum) ✅
-
-*Slide 7 · doplněno: slide uvádí jen název*
 
 ---
 
