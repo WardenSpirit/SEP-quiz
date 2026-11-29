@@ -9,7 +9,7 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 2. **Zadání je srozumitelné samo o sobě a určuje odpověď jednoznačně.** Žádné „podle shrnutí“, „na slidu“, „v příkladu“, „v ukázce“, „podle přednášky“. Týká-li se otázka příkladu, grafu nebo případové studie, zadání ji pojmenuje (např. „v případové studii IB České spořitelny“) a uvede údaje potřebné k odpovědi (čísla, kód, zadání). Závisí-li správná odpověď na okolnosti (o jaký systém jde, o jaký druh chyby), zadání ji uvede; u jedné hodnoty za různorodé případy řekne, že jde o průměr (nestačí „Kolik stála jedna chyba?“, když jsou chyby různých druhů). Zadání je gramaticky správně (ne „Kolik a jaká prostředí…“, protože „kolik“ a „jaká“ chtějí jiný pád).
 3. **Ptát se na pojem nebo fakt, ne na to, co řekla přednáška.** Zdroj uvést jen u tvrzení konkrétního autora nebo standardu (Fowler, IEEE, ISO/IEC 14764, metodika Profinitu) a pojmenovat ho.
 4. **Obě možnosti zhruba stejně dlouhé a stejně konkrétní.** Rozdíl délky do cca 25 %. V celém souboru nesmí být správná možnost systematicky delší ani kratší: tam, kde se délky liší, je správná delší zhruba v polovině otázek, a to i mezi otázkami s nápadnějším rozdílem (nad 10 %). Jinak se dá tipovat podle délky. Má-li jedna možnost konkrétní údaje (čísla, roky, příklady, citace, rozvinutí v závorkách), má je i druhá, jinak správnou odpověď prozradí právě podrobnost.
-5. **Špatná odpověď je věrohodná**, ne zjevný nesmysl: záměna se sousedním pojmem (ideálně z téže přednášky), opak, nebo správné tvrzení o něčem jiném. Zároveň nesmí být správná ani obhajitelná.
+5. **Špatná odpověď je věrohodná**, ne zjevný nesmysl: záměna se sousedním pojmem (ideálně z téže přednášky), opak, nebo správné tvrzení o něčem jiném. Zároveň nesmí být správná ani obhajitelná. To platí i pro její jednotlivé části: skládá-li se z více tvrzení, žádné nesmí na zadání pravdivě odpovídat jinými slovy než správná; pravdivou část smějí mít obě možnosti jen doslova stejnou (společný úvod, stejné položky výčtu). Ne „nehodí se pro všechny týmy“ proti správnému „nehodí se pro všechny situace“: týmy jsou situace, takže špatná možnost by byla zčásti správná.
 6. **Možnosti na sobě nezávisí.** Žádné „A i B“, „žádná z uvedených“ ani odkazy na písmeno, skript pořadí míchá.
 7. **Pozice správné odpovědi se v souboru střídá** (A a B zhruba půl na půl).
 8. **Původ odpovědi patří na řádek se slidem, ne do zadání.** Pokud slide odpověď neuvádí a je doplněná z obecných znalostí nebo vyplývá z čísel, napsat za číslo slidu `· doplněno: důvod`. Zadání tak nic neprozradí.
@@ -17,7 +17,7 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 10. **Otázky na význam zkratky** mají obě možnosti ve tvaru rozvinutí a českého vysvětlení v závorce, aby se nelišily konkrétností. Špatné rozvinutí sedí na zkratku stejně dobře jako správné: každému písmenu odpovídá slovo (nebo část slova, jako W v SoftWare) na stejném místě, aby ho nešlo vyřadit pouhým porovnáním písmen (u SWEBOK nestačí „Software Engineering Benchmark Kit“, protože chybí slovo na O).
 11. **Špatná odpověď se správnou soutěží.** Popisuje totéž téma a stejný druh tvrzení (jiný obsah téhož pojmu, sousední pojem, opak), ne jiné téma. Nesmí jít vyřadit jen proto, že neladí s významem pojmu v zadání (např. „jednorázová“ u rámcové smlouvy, „jednou týdně“ u daily scrumu). Kdo látku nezná, nesmí správnou odpověď odvodit z překladu nebo doslovného významu názvů. To platí i pro opak a prohození definic dvou pojmů, když samy názvy říkají, co ke kterému patří (response time je o reakci, fix-time o opravě). Pak se ptát na to, co z názvu neplyne (např. podle čeho se fix-time stanovuje). Správná odpověď neopakuje slova ze zadání víc než špatná.
 12. **Obě možnosti mají stejný tón.** Umírněná slova (rozumně, přiměřeně, zpravidla, typicky, do určité míry, „ale“) mají obě možnosti, nebo žádná; totéž platí pro absolutní slova (vždy, nikdy, jen, pouze, každý, všechny, co nejvíc, automaticky). Jinak se správná odpověď pozná podle tónu, ne podle znalosti.
-13. **Každý pojem z látky jde z otázek definovat.** Kdo zná správné odpovědi na všechny otázky o pojmu (technice, roli, dokumentu, metrice apod.), musí umět říct, co to je a čím se liší od sousedních pojmů. Každý pojem, který se objeví v zadání nebo v možnostech, proto potřebuje otázku, která ho spojí s jeho definicí v kterémkoli směru („Co je X?“ i „Jak se říká tomu, že …?“), nebo několik otázek, jejichž správné odpovědi definici dohromady pokryjí celou. Nestačí otázky jen na výhody, použití, příklady nebo dílčí vlastnosti, ani samotné rozvinutí zkratky. Ptá-li se některá otázka na jednu část celku s danou skladbou (sloupce registru, fáze, role), musí správné odpovědi vyjmenovat i všechny jeho části (vedle otázky na sloupec „mitigace“ i otázka na seznam sloupců). Definuje se pojem z látky, ne obecná slova (software, tým, zákazník). Plyne-li z názvu část definice, otázka rozlišuje ve zbytku (pravidlo 11); plyne-li z něj celá, definiční otázka potřeba není. Pokud definici neuvádí slidy, doplnit ji podle pravidla 8.
+13. **Každý pojem z látky jde z otázek definovat.** Kdo zná správné odpovědi na všechny otázky o pojmu (technice, roli, dokumentu, metrice apod.), musí umět říct, co to je a čím se liší od sousedních pojmů. Každý pojem, který se objeví v zadání nebo v možnostech, proto potřebuje otázku, která ho spojí s jeho definicí v kterémkoli směru („Co je X?“ i „Jak se říká tomu, že …?“), nebo několik otázek, jejichž správné odpovědi definici dohromady pokryjí celou. Nestačí otázky jen na výhody, použití, příklady nebo dílčí vlastnosti, ani samotné rozvinutí zkratky. Ptá-li se některá otázka na jednu část celku s danou skladbou (sloupce registru, fáze, role), musí správné odpovědi vyjmenovat i všechny jeho části (vedle otázky na sloupec „mitigace“ i otázka na seznam sloupců). Jsou-li části samy pojmy (úrovně modelu, fáze cyklu, kvadranty), má navíc každá otázku na svůj obsah, nejen některé z nich (k fázím Do a Act cyklu PDCA patří i Plan a Check, k výčtu úrovní CMM otázka na každou úroveň). Definuje se pojem z látky, ne obecná slova (software, tým, zákazník). Plyne-li z názvu část definice, otázka rozlišuje ve zbytku (pravidlo 11); plyne-li z něj celá, definiční otázka potřeba není. Pokud definici neuvádí slidy, doplnit ji podle pravidla 8.
 
 ---
 
@@ -116,7 +116,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slides 16–17*
 
 **1.16** Co platí o agilním přístupu jako o „silver bullet“ (univerzálním řešení)?
-- A) Nevyřeší všechny problémy organizace: chybějící vizi nahradí zpětná vazba a nehodí se pro všechny týmy
+- A) Nevyřeší všechny problémy organizace: pomůže i bez jasné vize, kterou nahradí průběžná zpětná vazba
 - B) Nevyřeší všechny problémy organizace: nepomůže bez jasné vize a nehodí se pro všechny situace ✅
 
 *Slide 18*
@@ -167,7 +167,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 - A) Capability Maturity Model (model zralosti schopností organizace) ✅
 - B) Continuous Metrics Method (metoda průběžného sběru metrik o procesu)
 
-*Slide 23 · doplněno: slide uvádí jen zkratku a úrovně modelu*
+*Slide 23 · doplněno: slide zkratku nerozvádí*
 
 **1.28** Co znamená zkratka CMMI?
 - A) Capability Metrics and Management Initiative (iniciativa pro metriky a řízení schopností)
@@ -251,7 +251,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 - A) Zralost vyvíjeného produktu, tedy jeho připravenost k nasazení, v postupných úrovních
 - B) Zralost procesů organizace, tedy jak řízeně a opakovatelně pracuje, v postupných úrovních ✅
 
-*Slide 23 · doplněno: slidy uvádějí jen úrovně a nástupnictví modelů*
+*Slide 23 · doplněno: slidy výslovně neříkají, co modely hodnotí*
 
 **1.42** Čím se u CMMI (Capability Maturity Model Integration) liší reprezentace staged a continuous?
 - A) Staged hodnotí zralost organizace jako celku, continuous schopnost v jednotlivých procesních oblastech ✅
@@ -342,6 +342,48 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 - B) Procesní (měří se kroky vývojového procesu a ty se upravují) a produktový (vychází se z chyb v dodaných produktech)
 
 *Slide 22*
+
+**1.57** Čím se vyznačuje nejnižší úroveň modelu CMM (Capability Maturity Model), Initial?
+- A) Proces je nahodilý, úspěch stojí na jednotlivcích a úroveň nemá žádné klíčové procesní oblasti ✅
+- B) Proces je teprve sepsaný v prvních směrnicích a úroveň má jedinou klíčovou procesní oblast, a to jejich zavádění
+
+*Slide 23 · doplněno: slide u úrovně Initial nemá popis ani oblasti, nahodilost procesu a závislost na jednotlivcích jsou doplněné*
+
+**1.58** Jaký proces a které klíčové procesní oblasti přináší úroveň Repeatable modelu CMM (Capability Maturity Model)?
+- A) Standardní proces organizace: jeho správa a definice, školení, integrované řízení, vývoj produktu a peer review
+- B) Disciplinovaný proces: požadavky, plánování a sledování projektu, subdodávky, zajištění kvality a konfigurace ✅
+
+*Slide 23*
+
+**1.59** Jaký proces a které klíčové procesní oblasti přináší úroveň Defined modelu CMM (Capability Maturity Model)?
+- A) Standardní proces organizace: jeho správa a definice, školení, integrované řízení, vývoj produktu, koordinace skupin a peer review ✅
+- B) Popsaný proces projektu: definice požadavků, plánování, sledování, subdodávky, zajištění kvality a konfigurace
+
+*Slide 23*
+
+**1.60** Jaký proces a které klíčové procesní oblasti přináší úroveň Managed modelu CMM (Capability Maturity Model)?
+- A) Disciplinovaný proces: řízení požadavků a plánu projektu a sledování jeho postupu
+- B) Předvídatelný proces: kvantitativní řízení procesu a řízení kvality softwaru ✅
+
+*Slide 23*
+
+**1.61** Jaký proces a které klíčové procesní oblasti přináší úroveň Optimizing modelu CMM (Capability Maturity Model)?
+- A) Neustále se zlepšující proces: prevence defektů a řízení změn technologií i procesu ✅
+- B) Neustále se zlepšující proces: kvantitativní řízení procesu a řízení kvality softwaru
+
+*Slide 23*
+
+**1.62** Co se dělá ve fázi Plan cyklu PDCA (Plan-Do-Check-Act)?
+- A) Naplánuje se, jak už ověřené řešení rozšířit do dalších útvarů a kdo za to bude odpovídat
+- B) Prověří se současná výkonnost a problémy, navrhne se řešení a naplánuje se jeho provedení ✅
+
+*Slide 20*
+
+**1.63** Co se dělá ve fázi Check cyklu PDCA (Plan-Do-Check-Act)?
+- A) Zhodnotí se výsledky testu, posoudí se jejich dosažení a řeší se, co brání zlepšení ✅
+- B) Zkontroluje se, zda týmy zavedené řešení dodržují, a tam, kde ne, se zjedná náprava
+
+*Slide 20*
 
 ---
 
