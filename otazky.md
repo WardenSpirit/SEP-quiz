@@ -1576,7 +1576,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 *Slides 19–20*
 
 **8.6** Co v projektu IB (internetové bankovnictví) znamenalo heslo „V EA (Enterprise Architect) je pravda“?
-- A) Enterprise Architect slouží jako úložiště testovacích scénářů a defektů místo testovacího nástroje
+- A) Z modelu v nástroji Enterprise Architect se generuje kód aplikace, takže se od něj nemůže lišit
 - B) Enterprise Architect obsahuje závazný popis chování aplikace, verzovaný po releasech ✅
 
 *Slide 23*
@@ -1601,12 +1601,12 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 **8.10** Co jsou Dry Run testy?
 - A) Neformální testy před SIT (systémové integrační testy): odstranění showstopperů a základní proklikání funkcionality, i na vývojovém prostředí s mocky ✅
-- B) Formální kolo systémových testů po SIT2 (druhém kole systémových integračních testů), jehož výsledky se reportují zákazníkovi a evidují jako defekty
+- B) Neformální testy po SIT2 (druhém kole systémových integračních testů): zákazník si v nich nanečisto vyzkouší akceptaci na integračním prostředí
 
 *Slide 40*
 
 **8.11** Jak fungovalo mockování integrací a kdy se použije?
-- A) Testy se pouštějí proti kopii produkčních backendů naplněné reálnými daty; použije se u nových integrací
+- A) Dummy odpověď vrací přímo kód frontendu upravený pro testovací build; použije se při nefunkční integraci, chybějících datech nebo zpoždění protistrany
 - B) Request se zachytí na úrovni WebLogicu a vrátí se dummy odpověď; použije se při nefunkční integraci, chybějících datech nebo zpoždění protistrany ✅
 
 *Slide 41*
@@ -1661,7 +1661,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 **8.20** Co je showstopper při testování?
 - A) Defekt tak závažný, že brání pokračovat v testování nebo nasazení (např. nelze se přihlásit) ✅
-- B) Test, který se spouští jako poslední před nasazením (např. core test final)
+- B) Defekt, kvůli kterému zákazník odmítne akceptaci, i když testovat lze dál (např. chybný report)
 
 *Slide 40 · doplněno: slide uvádí jen název*
 
