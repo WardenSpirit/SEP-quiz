@@ -349,7 +349,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
-**2.1** K čemu slouží RFI (Request For Information)?
+**2.1** K čemu slouží RFI?
 - A) Ke zmapování terénu; není závazné pro žádnou stranu, termíny i ceny jsou jen rámcové ✅
 - B) Ke zmapování terénu; dodavatele ale zavazuje ke všem termínům a cenám, které v odpovědi uvede
 
@@ -582,6 +582,12 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 - B) Z odborné (návrh řešení, referenční projekty, certifikace dodavatele a složení týmu) a ze smluvní
 
 *Slide 9*
+
+**2.48** Co znamená zkratka RFI?
+- A) Release For Integration (uvolnění verze k integraci)
+- B) Request For Information (žádost o informace) ✅
+
+*Slide 6*
 
 ---
 
@@ -1275,7 +1281,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.1** Čím se zabývá business (process) architecture?
 - A) Obchodní strategií, řízením, organizací a obchodními procesy ✅
-- B) Správou obchodních dat a jejich analýzou pro rozhodovací procesy
+- B) Obchodními aplikacemi, které podporují obchodní procesy
 
 *Slide 2*
 
@@ -1898,8 +1904,8 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 27 · doplněno: slide jen klade otázku „Kolik testů?“*
 
 **6.29** Kdy lze použít analýzu hraničních hodnot?
-- A) U libovolných i nečíselných hodnot, mají-li aspoň dvě třídy ekvivalence
-- B) Jen pokud jsou hodnoty ve třídě ekvivalence numerická nebo sekvenční data ✅
+- A) Pokud třída ekvivalence obsahuje konečný počet hodnot, které lze vypsat
+- B) Pokud jsou hodnoty ve třídě ekvivalence numerická nebo sekvenční data ✅
 
 *Slide 27*
 
@@ -2985,9 +2991,9 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 *Slide 31*
 
-**12.19** Co ukazuje burndown report?
-- A) Hotovou práci v čase, jak roste k celkovému rozsahu
-- B) Zbývající práci v čase oproti ideálnímu průběhu ✅
+**12.19** S čím se v burndown reportu porovnává zbývající práce v čase?
+- A) S tím, jak práce ubývala v předchozí iteraci
+- B) S ideálním průběhem, jak by měla ubývat ✅
 
 *Slide 33*
 
