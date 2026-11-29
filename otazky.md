@@ -1465,6 +1465,102 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 *Slides 69–72 · doplněno: slidy riziko výslovně neuvádějí*
 
+**5.57** Co je enterprise architektura?
+- A) Architektura celé organizace: její cíle, procesy k jejich dosažení a technologie, které je podporují ✅
+- B) Architektura velké podnikové aplikace: její vrstvy, komponenty a jejich rozmístění na jednotlivé servery
+
+*Slide 9*
+
+**5.58** Co je ArchiMate?
+- A) Nástroj, který ze zdrojového kódu aplikace sám generuje diagramy její architektury
+- B) Jazyk pro modelování enterprise architektury, který ji zachycuje ve více vrstvách ✅
+
+*Slide 9 · doplněno: slide uvádí jen vrstvy*
+
+**5.59** Co je model 4+1?
+- A) Popis architektury čtyřmi pohledy pro různé čtenáře, které propojují scénáře ✅
+- B) Popis architektury čtyřmi vrstvami aplikace, které doplňuje vrstva společných služeb
+
+*Slide 5*
+
+**5.60** Komu slouží logical view v modelu 4+1 a co řeší?
+- A) Programátorům; řeší správu softwaru
+- B) Koncovým uživatelům; řeší funkcionalitu ✅
+
+*Slide 5*
+
+**5.61** Co je soudržnost (cohesion) modulu?
+- A) Míra, do jaké spolu věci uvnitř jednoho modulu věcně souvisejí ✅
+- B) Míra, do jaké modul drží s ostatními pohromadě přes volání a sdílená data
+
+*Slide 28 · doplněno: slide obsahuje jen obrázek*
+
+**5.62** Co je provázanost (coupling) modulu?
+- A) Míra, do jaké jsou metody a data uvnitř modulu mezi sebou propojené
+- B) Míra, do jaké modul závisí na svém okolí, tedy na jiných modulech ✅
+
+*Slide 30*
+
+**5.63** Co je kontrakt třídy nebo metody v návrhu software?
+- A) To, co smí okolí od třídy či metody očekávat a co samo musí splnit, bez ohledu na implementaci ✅
+- B) Dohoda vývojářů o tom, kdo třídu či metodu naprogramuje, bude ji udržovat a kdo ji smí měnit
+
+*Slides 23–26 · doplněno: slidy ukazují jen kód a postup návrhu*
+
+**5.64** Co je rozhraní (interface) v objektovém návrhu?
+- A) Vrstva aplikace s obrazovkami a prvky, přes které ji ovládá uživatel nebo správce
+- B) Popis kontraktu, tedy toho, co lze volat, oddělený od implementačních detailů ✅
+
+*Slide 31*
+
+**5.65** Co je refaktoring?
+- A) Úprava vnitřní struktury kódu, která nemění jeho vnější chování ✅
+- B) Přepsání částí kódu, které opraví chyby a doplní chybějící funkce
+
+*Slide 3 · doplněno: slide uvádí jen název*
+
+**5.66** Co je programovací idiom?
+- A) Obecné řešení opakujícího se problému v návrhu tříd, nezávislé na jazyce
+- B) Ustálený způsob, jak v konkrétním jazyce zapsat drobnou častou úlohu ✅
+
+*Slide 3 · doplněno: slide uvádí jen název*
+
+**5.67** Co je architektonický styl?
+- A) Obecný způsob uspořádání celého systému, např. do vrstev nebo mikroslužeb ✅
+- B) Soubor pravidel pro zápis celého kódu, např. pro odsazování a pojmenování
+
+*Slide 3 · doplněno: slide uvádí jen název*
+
+**5.68** Co je „programming by coincidence“?
+- A) Situace, kdy dva vývojáři nezávisle na sobě napíšou téměř shodné řešení
+- B) Spoléhání na to, že kód funguje, aniž autor ví proč a za jakých podmínek ✅
+
+*Slides 47–54 · doplněno: slidy ukazují jen příklady*
+
+**5.69** Co je dědičnost implementace (implementation inheritance)?
+- A) Třída dědí od předka hotový kód a stav, aby je nemusela psát znovu ✅
+- B) Třída převezme z rozhraní signatury metod a jejich těla napíše sama
+
+*Slide 32 · doplněno: slide pojem nedefinuje*
+
+**5.70** Co je kompozice (composition) jako způsob znovupoužití kódu?
+- A) Třída skládá své chování z více předků najednou tím, že od nich dědí
+- B) Objekt si drží jiný objekt a práci mu předává, místo aby od jeho třídy dědil ✅
+
+*Slide 32 · doplněno: slide pojem nedefinuje*
+
+**5.71** Co je polymorfismus v objektovém programování?
+- A) Stejné volání se u objektů různých tříd provede podle jejich vlastní implementace ✅
+- B) Jeden objekt během svého života mění třídu a s ní i sadu metod, které nabízí
+
+*Slide 32 · doplněno: slide uvádí jen název*
+
+**5.72** Co řeší návrhový vzor Strategy?
+- A) Postupný plán, jak starý systém krok za krokem nahradit novým bez jeho odstávky
+- B) Zaměnitelné varianty algoritmu za společným rozhraním místo větvení podmínkami ✅
+
+*Slide 36 · doplněno: slidy vzor Strategy nepopisují*
+
 ---
 
 ## 06 Testování
