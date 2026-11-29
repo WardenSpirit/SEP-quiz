@@ -98,7 +98,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 12 (slide 15: agile není omluva pro absenci procesu)*
 
 **1.13** Co znamená, že tvorba software „není nákup auta“?
-- A) Software se na rozdíl od auta platí průběžně po částech, ne při jeho převzetí
+- A) Při tvorbě software se na rozdíl od auta platí průběžně po částech, ne jen při převzetí
 - B) Business je součástí procesu tvorby software, zadavatel si nepřebírá jen hotový výsledek ✅
 
 *Slide 13*
@@ -339,7 +339,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.14** Tým dostal od PM (project manager) úkol odhadnout změnové řízení a odpověděl „5,5 MD (man-day)“. Na dotazy PM přiznal, že se nezeptal klienta, nerozdělil analýzu a realizaci, nepočítal dodávku a rizika kryje „nějaká rezerva“. Jaký závěr z toho plyne?
 - A) Odhad bez metodiky snadno opomene části práce (ověření zadání, analýzu, dodávku, rizika) ✅
-- B) Odhad 5,5 MD je v pořádku (malý úkol metodiku nepotřebuje a rezerva postačí)
+- B) Odhad je v pořádku (analýzu, dodávku i rizika u malého úkolu pokryje rezerva)
 
 *Slide 19*
 
@@ -368,7 +368,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 24*
 
 **2.19** Co je nutnou podmínkou pro využití historie projektů?
-- A) Certifikace procesu podle CMMI (Capability Maturity Model Integration)
+- A) Certifikace řízení projektů podle CMMI (Capability Maturity Model Integration)
 - B) Existence naměřených dat (čas, pracnost, rozsah) z dříve dokončených projektů ✅
 
 *Slide 26*
@@ -549,7 +549,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.12** Co je po kontextu nejdůležitějším vstupem do specifikace uživatelských požadavků?
 - A) Zadání a vymezení rozsahu (scope): čeho se specifikace týká a čeho ne ✅
-- B) Volba platformy a architektury (např. Java): z nich plynou omezení
+- B) Volba platformy systému (např. Java): z ní plynou omezení specifikace
 
 *Slide 16*
 
@@ -567,7 +567,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.15** Mohou se fáze procesu RE (Requirements Engineering) překrývat?
 - A) Ano, mohou se překrývat a iterativně opakovat, jak se požadavky upřesňují ✅
-- B) Ne, fáze musí být postupně uzavírány a schvalovány, než začne další
+- B) Ne, překrývat se nemohou: fáze se postupně uzavírají a schvalují
 
 *Slide 19*
 
@@ -1376,7 +1376,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 46*
 
 **5.38** V kódu `if (typ == ZALOZENI_SMLOUVY) { zalozSmlouvu(); } else { zrusSmlouvu(); }` není ošetřen žádný jiný typ žádosti. Proč jde o „programming by coincidence“?
-- A) Podmínka funguje jen náhodou, protože typy řeší if místo polymorfismu; správně patří vzor Strategy
+- A) Podmínka funguje jen náhodou, protože typy žádostí řeší if místo polymorfismu; patří sem vzor Strategy
 - B) Else větev mlčky předpokládá jen dva typy žádosti; správně se má ošetřit každý typ a pro neznámý vyhodit výjimku ✅
 
 *Slides 48–51*
@@ -1593,7 +1593,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.3** Lze testováním prokázat, že v produktu neexistují defekty?
 - A) Ne, testováním lze ukázat přítomnost defektů, ne jejich absenci ✅
-- B) Ano, úplným pokrytím kódu lze prokázat i jejich absenci
+- B) Ano, testováním s úplným pokrytím kódu lze prokázat absenci defektů
 
 *Slide 6 · doplněno: slide jen klade otázku*
 
@@ -1736,7 +1736,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 27 · doplněno: slide jen klade otázku „Kolik testů?“*
 
 **6.29** Kdy lze použít analýzu hraničních hodnot?
-- A) U libovolných i nečíselných dat s aspoň dvěma třídami ekvivalence
+- A) U libovolných i nečíselných hodnot, mají-li aspoň dvě třídy ekvivalence
 - B) Jen pokud jsou hodnoty ve třídě ekvivalence numerická nebo sekvenční data ✅
 
 *Slide 27*
@@ -1898,7 +1898,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 30 · doplněno: slide pojem nedefinuje*
 
 **6.56** Co znamená 100% pokrytí rozhodování?
-- A) Testy prošly všemi kombinacemi dílčích podmínek kódu
+- A) Testy prošly všemi kombinacemi dílčích podmínek rozhodování
 - B) Testy prošly všemi možnými výsledky rozhodovacích míst v kódu ✅
 
 *Slide 30 · doplněno: slide popisuje jen ověření všech možností v místech rozhodování*
@@ -2489,7 +2489,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.7** Jak rychle se má měnit produktová dokumentace?
 - A) Stejně rychle jako aplikace, kterou popisuje ✅
-- B) Skokově při větších releasech aplikace
+- B) Rychleji až při větších releasech aplikace
 
 *Slide 10*
 
