@@ -38,7 +38,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 2*
 
 **1.3** Co patří mezi výhody vodopádu?
-- A) Dobrá reakce na změny požadavků a termínů a brzká dodávka, kdy zákazník poprvé uvidí software
+- A) Rovnoměrné vytížení všech rolí po celý projekt, nízká režie a brzké ověření zadání praxí
 - B) Jasně definovaný plán, predikovatelnost (čas, rozsah, cena) a snadná koordinace práce ✅
 
 *Slide 4*
@@ -92,7 +92,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 11*
 
 **1.12** Jaké jsou důvody pro agilní přístup?
-- A) Umožňuje měnit i rozdělanou práci, protože tým nepotřebuje plán ani pevné termíny
+- A) Umožňuje přijímat změny bez zapojení zákazníka, protože zadání si průběžně doplňuje tým
 - B) Umožňuje reagovat na změny, pracovat s vizí místo pevného zadání a průběžně zkoušet nápady ✅
 
 *Slide 12 (slide 15: agile není omluva pro absenci procesu)*
@@ -116,7 +116,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slides 16–17*
 
 **1.16** Co platí o agilním přístupu jako o „silver bullet“ (univerzálním řešení)?
-- A) Vyřeší většinu problémů organizace: pomůže i při nejasné vizi a hodí se pro většinu situací
+- A) Nevyřeší všechny problémy organizace: chybějící vizi nahradí zpětná vazba, ale ne ve všech týmech
 - B) Nevyřeší všechny problémy organizace: nepomůže bez jasné vize a nehodí se pro všechny situace ✅
 
 *Slide 18*
@@ -351,7 +351,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.1** K čemu slouží RFI?
 - A) Ke zmapování terénu; není závazné pro žádnou stranu, termíny i ceny jsou jen rámcové ✅
-- B) Ke zmapování terénu; dodavatele ale zavazuje ke všem termínům a cenám, které v odpovědi uvede
+- B) Ke zmapování terénu; dodavatele ale zavazuje k termínům i cenám z jeho odpovědi
 
 *Slide 6*
 
@@ -417,7 +417,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.14** Tým dostal od PM (project manager) úkol odhadnout změnové řízení a odpověděl „5,5 MD (man-day)“. Na dotazy PM přiznal, že se nezeptal klienta, nerozdělil analýzu a realizaci, nepočítal dodávku a rizika kryje „nějaká rezerva“. Jaký závěr z toho plyne?
 - A) Odhad bez metodiky snadno opomene části práce (ověření zadání, analýzu, dodávku, rizika) ✅
-- B) Odhad je v pořádku (analýzu, dodávku i rizika u malého úkolu pokryje rezerva)
+- B) Analýzu, dodávku i rizika má u drobných změn odhadovat PM sám, bez zapojení týmu
 
 *Slide 19*
 
@@ -446,7 +446,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 24*
 
 **2.19** Co je nutnou podmínkou pro využití historie projektů?
-- A) Certifikace řízení projektů podle CMMI (Capability Maturity Model Integration)
+- A) Přepočet dřívějších projektů na funkční body, aby šly mezi sebou porovnávat
 - B) Existence naměřených dat (čas, pracnost, rozsah) z dříve dokončených projektů ✅
 
 *Slide 26*
@@ -584,7 +584,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 9*
 
 **2.48** Co znamená zkratka RFI?
-- A) Release For Integration (uvolnění verze k integraci)
+- A) Release For Integration (vydání k integraci)
 - B) Request For Information (žádost o informace) ✅
 
 *Slide 6*
@@ -645,7 +645,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.12** Co je po kontextu nejdůležitějším vstupem do specifikace uživatelských požadavků?
 - A) Zadání a vymezení rozsahu (scope): čeho se specifikace týká a čeho ne ✅
-- B) Volba platformy systému (např. Java): z ní plynou omezení specifikace
+- B) Odhad pracnosti a rozpočet: z nich plyne, jak podrobná specifikace bude
 
 *Slide 16*
 
@@ -663,7 +663,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.15** Mohou se fáze procesu RE (Requirements Engineering) překrývat?
 - A) Ano, mohou se překrývat a iterativně opakovat, jak se požadavky upřesňují ✅
-- B) Ne, překrývat se nemohou: fáze se postupně uzavírají a schvalují
+- B) Ano, mohou se překrývat, ale dokončená fáze se uzavře a už se neopakuje
 
 *Slide 19*
 
@@ -807,7 +807,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.40** Jak zacházet se změnami požadavků po schválení specifikace?
 - A) Spravovat je podle procesu řízení změn projektu, nebo alespoň ve sdíleném spreadsheetu ✅
-- B) Zapracovat je analytikem přímo do specifikace, bez zapojení projektového řízení
+- B) Předávat je analytikovi, který rozhodne o jejich přijetí a rovnou upraví specifikaci
 
 *Slide 51*
 
@@ -1022,7 +1022,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 4*
 
 **4.3** Co je specifické pro SW projekty?
-- A) Ustálený obor s dlouhou tradicí, kde jsou zadání zpravidla jasná a rozsah stabilní, podobně jako ve stavebnictví
+- A) Mladý obor, v němž jsou zadání zpravidla přesná, protože software jde popsat formálně, ale chybí zkušení lidé
 - B) Mladý a nestabilní obor, často nerealistická zadání vzhledem k termínům, nejasná vize a změny rozsahu ✅
 
 *Slide 7*
@@ -1035,7 +1035,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.5** Co musí PM (project manager) v každém okamžiku vědět?
 - A) Co se na projektu aktuálně děje ✅
-- B) Kdo z vývojářů píše jaký kus kódu
+- B) Kdo co na projektu bude dělat do konce
 
 *Slide 10*
 
@@ -1070,14 +1070,14 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 20*
 
 **4.12** Co platí o vynucování z pozice síly při řízení týmu?
-- A) Funguje dlouhodobě, pokud jsou termíny jasné; nejhorší je pozice síly bez jasných termínů
+- A) Funguje jen krátkodobě; nejhorší je pozice síly bez daných termínů
 - B) Funguje jen krátkodobě; nejhorší je pozice síly bez přijmutí odpovědnosti ✅
 
 *Slide 22*
 
 **4.14** Co platí o projektovém plánu při řízení projektu?
 - A) Plán typicky zastará velmi rychle, proto je potřeba prioritizovat, hlídat rizika a rychle reagovat ✅
-- B) Plán by se měl měnit výjimečně, proto je potřeba hlídat hlavně jeho dodržování a odchylky eskalovat
+- B) Plán typicky zastará velmi rychle, proto se vyplatí plánovat hrubě a rizika řešit, až nastanou
 
 *Slide 24*
 
@@ -1106,14 +1106,14 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 27*
 
 **4.19** Jak má PM (project manager) řešit konflikty?
-- A) Rychle rozhodnout za obě strany, aby se konflikt neprotahoval
+- A) Udržet se v profesionální rovině a sám rozhodnout dřív, než spor vyroste
 - B) Udržet se v profesionální rovině a pojmenovat věci pravými jmény ✅
 
 *Slide 29*
 
 **4.20** Co chce nadřízený slyšet, když na projektu vznikne problém?
 - A) Návrhy, jak problém řešit, nejen informaci, že nastal, aby nadřízený mohl rozhodnout ✅
-- B) Rozbor příčin problému a jména viníků, aby nadřízený mohl vyvodit důsledky
+- B) Rozbor příčin, nejen informaci, že problém nastal, aby nadřízený mohl navrhnout řešení
 
 *Slide 30*
 
@@ -1130,7 +1130,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slides 33–34*
 
 **4.23** Co patří k základní práci projektového manažera?
-- A) Řídit výkon svých lidí, držet se původního plánu, mít jasno v termínech, závazcích, zdrojích a rizicích, jasně reportovat nahoru a dolů předávat úkoly
+- A) Řídit své lidi, držet původní plán, mít jasno v termínech, závazcích, zdrojích a rizicích a reportovat nahoru, dolů dávat úkoly
 - B) Starat se o své lidi, mít aktuální plán, mít jasno v termínech, závazcích, zdrojích a rizicích a jasně reportovat dolů i nahoru ✅
 
 *Slide 36*
@@ -1143,7 +1143,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.25** Co patří k efektivní schůzce?
 - A) Agenda a cíle v pozvánce, moderování, dodržení času a vždy zápis ✅
-- B) Pozvání celého týmu a vždy probrání všech aktuálních témat
+- B) Agenda v pozvánce, volná diskuse, probrání všech bodů a vždy zápis
 
 *Slide 41*
 
@@ -1334,7 +1334,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 8*
 
 **5.10** Proč je potřeba enterprise architektura?
-- A) Protože bez ní by společnost nemohla využívat cloud a moderní vývojové nástroje
+- A) Velké společnosti mají stovky vývojářů a bez ní nesjednotí styl kódu
 - B) Velké společnosti mají tisíce aplikací a bez ní je těžké udržet pořádek ✅
 
 *Slide 9*
@@ -1352,7 +1352,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 14*
 
 **5.13** Co zachycuje fyzická struktura (deployment diagram) systému, např. PaySec?
-- A) Postup nasazení nové verze (build, testovací, akceptační a produkční prostředí) a návaznost jeho kroků
+- A) Rozdělení kódu do souborů, balíčků a knihoven (frontend, backend, backoffice, reporting) a závislosti mezi nimi
 - B) Rozmístění komponent na servery (frontend, aplikační, databázový, backoffice, reporting) a komunikaci mezi nimi ✅
 
 *Slides 15–20*
@@ -1376,7 +1376,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slides 28–29*
 
 **5.17** Co je výhodou volné provázanosti (loose coupling)?
-- A) Rychlejší běh programu a menší spotřeba paměti díky menšímu počtu závislostí
+- A) Snazší dohledání, kdo koho volá, méně rozhraní, kratší kód a přímější tok řízení
 - B) Odolnost vůči změnám okolí, snazší pochopení, znovupoužitelnost a testovatelnost ✅
 
 *Slide 30*
@@ -1436,7 +1436,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 35*
 
 **5.27** Na co je třeba dát pozor u návrhových vzorů?
-- A) Na to, že vzory rychle zastarávají a po několika letech je nutné kód přepsat na nové
+- A) Na jejich pozdní zavedení: vzory se mají zvolit už v návrhu, protože refaktoring k nim se nevyplatí
 - B) Na počáteční nadšení a nadbytečné užívání: přibývá indirection, úrovní abstrakce a složitosti ✅
 
 *Slide 36*
@@ -1448,7 +1448,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 39*
 
 **5.30** Co vystihuje teorie rozbitých oken (Broken Windows) ve vývoji SW?
-- A) Okna aplikace se testují v různých prohlížečích („cross-browser“)
+- A) Jedna chyba v kódu vyvolá řetěz dalších selhání („padá to jak domino“)
 - B) Zanedbaný kód svádí k dalšímu zanedbávání („stejně už je to zprasený“) ✅
 
 *Slides 40–41*
@@ -1461,7 +1461,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.32** Kdy je nejhorší na chybu přijít?
 - A) Až po databázovém commitu, kdy už jsou chybná data uložena ✅
-- B) Při sestavení aplikace, kdy kompilátor ohlásí nekonzistenci typů
+- B) Za běhu před commitem, kdy výjimka vyvolá rollback celé transakce
 
 *Slide 42*
 
@@ -1485,7 +1485,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.36** Co se doporučuje u vlastní implementace cache, transakcí nebo zámků?
 - A) Nedělat to a raději použít existující ověřené řešení ✅
-- B) Napsat si je vlastní a mít kontrolu nad výkonem
+- B) Začít jednoduchou verzí a rozšiřovat ji až podle potřeby
 
 *Slide 46*
 
@@ -1509,7 +1509,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.40** V jakém pořadí čte uživatel vaši metodu?
 - A) Jméno metody, typy a jména parametrů, Javadoc a až nakonec kód ✅
-- B) Kód metody, poté Javadoc a nakonec jméno a parametry
+- B) Javadoc, jméno metody, typy a jména parametrů a až nakonec kód
 
 *Slide 56*
 
@@ -1748,13 +1748,13 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 Soubor: `přednášky/06_Testing.pdf`
 
 **6.1** Co patří mezi cíle testování?
-- A) Dokázat bezchybnost produktu, získat podklad pro akceptaci, opravit nalezené chyby a reportovat stav
+- A) Ověřit splnění requirementů, najít chyby, odhadnout pracnost jejich oprav a reportovat stav
 - B) Ověřit splnění requirementů, získat důvěru v SW, najít chyby před produkcí a reportovat stav ✅
 
 *Slide 3*
 
 **6.2** Jaké je postavení testování v managementu kvality?
-- A) Testování je nadřazené managementu kvality: určuje cíle kvality a řídí její zlepšování
+- A) Testování a zajišťování (prokazování) kvality jsou v managementu kvality jedno a totéž
 - B) Testování je součástí zajišťování (prokazování) kvality v rámci managementu kvality ✅
 
 *Slide 4*
@@ -1772,7 +1772,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 7*
 
 **6.5** Jaký je cíl statického testování?
-- A) Ověřit, že testovací prostředí a testovací data zůstávají po celou dobu testů neměnná
+- A) Najít problémy, které se projeví za běhu v každém prostředí, např. pády a pomalou odezvu
 - B) Brzy odhalit problémy v každé fázi SW cyklu, a tím zabránit zdražení a prodloužení dodávky ✅
 
 *Slide 7*
@@ -1785,7 +1785,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.7** Která testovací činnost odpovídá ve V-modelu fázi Requirements?
 - A) User acceptance testy (akceptační testy) ✅
-- B) Unit testy (jednotkové testy kódu)
+- B) System testy (testy systému jako celku)
 
 *Slide 8*
 
@@ -1814,20 +1814,20 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 13*
 
 **6.12** Ve které testovací činnosti probíhá mimoděk i revize zadání?
-- A) V testovací analýze, kde se analyzuje zadání a hodnotí requirementy ✅
-- B) V exekuci testů, kdy se testy spouštějí a chování aplikace se porovnává se zadáním
+- A) V rámci testovací analýzy ✅
+- B) Při psaní testovacích scénářů
 
 *Slide 15*
 
 **6.13** Co je výstupem testovací analýzy?
 - A) High-level zadání pro napsání testů, tedy co všechno se bude testovat ✅
-- B) Seznam nalezených defektů s prioritou a stavem jejich opravy
+- B) Detailní testovací scénáře se všemi kroky, reakcemi a daty
 
 *Slide 15*
 
 **6.14** Vývojář při testování problému s SMS spustil na produkci `update ib_users set mobile = '777001122'` bez `where`. Jaké je hlavní poučení?
 - A) Netestovat na produkci; změny dat při testování patří jen do testovacího prostředí ✅
-- B) Při testování SMS se musí hlídat kapacita SMS brány, aby ji hromadné odesílání na produkci nezahltilo
+- B) Na produkci měnit data jen v transakci a s podmínkou where, aby šla změna vrátit
 
 *Slide 17*
 
@@ -1856,8 +1856,8 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 21*
 
 **6.21** Jak se provádějí výkonové testy?
-- A) Výhradně automatickými nástroji, např. JMeter, dieseltest nebo qaload ✅
-- B) Ručně, kdy větší skupina testerů současně pracuje s aplikací podle skriptu
+- A) Automatickými nástroji, např. JMeter, dieseltest nebo qaload ✅
+- B) Automatickými nástroji, např. Selenium, JUnit nebo Mockito
 
 *Slide 22*
 
@@ -1916,7 +1916,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 28*
 
 **6.31** Které kombinace z rozhodovací tabulky lze vyřadit?
-- A) Ty, které vedou k neúspěšnému přihlášení, protože se pro uživatele nic nemění
+- A) Ty, které uživatelé zadávají zřídka, mají malý dopad, nebo se špatně automatizují
 - B) Ty, které neovlivňují výsledek, nemohou nastat, nebo jsou možné, ale nedosažitelné ✅
 
 *Slide 29*
@@ -1947,18 +1947,18 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.36** Co je chybou při návrhu testovacích případů?
 - A) Malá diverzita technik, příliš detailní skripty, exploratory testing bez vzdělání a ignorování rizik ✅
-- B) Kombinace více technik, prostor pro kreativitu testera a zohlednění rizik při výběru testů
+- B) Hlášení chyb bez postupu k nasimulování, vynechávání retestů a zavírání neověřených defektů
 
 *Slide 38*
 
 **6.37** Co hrozí, když se s testováním začne příliš brzy, před dodáním stabilní verze?
-- A) Málo času na testování a problém se splněním termínů
+- A) Testeři si na chyby zvyknou a ve stabilní verzi je přehlédnou
 - B) Nestabilní SW a zbytečně vynaložený čas a práce testerů ✅
 
 *Slide 40*
 
 **6.38** Jaké je základní pravidlo bug reportingu?
-- A) Hlásit jen kritické chyby přímo vývojáři, který je opraví, aby tým nezahltily drobnosti
+- A) Evidovat všechna issues v nástrojích jednotlivých týmů a hlásit je tak, aby šlo určit viníka
 - B) Evidovat všechna issues na jednom místě pravdy a hlásit je tak, aby je šlo nasimulovat a opravit ✅
 
 *Slide 41*
@@ -1976,13 +1976,13 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 47*
 
 **6.41** Jaké jsou nevýhody automatizace regresních testů?
-- A) Odhalí hlavně chyby, které už někdo dříve našel ručně, a vyžadují víc testerů než ruční testování
+- A) Skripty testů hlídají hlavně nové funkce, takže ty dřívější se musí dál procházet ručně
 - B) Tvorba testů je drahá, vyžaduje zkušené lidi a stabilní rozhraní a vyplatí se až po delší době ✅
 
 *Slide 49*
 
 **6.42** Na čem závisí, zda má automatizace testů smysl?
-- A) Na použitém programovacím jazyce aplikace (např. Java, C++), protože ne všechny jazyky lze testovat automaticky
+- A) Na pass rate (podílu úspěšných testů): čím častěji ruční testy neprocházejí, tím víc se vyplatí je automatizovat
 - B) Na ROI (Return On Investment), tedy návratnosti investice: zda se vynaložená práce vrátí při opakovaném spouštění ✅
 
 *Slide 49*
@@ -2128,14 +2128,14 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 *Slide 13*
 
 **8.3** Jak se v testování IB (internetové bankovnictví) měnil podíl neúspěšných testů v jednotlivých kolech?
-- A) Zůstával zhruba stejný (kolem 10 % v každém kole), protože každé kolo testuje jiné scénáře (a jiné funkcionality) a jiné prostředí (vývojové, integrační)
+- A) Klesal z cca 40 % u integračních testů a 30 % u SIT1 (první kolo systémových integračních testů) až k 12 % u CT (Core test) a 8 % u CTF (Core test final)
 - B) Klesal z cca 70 % u integračních testů a 15 % u SIT1 (první kolo systémových integračních testů) až k 2 % u CT (Core test) a 0 % u CTF (Core test final) ✅
 
 *Slide 15*
 
 **8.4** Kolik testovacích prostředí je při testování IB (internetové bankovnictví) potřeba minimálně a která to jsou?
 - A) Tři: AT (vývojové), INT (integrační) a PRS (podpora produkce) ✅
-- B) Čtyři: DEV (vývoj), INT (integrace), PRE (test) a PROD (provoz)
+- B) Tři: AT (vývojové), INT (integrační) a PERF (výkonnostní testy)
 
 *Slide 16*
 
@@ -2164,7 +2164,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 *Slide 35*
 
 **8.9** Jak byly v projektu IB (internetové bankovnictví) organizačně uspořádány miniteamy?
-- A) Samostatný tým analytiků, samostatný tým vývojářů a samostatný tým testerů s předáváním výstupů
+- A) Každý miniteam (analýza, vývoj, testy) odpovídal za jednu vrstvu architektury aplikace
 - B) Každý miniteam (analýza, vývoj, testy) odpovídal za dodávku určité funkcionality ✅
 
 *Slide 37*
@@ -2207,7 +2207,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 **8.16** Čím lze podle případové studie IB (internetové bankovnictví) ještě dál zefektivnit už dobře nastavené testování?
 - A) Měřením, vyhodnocováním a zlepšováním ✅
-- B) Rozšířením automatizace a mockování integrací
+- B) Rozšířením automatizace a mockování
 
 *Slide 51*
 
@@ -2260,7 +2260,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 4*
 
 **9.3** Graf růstu počtu řádků kódu jednoho systému (2003–2017) ukazuje, že po prvních letech iniciálního vývoje kód dál roste. Co z toho plyne pro životní cyklus SW?
-- A) Většina života SW probíhá v iniciálním vývoji, ne v údržbě
+- A) Iniciální vývoj na začátku života SW byl podceněný a pak se dodělával
 - B) Většina života SW probíhá v údržbě a rozvoji, ne v iniciálním vývoji ✅
 
 *Slide 5*
@@ -2279,7 +2279,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 **9.6** Jaké má být vývojové prostředí v údržbě?
 - A) Maximálně podobné produkci a podobně používané, s continuous integration a smoke testy ✅
-- B) Odlehčené a rychlé, podobné produkci jen v klíčových částech, s ručním nasazováním a občasným testem
+- B) Maximálně izolované od okolních systémů, s mocky integrací, nočním buildem a unit testy
 
 *Slide 13*
 
@@ -2290,13 +2290,13 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 14*
 
 **9.8** Která klasická situace v údržbě je z pohledu konfiguračního řízení kritická?
-- A) Oprava chyby nalezené v akceptaci
+- A) Vývoj nové funkce pro příští release
 - B) Oprava chyby nalezené v produkci ✅
 
 *Slide 16*
 
 **9.9** Co platí o testování větších systémů v údržbě?
-- A) Po každé změně lze celý systém rozumně otestovat ručně, pokud je testování dobře naplánované
+- A) Prakticky stačí testovat změněné části, proto lze regresní testy vést ručně a plánovat je podle nálezů
 - B) Ručně to prakticky nejde, proto jsou potřeba automatické regresní testy a plánované, zaznamenané testování ✅
 
 *Slide 18*
@@ -2465,7 +2465,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.6** Proč nedělat build, test a nasazení ručně?
 - A) Člověk se může „uklepnout“ a ruční práce je pomalejší, hůř opakovatelná a méně bezpečná než automatizace ✅
-- B) Ruční nasazení vyžaduje víc licencí na nástroje pro vzdálený přístup, a proto je dražší než automatizace
+- B) Ruční nasazení neumožňuje návrat k předchozí verzi a vynucuje odstávku, takže se nehodí pro nepřetržitý provoz
 
 *Slide 14*
 
@@ -2507,18 +2507,18 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.13** Jak začít se změnou architektury a release cyklu směrem k DevOps?
 - A) Vybrat oblasti, kde přinese změna nejvíc (podle metrik), a postupovat „z obou stran“ ✅
-- B) Začít nejjednodušší aplikací a její postup zopakovat u dalších, bez ohledu na metriky
+- B) Nejdřív zkrátit release cyklus (např. na týden) a architekturu upravit až podle potíží
 
 *Slide 28*
 
 **10.15** Jak vypadá ideální cesta jednoho řádku kódu do produkce?
-- A) Vývojář → VCS (version control system) → ruční build → testovací prostředí → ruční testy → stage prostředí → ruční schválení manažerem → produkce
+- A) Vývojář → VCS (version control system) → quality gate → continuous integration → stage prostředí → testy → testovací prostředí → produkce, s monitoringem a plánováním
 - B) Vývojář → VCS (version control system) → continuous integration → quality gate → testovací prostředí → testy → stage prostředí → produkce, s monitoringem a plánováním ✅
 
 *Slide 34*
 
 **10.16** Jak verzovat model databáze?
-- A) Ručními skripty v SQL (Structured Query Language) ve sdílené složce, číslovanými podle data nasazení
+- A) Nástrojem typu Liquibase nebo Flyway, který drží verze změn schématu (i ve větvích), a přístupem „od nuly“ (ne „od teď“)
 - B) Nástrojem typu Liquibase nebo Flyway, který drží verze změn schématu (i ve větvích), a přístupem „od teď“ (ne „od nuly“) ✅
 
 *Slide 38*
@@ -2530,8 +2530,8 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 40*
 
 **10.18** Která strategie nasazování způsobí výpadek (není zero-downtime)?
-- A) Recreate: verze A se ukončí a teprve poté se nasadí verze B ✅
-- B) Ramped: verze B po částech nahrazuje běžící verzi A
+- A) Recreate ✅
+- B) Ramped
 
 *Slide 42*
 
@@ -2566,7 +2566,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 44 · doplněno: slide uvádí jen název a logo Netflixu*
 
 **10.24** Co patří mezi doporučení z praxe při zavádění DevOps?
-- A) Samostatná prostředí lišící se od produkce pro každého vývojáře, aby se nemohli ovlivňovat
+- A) Maximálně izolovaná prostředí, build před releasem a dodávky na míru každému týmu
 - B) Maximálně věrná prostředí, denní build a jednoduchý, automatizovaný proces dodávek ✅
 
 *Slide 47*
@@ -2711,13 +2711,13 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.7** Jak rychle se má měnit produktová dokumentace?
 - A) Stejně rychle jako aplikace, kterou popisuje ✅
-- B) Rychleji až při větších releasech aplikace
+- B) Méně rychle než aplikace, po větších releasech
 
 *Slide 10*
 
 **11.8** Co potřebují nezkušení uživatelé?
 - A) Screenshoty, detailní postupy, typické scénáře a dokument pro nováčka ✅
-- B) Seznam funkcí a stručný popis, protože se v nich zorientují sami
+- B) Úplný popis funkcí a chyb, abecední rejstřík a instalační návod
 
 *Slide 11*
 
@@ -2740,7 +2740,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 17*
 
 **11.12** Co pomáhá orientaci v rychle rostoucí dokumentaci?
-- A) Volné ukládání dokumentů podle zvyklostí autora a vyhledávání pomocí fulltextu
+- A) Jeden souhrnný dokument pro celý systém, společný jazyk, revize po releasu a fulltext
 - B) Jednotné šablony a jazyk, logická struktura, jasné místo uložení, generátory a „rozcestník“ ✅
 
 *Slide 18*
@@ -2795,12 +2795,12 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.21** Jakými prostředky se technicky realizuje kontrola verzí?
 - A) Revision number, tag a branch ve verzovacím nástroji, např. Git nebo SVN (Subversion) ✅
-- B) Datum a autor v názvu souboru a složka s archivem verzí, např. „final_nova“ (bez verzovacího nástroje)
+- B) Commit message, fork a changelog ve verzovacím nástroji, např. Git nebo SVN (Subversion)
 
 *Slide 39*
 
 **11.22** Co musí minimálně zajistit plán konfiguračního řízení?
-- A) Každý vývojář pracuje s vlastní kopií kódu, která se jednou za release sloučí do hlavní větve
+- A) Znám autory artefaktů, vím, kolik práce se na funkcionalitě vykázalo, a umím odhadnout pracnost dalších změn
 - B) Znám stav artefaktů, vím, podle jakého zadání a vstupů funkcionalita vznikla, a umím zreprodukovat provedené změny ✅
 
 *Slide 46*
@@ -2961,8 +2961,8 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 *Slide 21*
 
-**12.13** Na co si dát pozor při plánu zdrojů?
-- A) Na počet lidí a utilizaci (bez dovolených a nemocí, protože se nedají předvídat)
+**12.13** Na co si dát pozor při plánování zdrojů?
+- A) Na počet lidí a jejich senioritu, aby v každé roli byl zkušený i nováček (junior)
 - B) Na počet lidí vs. úvazek, tedy FTE (Full-Time Equivalent), dovolené, nemoci a svátky ✅
 
 *Slide 22*
@@ -3005,7 +3005,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 **12.21** Jak se má TL (team leader) bránit přetížení a vyhoření?
 - A) Nenechat si „naložit“ (teorém plavajícího osla), vhodně volit odpovědnosti za úlohy, mít zástupce a delegovat ✅
-- B) Mít přehled o všem, co se v týmu děje, být prvním místem pro jeho dotazy a mít zástupce na dobu své nepřítomnosti
+- B) Mít přehled o dění v týmu, být prvním místem pro jeho dotazy a mít zástupce na dobu své nepřítomnosti
 
 *Slide 39*
 
