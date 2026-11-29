@@ -805,6 +805,90 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 22*
 
+**3.58** Co je aktor v požadavku na IT systém?
+- A) Člověk v určité roli, který akci provádí; systém ani událost aktorem nejsou
+- B) Osoba, událost nebo věc, která akci provádí; aktorem tedy může být i systém ✅
+
+*Slide 8*
+
+**3.59** Co jsou vymezující kritéria požadavku?
+- A) Podmínky a omezení, které upřesňují, jak nebo za jakých okolností se akce provede ✅
+- B) Pravidla, podle kterých se rozhodne, zda požadavek ještě patří do rozsahu projektu
+
+*Slide 8*
+
+**3.60** Co jsou byznysové (business) požadavky?
+- A) Požadavky na obchodní funkce, se kterými uživatelé v systému denně pracují
+- B) Požadavky z pohledu zadavatele či organizace, formulované na nejvyšší úrovni ✅
+
+*Slide 9*
+
+**3.61** Co jsou uživatelské (user) požadavky?
+- A) Požadavky vyjádřené z pohledu toho, kdo bude se systémem v budoucnu pracovat ✅
+- B) Požadavky, které budoucí uživatelé sami sepíšou a v hotové podobě předají dodavateli
+
+*Slide 9*
+
+**3.62** Co jsou systémové (system) požadavky?
+- A) Požadavky na to, co má systém umět pro uživatele, např. vyhledávání a tisk
+- B) Požadavky z pohledu technické realizace, např. návrh řešení a platforma ✅
+
+*Slide 9*
+
+**3.63** Co jsou funkční požadavky?
+- A) Požadavky na to, co systém umí, tedy na akce, jejich podmínky a omezení ✅
+- B) Požadavky na to, aby systém spolehlivě fungoval a neměl neplánované výpadky
+
+*Slide 9*
+
+**3.64** Co jsou nefunkční požadavky?
+- A) Požadavky na organizaci dodávky, např. termíny, rozpočet a složení týmu
+- B) Požadavky na vlastnosti systému, např. spolehlivost, výkon a použitelnost ✅
+
+*Slide 9*
+
+**3.65** Co je funkční specifikace?
+- A) Strukturovaný dokument s diagramy, kterým se zdokumentují uživatelské požadavky ✅
+- B) Technický dokument pro vývojáře, který popisuje funkce, třídy a rozhraní v kódu
+
+*Slide 33*
+
+**3.66** Co je use case (případ užití)?
+- A) Konkrétní případ pro testování se vstupními daty a očekávanou reakcí systému
+- B) Popis interakce aktora se systémem, kterou chce dosáhnout určitého cíle ✅
+
+*Slides 22–23 · doplněno: slidy ukazují jen diagram*
+
+**3.67** K čemu slouží MoSCoW?
+- A) K určení priority požadavků podle toho, jak nutné je jejich splnění ✅
+- B) K ověření, že jsou požadavky formulovány jednoznačně a bez chyb
+
+*Slide 36*
+
+**3.68** Co ve swim lane diagramu představují jednotlivé dráhy?
+- A) Po sobě jdoucí fáze, kterými proces postupně prochází
+- B) Role či aktéry, kteří dané kroky procesu provádějí ✅
+
+*Slide 25 · doplněno: slide ukazuje jen diagram*
+
+**3.69** Co je Johariho okno?
+- A) Model čtyř oblastí podle toho, co o věci víme my a co o ní vědí ostatní ✅
+- B) Matice čtyř skupin stakeholderů podle jejich vlivu na projekt a zájmu o něj
+
+*Slide 20 · doplněno: slide uvádí jen název*
+
+**3.70** Co jsou nástroje CASE?
+- A) Nástroje pro správu testovacích případů a evidenci výsledků jednotlivých testů
+- B) Nástroje pro modelování software na úrovni analýzy, návrhu a zčásti realizace ✅
+
+*Slide 38*
+
+**3.71** Co se v agilní analýze myslí „intelektuálním dluhem“?
+- A) Dluh z toho, že se dodává dřív, než je aspoň v obrysech jasný cílový stav ✅
+- B) Dluh z toho, že znalosti o systému zůstávají v hlavách a nikde nejsou zapsané
+
+*Slides 53, 55 · doplněno: slidy pojem přímo nedefinují*
+
 ---
 
 ## 04 Projektové řízení
