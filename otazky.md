@@ -571,6 +571,24 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 13 · doplněno: slide uvádí jen, že se tyto tři veličiny liší*
 
+**2.43** Pracnost E se v základním modelu COCOMO (Constructive Cost Model) počítá jako `E = a_b · KLOC^(b_b)`, kde KLOC (tisíce řádků kódu) je velikost systému, a_b násobící koeficient a b_b exponent podle typu projektu. Jaké koeficienty má typ organic?
+- A) `a_b = 2,4` a `b_b = 1,05` ✅
+- B) `a_b = 3,6` a `b_b = 1,20`
+
+*Slide 15*
+
+**2.44** Pracnost E se v základním modelu COCOMO (Constructive Cost Model) počítá jako `E = a_b · KLOC^(b_b)`, kde KLOC (tisíce řádků kódu) je velikost systému, a_b násobící koeficient a b_b exponent podle typu projektu. Jaké koeficienty má typ semi-detached?
+- A) `a_b = 2,4` a `b_b = 1,05`
+- B) `a_b = 3,0` a `b_b = 1,12` ✅
+
+*Slide 15*
+
+**2.45** Pracnost E se v základním modelu COCOMO (Constructive Cost Model) počítá jako `E = a_b · KLOC^(b_b)`, kde KLOC (tisíce řádků kódu) je velikost systému, a_b násobící koeficient a b_b exponent podle typu projektu. Jaké koeficienty má typ embedded?
+- A) `a_b = 3,6` a `b_b = 1,20` ✅
+- B) `a_b = 3,0` a `b_b = 1,12`
+
+*Slide 15*
+
 **2.46** Jaké varianty modelu COCOMO (Constructive Cost Model) se rozlišují?
 - A) Organic, semi-detached, embedded a novější COCOMO II
 - B) Basic, intermediate, detailed a novější COCOMO II ✅
