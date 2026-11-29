@@ -62,7 +62,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 5*
 
 **1.7** Jaké nevýhody má agilní přístup?
-- A) Nutnost chápat zadání už na začátku a nemožnost měnit rozsah po zahájení vývoje
+- A) Nelze predikovat čas, rozsah ani cenu, takže každý termín i rozpočet zůstávají otevřené
 - B) Nutné kontinuální zapojení všech členů týmu, silný business vlastník a změna myšlení ✅
 
 *Slide 6*
@@ -74,7 +74,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 8*
 
 **1.9** Co upřednostňuje Agilní manifest?
-- A) Procesy a nástroje před jednotlivci a interakcemi, vyjednávání smlouvy před spoluprací a dodržování plánu před změnou
+- A) Krátké iterace před dlouhými, samoorganizaci týmu před řízením shora a automatizované testy před ručním ověřováním
 - B) Jednotlivce a interakce před procesy a nástroji, fungující software před obsáhlou dokumentací a reakci na změnu před plánem ✅
 
 *Slide 10*
@@ -92,7 +92,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 11*
 
 **1.12** Jaké jsou důvody pro agilní přístup?
-- A) Umožňuje omezit plánování, termíny a dokumentaci na minimum a soustředit se na samotné programování
+- A) Umožňuje měnit i rozdělanou práci, protože tým nepotřebuje plán ani pevné termíny
 - B) Umožňuje reagovat na změny, pracovat s vizí místo pevného zadání a průběžně zkoušet nápady ✅
 
 *Slide 12 (slide 15: agile není omluva pro absenci procesu)*
@@ -105,12 +105,12 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.14** Jaký má být product owner?
 - A) Člověk s vizí produktu, s časem se jí věnovat a se schopností dělat rozhodnutí ✅
-- B) Technicky nejzkušenější člen týmu, který rozhoduje o architektuře a rozděluje práci vývojářům
+- B) Člověk, který sbírá požadavky na produkt od zadavatele a rozhodnutí o nich nechává na něm
 
 *Slide 14*
 
 **1.15** Co znamená „doing agile“ místo „being agile“?
-- A) Zavedení agilní metodiky jen u části týmu, zatímco zbytek firmy dál pracuje jako vodopád
+- A) Soustředění na dodávky místo na metodiku: tým dodává funkční software, ale vynechává agilní praktiky
 - B) Soustředění na praktiky místo na podstatu: napodobování toho, co funguje jinde, aniž víme proč ✅
 
 *Slides 16–17*
@@ -127,26 +127,26 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 *Slide 19*
 
-**1.18** Co se dělá ve fázi Check cyklu PDCA (Plan-Do-Check-Act, Demingův cyklus)?
-- A) Vyhodnotí se výsledky testu, posoudí se dosažení výsledků a hledají se překážky zlepšení ✅
-- B) Konečné řešení se rozpracuje, aby bylo použitelným přístupem kdekoli v organizaci
+**1.18** Co se dělá ve fázi Act cyklu PDCA (Plan-Do-Check-Act, Demingův cyklus)?
+- A) Řešení se rozpracuje do podoby přístupu použitelného i jinde v organizaci ✅
+- B) Navržené řešení se poprvé vyzkouší v praxi, aby se ověřila jeho účinnost
 
 *Slide 20*
 
-**1.19** Co se dělá ve fázi Plan cyklu PDCA (Plan-Do-Check-Act)?
-- A) Prověří se současná výkonnost a problémy, navrhne se řešení a naplánuje se jeho provedení ✅
-- B) Otestuje se účinnost navrženého řešení a zhodnotí se, zda přineslo požadované výsledky
+**1.19** Co se dělá ve fázi Do cyklu PDCA (Plan-Do-Check-Act)?
+- A) Navržené řešení se vyzkouší, aby se ověřilo, zda je opravdu účinné ✅
+- B) Ověřené řešení se rozpracuje, aby šlo použít i v dalších útvarech
 
 *Slide 20*
 
-**1.20** Jaký je rozdíl mezi preskriptivním a induktivním přístupem k SPI (Software Process Improvement)?
-- A) Induktivní přístupy, např. ISO a CMMI (Capability Maturity Model Integration), předepisují obecně platné praktiky; preskriptivní, např. SEL (Software Engineering Laboratory) při NASA, vycházejí z dat konkrétní organizace
-- B) Preskriptivní přístupy, např. ISO, CMM (Capability Maturity Model) a CMMI (Capability Maturity Model Integration), předepisují praktiky, o nichž se ví, že jsou správné; induktivní, např. SEL (Software Engineering Laboratory) při NASA, zlepšují podle stavu a cílů konkrétní organizace ✅
+**1.20** Do které skupiny přístupů k SPI (Software Process Improvement) patří CMMI (Capability Maturity Model Integration)?
+- A) Mezi induktivní přístupy
+- B) Mezi preskriptivní přístupy ✅
 
 *Slide 22*
 
 **1.21** Jak jdou po sobě úrovně CMM (Capability Maturity Model)?
-- A) Initial, Defined, Repeatable, Optimizing, Managed
+- A) Initial, Defined, Repeatable, Managed, Optimizing
 - B) Initial, Repeatable, Defined, Managed, Optimizing ✅
 
 *Slide 23*
@@ -200,7 +200,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 24*
 
 **1.30** Co je product backlog ve Scrumu?
-- A) Seznam úkolů vybraných do jednoho sprintu (např. úkoly s odhady a přiřazením)
+- A) Seznam všech požadavků na produkt, který se před vývojem schválí a uzamkne (např. pro smlouvu)
 - B) Prioritizovaný seznam všeho, co se má v produktu udělat (např. požadavky, úpravy a opravy) ✅
 
 *Slide 8 · doplněno: slide ve schématu uvádí jen názvy Product Backlog a Sprint Backlog*
