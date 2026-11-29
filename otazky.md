@@ -74,8 +74,8 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 8*
 
 **1.9** Co upřednostňuje Agilní manifest?
-- A) Krátké iterace před dlouhými, samoorganizaci týmu před řízením shora a automatizované testy před ručním ověřováním
-- B) Jednotlivce a interakce před procesy a nástroji, fungující software před obsáhlou dokumentací a reakci na změnu před plánem ✅
+- A) Krátké iterace před dlouhými, samoorganizaci týmu před řízením shora, automatizované testy před ručním ověřováním a osobní rozhovor před psanou komunikací
+- B) Jednotlivce a interakce před procesy a nástroji, fungující software před obsáhlou dokumentací, spolupráci se zákazníkem před vyjednáváním o smlouvě a reakci na změnu před plánem ✅
 
 *Slide 10*
 
@@ -262,6 +262,84 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 **1.43** Z jaké premisy vychází induktivní přístup k SPI (Software Process Improvement)?
 - A) Zlepšovat se má podle praktik, které se osvědčily ve velkém počtu jiných organizací
 - B) Zlepšovat se má to, co odpovídá stavu, cílům a problémům konkrétní organizace ✅
+
+*Slide 22*
+
+**1.44** Co říká 12 principů agilního vývoje o zákazníkovi, dodávkách a změnách?
+- A) Spokojit zákazníka brzkou a průběžnou dodávkou, vítat i pozdní změny, dodávat po týdnech a denně spolupracovat s byznysem ✅
+- B) Spokojit zákazníka dodáním sjednaného rozsahu, vítat změny mezi iteracemi, dodávat po čtvrtletích a zvát byznys na hodnocení
+
+*Slide 11*
+
+**1.45** Co říká 12 principů agilního vývoje o lidech a fungování týmu?
+- A) Stavět na zkušených lidech s jasnými rolemi, domlouvat se přes backlog, nechat architekta navrhnout řešení a tým hodnotit po releasu
+- B) Stavět na motivovaných lidech, kterým se věří, mluvit tváří v tvář, nechat návrh vzejít ze samoorganizovaných týmů a pravidelně se zlepšovat ✅
+
+*Slide 11*
+
+**1.46** Co říká 12 principů agilního vývoje o měření pokroku, tempu a kvalitě?
+- A) Měřit pokrok fungujícím softwarem, držet udržitelné tempo, průběžně dbát na techniku a návrh a maximalizovat množství neudělané práce ✅
+- B) Měřit pokrok splněnými story points, tempo zvyšovat s růstem zkušeností, techniku a návrh řešit refaktoringem a psát co nejméně kódu
+
+*Slide 11*
+
+**1.47** Které tři role má Scrum?
+- A) Product owner, Scrum manager a analytici s testery
+- B) Product owner, Scrum master a vývojáři (developers) ✅
+
+*Slide 8 · doplněno: slidy výčet rolí neuvádějí*
+
+**1.48** Které události má Scrum?
+- A) Sprint, sprint planning, daily scrum, sprint review a retrospektivu ✅
+- B) Sprint, release planning, daily scrum, sprint demo a status meeting
+
+*Slide 8 · doplněno: schéma ukazuje jen sprint a daily scrum*
+
+**1.49** Které tři artefakty má Scrum?
+- A) Product backlog, burndown report a dokumentaci dokončeného sprintu
+- B) Product backlog, sprint backlog a přírůstek (increment) produktu ✅
+
+*Slide 8 · doplněno: schéma je ukazuje, ale neoznačuje je jako artefakty*
+
+**1.50** Co dělá Scrum master?
+- A) Pomáhá týmu i organizaci správně používat Scrum a dbá na odstraňování překážek ✅
+- B) Přiděluje vývojářům úkoly, hlídá jejich plnění a o průběhu Scrumu informuje vedení
+
+*Slide 8 · doplněno: slidy tuto roli nepopisují*
+
+**1.51** Co se děje na sprint planningu?
+- A) Product owner odhadne položky product backlogu a na sprint je rozdělí vývojářům
+- B) Tým stanoví cíl sprintu, vybere položky z product backlogu a rozmyslí, jak je dodat ✅
+
+*Slide 8 · doplněno: slidy tuto událost nepopisují*
+
+**1.52** Co je sprint review?
+- A) Setkání na konci sprintu, kde tým se stakeholdery projde výsledek a probere, co dál ✅
+- B) Kontrola zdrojového kódu ze sprintu, kterou si vývojáři udělají před jeho uzavřením
+
+*Slide 8 · doplněno: slidy tuto událost nepopisují*
+
+**1.53** Co je retrospektiva ve Scrumu?
+- A) Setkání, na kterém stakeholdeři zpětně zhodnotí dodané funkce a rozhodnou o převzetí
+- B) Setkání, na kterém tým zhodnotí, jak se mu pracovalo, a domluví se na zlepšeních ✅
+
+*Slide 8 · doplněno: slidy tuto událost nepopisují*
+
+**1.54** Co je sprint backlog?
+- A) Cíl sprintu, položky vybrané z product backlogu a plán, jak je tým dodá ✅
+- B) Backlog položek, které se v dřívějších sprintech nestihly a čekají na dokončení
+
+*Slide 8 · doplněno: schéma uvádí jen název*
+
+**1.55** Co je přírůstek (increment) ve Scrumu?
+- A) Nárůst počtu story points, které tým dokončil, oproti předchozímu sprintu
+- B) Hotová a použitelná část produktu, která navazuje na dříve dokončené části ✅
+
+*Slide 8 · doplněno: schéma uvádí jen název „potentially shippable product increment“*
+
+**1.56** Které dva systematické přístupy k SPI (Software Process Improvement) se rozlišují a z čeho vycházejí?
+- A) Preskriptivní (správné praktiky jsou známé a předepisují se) a induktivní (vychází se ze stavu a cílů organizace) ✅
+- B) Procesní (měří se kroky vývojového procesu a ty se upravují) a produktový (vychází se z chyb v dodaných produktech)
 
 *Slide 22*
 
@@ -492,6 +570,18 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 - B) Jde o různé veličiny: závazek a cena z odhadu vycházejí a vznikají samostatným rozhodnutím ✅
 
 *Slide 13 · doplněno: slide uvádí jen, že se tyto tři veličiny liší*
+
+**2.46** Jaké varianty modelu COCOMO (Constructive Cost Model) se rozlišují?
+- A) Organic, semi-detached, embedded a novější COCOMO II
+- B) Basic, intermediate, detailed a novější COCOMO II ✅
+
+*Slide 15*
+
+**2.47** Z jakých částí se skládá nabídka podle vzorové struktury RFP (Request For Proposal)?
+- A) Z odborné (návrh řešení, součinnost zadavatele, compliance, harmonogram a rizika) a z komerční ✅
+- B) Z odborné (návrh řešení, referenční projekty, certifikace dodavatele a složení týmu) a ze smluvní
+
+*Slide 9*
 
 ---
 
@@ -895,6 +985,18 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 20*
 
+**3.73** Jaké vlastnosti má mít specifikace požadavků podle doporučení IEEE?
+- A) Correct, unambiguous, complete, consistent, ranked, verifiable, modifiable a traceable ✅
+- B) Correct, unambiguous, complete, concise, reusable, testable, minimal a approved
+
+*Slide 40*
+
+**3.74** Které vlastnosti specifikovaných požadavků se prověřují při jejich verifikaci a validaci?
+- A) Věcná správnost, priorita, pracnost realizace, schválení zadavatelem a formální správnost
+- B) Věcná správnost, proveditelnost, testovatelnost, trasovatelnost a formální správnost ✅
+
+*Slide 46*
+
 ---
 
 ## 04 Projektové řízení
@@ -1152,6 +1254,18 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 - B) Zdůvodnění projektu porovnáním očekávaných přínosů s náklady a riziky ✅
 
 *Slide 18 · doplněno: slide Business Case jen zmiňuje*
+
+**4.46** Které chyby z plakátu Construx „10 nejsmrtelnějších chyb ve vývoji SW“ se týkají očekávání, plánování a rizik?
+- A) Nereálná očekávání, zbožná přání, opuštění plánování pod tlakem a nedostatečné řízení rizik ✅
+- B) Nereálná očekávání, přehnaně detailní plánování, odkládání rozhodnutí a přeceňování rizik
+
+*Slide 8*
+
+**4.47** Které chyby z plakátu Construx „10 nejsmrtelnějších chyb ve vývoji SW“ se týkají rozsahu, pracovních podmínek a kvality?
+- A) Pozlacování rozsahu (gold plating), časté střídání lidí v týmu, chybějící školení a nízká kvalita nástrojů
+- B) Bobtnání rozsahu (feature creep), přílišný multitasking, hlučné přeplněné kanceláře a šizení kvality ✅
+
+*Slide 8*
 
 ---
 
@@ -1573,6 +1687,54 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 *Slide 36 · doplněno: slidy vzor Strategy nepopisují*
 
+**5.73** Jaké základní typy architektury se rozlišují a co je zastřešuje?
+- A) Softwarová, business, IT (system) a informační architektura; zastřešuje je enterprise architektura ✅
+- B) Softwarová, hardwarová, datová a bezpečnostní architektura; zastřešuje je systémová architektura
+
+*Slide 2*
+
+**5.74** Čím se zabývá information technology (system) architecture?
+- A) Vnitřním členěním aplikací organizace na vrstvy, moduly a komponenty
+- B) Hardwarovou a softwarovou infrastrukturou nutnou pro chod organizace ✅
+
+*Slide 2*
+
+**5.75** Co patří do strategického designu?
+- A) Programovací paradigmata, architektonické styly, principy a standardy ✅
+- B) Návrhové vzory, programovací idiomy a postupy refaktoringu zdrojového kódu
+
+*Slide 3*
+
+**5.76** Které pohledy tvoří model 4+1?
+- A) Logical, data, deployment a security view, k nim scénáře
+- B) Logical, development, process a physical view, k nim scénáře ✅
+
+*Slide 5*
+
+**5.77** Komu slouží physical view v modelu 4+1 a co řeší?
+- A) Systémovým inženýrům; řeší topologii a komunikaci ✅
+- B) Integrátorům; řeší nasazení a komunikaci
+
+*Slide 5*
+
+**5.78** Podle jakých dvou hledisek dělí Fowler technický dluh do kvadrantů?
+- A) Architektonický, nebo v kódu (architecture, code) a úmyslný, nebo neúmyslný (deliberate, inadvertent)
+- B) Lehkovážný, nebo rozumný (reckless, prudent) a úmyslný, nebo neúmyslný (deliberate, inadvertent) ✅
+
+*Slide 35*
+
+**5.79** Do kterého kvadrantu technického dluhu (Fowler) patří postoj „We don't have time for design“?
+- A) Lehkovážný a úmyslný (reckless, deliberate) ✅
+- B) Rozumný a úmyslný (prudent, deliberate)
+
+*Slide 35*
+
+**5.80** Do kterého kvadrantu technického dluhu (Fowler) patří postoj „What's layering?“?
+- A) Rozumný a neúmyslný (prudent, inadvertent)
+- B) Lehkovážný a neúmyslný (reckless, inadvertent) ✅
+
+*Slide 35*
+
 ---
 
 ## 06 Testování
@@ -1663,11 +1825,11 @@ Soubor: `přednášky/06_Testing.pdf`
 
 *Slide 17*
 
-**6.15** Které testy patří mezi funkční?
-- A) Systémové, akceptační a regresní ✅
-- B) Systémové, akceptační a použitelnostní
+**6.15** Které testy patří mezi funkční a které mezi nefunkční?
+- A) Funkční: smoke, sanity, systémové, akceptační a regresní; nefunkční: použitelnosti, bezpečnosti a výkonu ✅
+- B) Funkční: smoke, sanity, systémové, akceptační a použitelnosti; nefunkční: regresní, bezpečnosti a výkonu
 
-*Slide 19*
+*Slides 19–21*
 
 **6.16** Co je smoke test?
 - A) Ověření, že je aplikace rámcově funkční, zaměřené na hlavní stávající funkce ✅
@@ -1921,6 +2083,24 @@ Soubor: `přednášky/06_Testing.pdf`
 
 *Slide 31*
 
+**6.60** Které testovací činnosti odpovídají ve V-modelu postupně aktivitám business case, requirements, functional design a design & coding?
+- A) Akceptační testy, systémové testy, integrační testy a nakonec unit testy s analýzou kódu
+- B) Ověření produktu, akceptační testy, systémové a integrační testy, unit testy s analýzou kódu ✅
+
+*Slide 8*
+
+**6.61** Na jaké činnosti se dělí testovací proces?
+- A) Plánování, průběžné řízení, analýza, napsání testů, exekuce a dokončení s reportováním ✅
+- B) Plánování, školení testerů, analýza, napsání testů, nasazení verze a monitoring v provozu
+
+*Slides 14–16*
+
+**6.62** Na jaké skupiny se dělí techniky testování a co do nich patří?
+- A) Black box (třídy ekvivalence, hraniční hodnoty, průzkumné testy), white box (pokrytí) a zkušenostní (odhad chyb, rozhodovací tabulky)
+- B) Black box (třídy ekvivalence, hraniční hodnoty, rozhodovací tabulky), white box (pokrytí) a zkušenostní (odhad chyb, průzkumné testy) ✅
+
+*Slides 26–31*
+
 ---
 
 ## 08 Jak efektivně testovat internetové bankovnictví
@@ -2054,6 +2234,12 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 - B) Kolo po regresních testech, které ověřuje hlavní scénáře i neměněných funkcí ✅
 
 *Slide 13 · doplněno: slide uvádí jen pořadí testovacích kol a jejich rozsah*
+
+**8.22** Jakými testovacími koly a v jakém pořadí procházely releasy IB (internetové bankovnictví)?
+- A) Dry Run, integrační testy, SIT (systémové integrační testy) 1 a 2, regresní testy, Core test a Core test final ✅
+- B) Dry Run, SIT (systémové integrační testy) 1 a 2, integrační testy, Core test, regresní testy a Core test final
+
+*Slide 13*
 
 ---
 
@@ -2222,6 +2408,18 @@ Soubor: `přednášky/09_Maintenance.pdf`
 - B) Pro L1 (first-line support) ✅
 
 *Slide 26*
+
+**9.31** Na jaké typy dělí údržbu norma ISO/IEC 14764 a k čemu jednotlivé typy jsou?
+- A) Korektivní (opravy chyb), perfektivní (výkon, udržovatelnost), adaptivní (změny prostředí) a preventivní (latentní chyby) ✅
+- B) Korektivní (opravy chyb), evoluční (nové funkce), adaptivní (nová přání uživatelů) a podpůrná (pomoc uživatelům)
+
+*Slide 4*
+
+**9.32** Co se podle ukázkové rámcové smlouvy považuje za chybu?
+- A) Havárie, odchylka od očekávání uživatelů nahlášená v záruční době a pokles výkonu oproti stavu při převzetí systému
+- B) Havárie, odchylka od specifikované funkčnosti nahlášená do roka a odchylka od výkonu prokazatelně vinou dodavatele ✅
+
+*Slide 33*
 
 ---
 
@@ -2445,6 +2643,24 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 *Slide 42*
 
+**10.39** Které strategie nasazování nové verze se rozlišují?
+- A) Recreate, ramped, blue/green, canary, A/B testing a shadow ✅
+- B) Recreate, rollback, blue/green, canary, smoke testing a hotfix
+
+*Slide 42*
+
+**10.40** Jak funguje recreate nasazení?
+- A) Verze B se vytvoří vedle verze A, přepne se provoz a A se zruší
+- B) Verze A se ukončí a teprve potom se na její místo nasadí verze B ✅
+
+*Slide 42*
+
+**10.41** Jaké modely cloudových služeb se rozlišují a co v nich zákazník dostává jako službu?
+- A) IaaS (infrastrukturu), PaaS (platformu pro aplikace) a SaaS (hotový software) ✅
+- B) IaaS (integraci systémů), PaaS (balíčky knihoven) a SaaS (správu serverů)
+
+*Slide 7 · doplněno: slide uvádí jen „Cloud (SaaS, PaaS, …)“*
+
 ---
 
 ## 11 Dokumentace, konfigurační řízení
@@ -2654,6 +2870,12 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 - B) Samostatná linie změn v repozitáři, kterou lze vyvíjet nezávisle na ostatních ✅
 
 *Slide 39 · doplněno: slide uvádí jen název*
+
+**11.35** Co patří do uživatelské produktové dokumentace?
+- A) Úvodní a referenční příručka, popis funkcí a dokumenty k instalaci, správě a integraci systému ✅
+- B) Úvodní příručka, popis funkcí, byznysové zadání, validační dokumenty a dokumenty údržby systému
+
+*Slide 10*
 
 ---
 
