@@ -769,6 +769,12 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 27 · doplněno: slide uvádí „E-R diagram“ a „entitní modelování“*
 
+**3.51** Co znamená AS-IS a TO-BE při zjišťování požadavků?
+- A) AS-IS je požadavek přijatý tak, jak je, TO-BE požadavek, který se teprve má upřesnit
+- B) AS-IS je stav, jak věc funguje dnes, TO-BE je stav, jak má fungovat po změně ✅
+
+*Slide 20*
+
 **3.52** Co je stakeholder?
 - A) Kdokoli, koho projekt či systém ovlivňuje nebo kdo je může ovlivnit (např. zákazník, uživatel, investor, regulátor) ✅
 - B) Kdokoli, kdo má o projektu rozhodovací pravomoc nebo ho financuje (např. sponzor, investor, vedení zadavatele)
@@ -1392,6 +1398,12 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 - B) Že je potřeba název prodloužit, aby obsahoval všechny kroky, které metoda provádí
 
 *Slide 63*
+
+**5.42** Co říká pravidlo „One Word per Concept“?
+- A) Každý koncept z domény má mít v kódu vlastní třídu pojmenovanou jediným slovem, např. Order nebo User
+- B) Pro jeden koncept používat v celém kódu jedno slovo, ne střídat fetch, retrieve, get, read a find ✅
+
+*Slide 65*
 
 **5.44** Proč nejsou vhodné parametry typu boolean?
 - A) Zabírají v paměti víc místa než výčtový typ (enum) a zpomalují volání, např. `newTable(name, db, true)`
@@ -2049,6 +2061,12 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 Soubor: `přednášky/09_Maintenance.pdf`
 
+**9.1** Co je adaptivní údržba (ISO/IEC 14764)?
+- A) Přizpůsobování funkcí SW novým přáním uživatelů
+- B) Udržení použitelnosti SW v měnícím se prostředí ✅
+
+*Slide 4*
+
 **9.3** Graf růstu počtu řádků kódu jednoho systému (2003–2017) ukazuje, že po prvních letech iniciálního vývoje kód dál roste. Co z toho plyne pro životní cyklus SW?
 - A) Většina života SW probíhá v iniciálním vývoji, růst po dodání je dokončování zadání
 - B) Většina života SW probíhá v údržbě a rozvoji, ne v iniciálním vývoji ✅
@@ -2130,6 +2148,12 @@ Soubor: `přednášky/09_Maintenance.pdf`
 **9.16** Kolik lidí je minimálně potřeba pro podporu 24/7 (on-site)?
 - A) Čtyři lidé (při 42hodinovém pracovním týdnu) ✅
 - B) Dva lidé, kteří se střídají po 12 hodinách
+
+*Slide 26*
+
+**9.17** Čím se liší on-site a on-call podpora?
+- A) On-site jsou pracovníci dedikovaní u zákazníka, typicky L1 (first-line support) hotline; on-call je pohotovost týchž pracovníků mimo pracovní dobu, a proto je dražší
+- B) On-site jsou pracovníci dedikovaní u zákazníka, typicky L1 (first-line support) hotline; on-call je dostupný na telefonu a je výrazně levnější ✅
 
 *Slide 26*
 
@@ -2390,6 +2414,12 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 - B) Package as a Service (balíčkovací systém pro distribuci knihoven)
 
 *Slide 7 · doplněno: slide uvádí jen zkratku*
+
+**10.34** Co je provoz on-premise?
+- A) Provoz na vlastní infrastruktuře organizace umístěné v datovém centru poskytovatele (colocation)
+- B) Provoz na vlastní infrastruktuře organizace, ne v cloudu (např. vlastní datové centrum) ✅
+
+*Slide 7 · doplněno: slide uvádí jen název*
 
 **10.35** Co je continuous integration?
 - A) Časté slučování změn vývojářů do společné větve s automatickým sestavením a testy ✅
@@ -2714,6 +2744,12 @@ Soubor: `přednášky/12_Teamleading.pdf`
 - B) Nejasná hranice toho, kdo v týmu za kterou část scope odpovídá (vývojář vs. analytik); je potřeba to evidovat
 
 *Slide 24*
+
+**12.16** Co se v registru rizik uvádí ve sloupci „Jak zamezit (mitigace)“?
+- A) Možné protiopatření, např. dodání služby v termínu nebo mock na straně dodavatele ✅
+- B) Smluvní závazek, že riziko nenastane, např. sankce za nedodání služby v termínu
+
+*Slide 27*
 
 **12.17** Které čtyři základní oblasti lze na projektu měřit?
 - A) Cost (náklady), Revenue (výnosy), Risk (riziko) a Satisfaction (spokojenost)
