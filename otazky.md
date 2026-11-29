@@ -213,25 +213,25 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.1** K čemu slouží RFI (Request For Information)?
 - A) Ke zmapování terénu; není závazné pro žádnou stranu, termíny i ceny jsou jen rámcové ✅
-- B) K poptání dodávky podle zadání s cenou a harmonogramem; je závazné pro dodavatele
+- B) Ke zmapování terénu; dodavatele ale zavazuje ke všem termínům a cenám, které v odpovědi uvede
 
 *Slide 6*
 
 **2.2** Co platí pro RFP (Request For Proposal)?
-- A) Slouží k průzkumu možností trhu, obě strany se k ničemu nezavazují a ceny jsou orientační
+- A) Poptává dodávku podle konkretizovaného zadání s cenou a harmonogramem, ale zpravidla dodavatele nezavazuje
 - B) Poptává dodávku podle konkretizovaného zadání s cenou a harmonogramem a bývá závazné pro dodavatele ✅
 
 *Slide 6*
 
 **2.3** Jaké módy spolupráce (způsoby účtování) se u zakázek rozlišují?
-- A) Request for Information, Request for Proposal a Request for Quotation
+- A) License Fee, Maintenance & Support a Service Fee
 - B) Fix Time Fix Price, Time & Material a Success Fee ✅
 
 *Slide 7*
 
 **2.4** Co je chybou při poptávání software?
-- A) V rámci RFI (Request For Information) požadovat závazné termíny, cenu a tým ✅
-- B) Dát dodavatelům prostor pro dotazy a předepsat podobu jejich odpovědí
+- A) Oslovit velký počet dodavatelů, aby mezi nimi vznikla silná konkurence ✅
+- B) Předepsat dodavatelům podobu odpovědí, aby šly snadno mezi sebou porovnat
 
 *Slide 8*
 
@@ -254,10 +254,10 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 12*
 
 **2.8** Jak spolu souvisí odhad, závazná pracnost a cena?
-- A) Odhad a závazná pracnost jsou totéž a cena se z nich spočítá vynásobením denní sazbou
-- B) Každé je jiná veličina (odhad, závazek a částka), takže je nutné je při komunikaci se zákazníkem rozlišovat ✅
+- A) Jde o různé veličiny: závazek i cena se z odhadu spočítají pevným vzorcem se sazbou a rezervou
+- B) Jde o různé veličiny: závazek a cena z odhadu vycházejí, ale vznikají samostatným rozhodnutím ✅
 
-*Slide 13*
+*Slide 13 · doplněno: slide uvádí jen, že se tyto tři veličiny liší*
 
 **2.9** Co vyjadřuje „kužel nejistoty“ u odhadů?
 - A) Nejistota odhadu roste s délkou projektu, takže nejpřesnější je odhad udělaný na samém začátku
@@ -332,8 +332,8 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 28*
 
 **2.21** Jak funguje odhad pracnosti analogií s dříve dokončeným projektem?
-- A) Pracnost se spočítá vzorcem z KLOC (tisíc řádků kódu) a konstant podle typu projektu (organic, semi-detached, embedded)
-- B) Pracnost se odvodí z podobného dokončeného projektu (např. z počtu obrazovek) a upraví se podle rozdílů ✅
+- A) Převezme se pracnost, kterou měl podobný projekt uvedenou v nabídce (např. za obrazovky), bez dalších úprav
+- B) Pracnost se odvodí z naměřených dat podobného projektu (např. z počtu obrazovek) a upraví se podle rozdílů ✅
 
 *Slide 32*
 
@@ -343,20 +343,14 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 7 (zkratka FTFP: přednáška 03, slide 2)*
 
-**2.23** Co je mód spolupráce Time & Material?
-- A) Cena i termín jsou pevně dané předem (riziko přesčasů nese dodavatel)
-- B) Zákazník platí skutečně odpracovaný čas a materiál podle sazeb (cena není předem pevná) ✅
-
-*Slide 7 · doplněno: slide uvádí jen název*
-
-**2.24** Co je Success Fee jako mód spolupráce?
-- A) Odměna dodavatele závislá na dosaženém výsledku (např. na přínosu pro zákazníka) ✅
-- B) Poplatek zákazníka za předčasné ukončení spolupráce (např. při zrušení celé zakázky)
+**2.23** Kdo u módu spolupráce Time & Material nese riziko, že práce zabere víc času, než se čekalo?
+- A) Dodavatel
+- B) Zákazník ✅
 
 *Slide 7 · doplněno: slide uvádí jen název*
 
 **2.25** Co je team lease (bodyshop)?
-- A) Převzetí provozu a podpory cizího systému (application management outsourcing)
+- A) Pronájem týmu zákazníkovi, který dodavatel sám řídí (dodavatel ručí za dohodnutý výsledek práce)
 - B) Pronájem lidí zákazníkovi, kteří pracují pod jeho vedením (dodavatel dodává kapacitu, ne výsledek) ✅
 
 *Slide 7 · doplněno: slide uvádí jen název*
@@ -374,20 +368,14 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 15 · doplněno: slide uvádí jen zkratku, používá se ve vzorcích COCOMO*
 
 **2.28** Co znamená zkratka MD v odhadech pracnosti?
-- A) Milestone date (termín dosažení milníku, např. dodání další verze)
+- A) Mean Duration (průměrná doba trvání jednoho úkolu přepočtená na dny)
 - B) Man-day (člověkoden, práce jedné osoby za jeden pracovní den) ✅
 
 *Slide 19 · doplněno: slide uvádí jen zkratku*
 
-**2.29** Čím se liší odhad top-down a bottom-up?
-- A) Top-down sčítá odhady jednotlivých úkolů do celku; bottom-up odhaduje celek a rozděluje ho na části
-- B) Top-down odhaduje celek a rozděluje ho na části; bottom-up odhaduje jednotlivé úkoly a sčítá je ✅
-
-*Slide 14 · doplněno: slide uvádí jen názvy*
-
 **2.30** Co je odhad metodou T-shirt?
-- A) Odhad z historických dat obdobného projektu (podobné položky se přepočtou podle jejich počtu a složitosti)
-- B) Hrubý odhad velikosti položek ve velikostech (S, M, L, XL), které se později převedou na pracnost ✅
+- A) Položkám se přiřadí velikosti (S, M, L, XL), z nichž každá má ve firemní tabulce pevný počet člověkodnů
+- B) Položkám se přiřadí hrubé relativní velikosti (S, M, L, XL), které se na pracnost převedou až později ✅
 
 *Slide 14 · doplněno: slide uvádí jen název*
 
