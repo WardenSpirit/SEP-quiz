@@ -38,7 +38,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 2*
 
 **1.3** Co patří mezi výhody vodopádu?
-- A) Rovnoměrné vytížení všech rolí po celý projekt, nízká režie a brzké ověření zadání praxí
+- A) Rovnoměrné vytížení rolí (analytik, vývojář, tester), nízká režie a brzké ověření zadání praxí
 - B) Jasně definovaný plán, predikovatelnost (čas, rozsah, cena) a snadná koordinace práce ✅
 
 *Slide 4*
@@ -57,7 +57,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.6** Jak si iterativní model vede oproti vodopádu v reakci na změny a v rychlosti dodávky?
 - A) Lépe než vodopád: změny jdou do dalších verzí, ale jejich dodání není rychlé ✅
-- B) Lépe než vodopád: změny se zapracují průběžně a zákazník je dostane rychle
+- B) Lépe než vodopád: změny jdou do běžící verze, ale rychlost dodání neovlivní
 
 *Slide 5*
 
@@ -116,7 +116,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slides 16–17*
 
 **1.16** Co platí o agilním přístupu jako o „silver bullet“ (univerzálním řešení)?
-- A) Nevyřeší všechny problémy organizace: chybějící vizi nahradí zpětná vazba, ale ne ve všech týmech
+- A) Nevyřeší všechny problémy organizace: chybějící vizi nahradí zpětná vazba a nehodí se pro všechny týmy
 - B) Nevyřeší všechny problémy organizace: nepomůže bez jasné vize a nehodí se pro všechny situace ✅
 
 *Slide 18*
@@ -279,12 +279,12 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 **1.46** Co říká 12 principů agilního vývoje o měření pokroku, tempu a kvalitě?
 - A) Měřit pokrok fungujícím softwarem, držet udržitelné tempo, průběžně dbát na techniku a návrh a maximalizovat množství neudělané práce ✅
-- B) Měřit pokrok splněnými story points, tempo zvyšovat s růstem zkušeností, techniku a návrh řešit refaktoringem a psát co nejméně kódu
+- B) Měřit pokrok splněnými story points, tempo zvyšovat s růstem zkušeností, techniku a návrh řešit refaktoringem a minimalizovat množství kódu
 
 *Slide 11*
 
 **1.47** Které tři role má Scrum?
-- A) Product owner, Scrum manager a analytici s testery
+- A) Product owner, Scrum manager a analytici (analysts)
 - B) Product owner, Scrum master a vývojáři (developers) ✅
 
 *Slide 8 · doplněno: slidy výčet rolí neuvádějí*
@@ -296,7 +296,7 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 *Slide 8 · doplněno: schéma ukazuje jen sprint a daily scrum*
 
 **1.49** Které tři artefakty má Scrum?
-- A) Product backlog, burndown report a dokumentaci dokončeného sprintu
+- A) Product backlog, burndown report a dokumentaci (documentation) sprintu
 - B) Product backlog, sprint backlog a přírůstek (increment) produktu ✅
 
 *Slide 8 · doplněno: schéma je ukazuje, ale neoznačuje je jako artefakty*
@@ -351,7 +351,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.1** K čemu slouží RFI?
 - A) Ke zmapování terénu; není závazné pro žádnou stranu, termíny i ceny jsou jen rámcové ✅
-- B) Ke zmapování terénu; dodavatele ale zavazuje k termínům i cenám z jeho odpovědi
+- B) Ke zmapování terénu; dodavatele zavazuje ke všem termínům i cenám z jeho odpovědi
 
 *Slide 6*
 
@@ -374,7 +374,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 9*
 
 **2.6** Při otevírání obálek veřejné zakázky (portál MSp) se ceny 14 nabídek na totéž zadání pohybovaly od 4,4 do 13,4 mil. Kč. Co to ilustruje?
-- A) Že dodavatelé pracnost odhadují podobně a rozdíly cen vznikají hlavně z jejich denních sazeb
+- A) Že dodavatelé totéž zadání v nabídkách odhadnou podobně a ceny liší jejich denní sazby
 - B) Že se ceny nabídek na totéž zadání v realitě výběrových řízení liší i několikanásobně ✅
 
 *Slide 10*
@@ -417,7 +417,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.14** Tým dostal od PM (project manager) úkol odhadnout změnové řízení a odpověděl „5,5 MD (man-day)“. Na dotazy PM přiznal, že se nezeptal klienta, nerozdělil analýzu a realizaci, nepočítal dodávku a rizika kryje „nějaká rezerva“. Jaký závěr z toho plyne?
 - A) Odhad bez metodiky snadno opomene části práce (ověření zadání, analýzu, dodávku, rizika) ✅
-- B) Analýzu, dodávku i rizika má u drobných změn odhadovat PM sám, bez zapojení týmu
+- B) Drobné změny má odhadovat PM sám (analýzu, dodávku i rizika), bez zapojení týmu
 
 *Slide 19*
 
@@ -446,7 +446,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 24*
 
 **2.19** Co je nutnou podmínkou pro využití historie projektů?
-- A) Přepočet dřívějších projektů na funkční body, aby šly mezi sebou porovnávat
+- A) Přepočet dřívějších projektů na jednu míru (funkční body), aby šly porovnávat
 - B) Existence naměřených dat (čas, pracnost, rozsah) z dříve dokončených projektů ✅
 
 *Slide 26*
@@ -645,7 +645,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.12** Co je po kontextu nejdůležitějším vstupem do specifikace uživatelských požadavků?
 - A) Zadání a vymezení rozsahu (scope): čeho se specifikace týká a čeho ne ✅
-- B) Odhad pracnosti a rozpočet: z nich plyne, jak podrobná specifikace bude
+- B) Odhad pracnosti a rozpočet (budget): z nich plyne, jak podrobná bude specifikace
 
 *Slide 16*
 
@@ -663,12 +663,12 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.15** Mohou se fáze procesu RE (Requirements Engineering) překrývat?
 - A) Ano, mohou se překrývat a iterativně opakovat, jak se požadavky upřesňují ✅
-- B) Ano, mohou se překrývat, ale dokončená fáze se uzavře a už se neopakuje
+- B) Ano, mohou se překrývat a dokončená fáze se pak uzavře, takže se neopakuje
 
 *Slide 19*
 
 **3.17** Jakou výzvu při elicitaci požadavků připomíná Johariho okno?
-- A) Že stakeholdeři tvoří skupiny s různým vlivem na projekt a s různým zájmem o něj
+- A) Že stakeholdeři se k požadavkům často staví různě podle svého vlivu a zájmu
 - B) Že „nevíme, že to nevíme“, což se často týká samozřejmých a nevídaných požadavků ✅
 
 *Slide 20*
@@ -1695,7 +1695,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.73** Jaké základní typy architektury se rozlišují a co je zastřešuje?
 - A) Softwarová, business, IT (system) a informační architektura; zastřešuje je enterprise architektura ✅
-- B) Softwarová, hardwarová, datová a bezpečnostní architektura; zastřešuje je systémová architektura
+- B) Softwarová, hardwarová, datová a bezpečnostní (security) architektura; zastřešuje je systémová architektura
 
 *Slide 2*
 
@@ -1916,7 +1916,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 28*
 
 **6.31** Které kombinace z rozhodovací tabulky lze vyřadit?
-- A) Ty, které uživatelé zadávají zřídka, mají malý dopad, nebo se špatně automatizují
+- A) Ty, které mají malý dopad, zadávají se zřídka, nebo jsou možné, ale špatně automatizovatelné
 - B) Ty, které neovlivňují výsledek, nemohou nastat, nebo jsou možné, ale nedosažitelné ✅
 
 *Slide 29*
@@ -2717,7 +2717,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.8** Co potřebují nezkušení uživatelé?
 - A) Screenshoty, detailní postupy, typické scénáře a dokument pro nováčka ✅
-- B) Úplný popis funkcí a chyb, abecední rejstřík a instalační návod
+- B) Popis funkcí a chybových hlášení, abecední rejstřík a instalační návod
 
 *Slide 11*
 
@@ -2962,7 +2962,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 21*
 
 **12.13** Na co si dát pozor při plánování zdrojů?
-- A) Na počet lidí a jejich senioritu, aby v každé roli byl zkušený i nováček (junior)
+- A) Na počet lidí a jejich senioritu, tedy poměr zkušených (senior) a nováčků
 - B) Na počet lidí vs. úvazek, tedy FTE (Full-Time Equivalent), dovolené, nemoci a svátky ✅
 
 *Slide 22*
@@ -3005,7 +3005,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 **12.21** Jak se má TL (team leader) bránit přetížení a vyhoření?
 - A) Nenechat si „naložit“ (teorém plavajícího osla), vhodně volit odpovědnosti za úlohy, mít zástupce a delegovat ✅
-- B) Mít přehled o dění v týmu, být prvním místem pro jeho dotazy a mít zástupce na dobu své nepřítomnosti
+- B) Mít přehled o dění v týmu (jít mu příkladem), být prvním místem pro jeho dotazy a mít zástupce na nepřítomnost
 
 *Slide 39*
 
