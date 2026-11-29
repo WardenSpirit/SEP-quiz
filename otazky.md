@@ -2391,6 +2391,30 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 *Slide 7 · doplněno: slide uvádí jen zkratku*
 
+**10.35** Co je continuous integration?
+- A) Časté slučování změn vývojářů do společné větve s automatickým sestavením a testy ✅
+- B) Trvalé propojení aplikace s okolními systémy a sledování jejich rozhraní v provozu
+
+*Slide 19 · doplněno: slide ukazuje jen schéma*
+
+**10.36** Co je deployment pipeline?
+- A) Řada serverů, na které se hotová verze nasazuje postupně jeden za druhým
+- B) Vývojový cyklus rozložený na malé automatizované kroky od změny po provoz ✅
+
+*Slide 17*
+
+**10.37** Co je ramped nasazení?
+- A) Verze B se zavádí postupně a po částech nahrazuje běžící verzi A ✅
+- B) Verze B dostává postupně rostoucí umělou zátěž, než nahradí verzi A
+
+*Slide 42*
+
+**10.38** Co je shadow nasazení?
+- A) Verze B běží v záloze vedle verze A a provoz převezme, když A selže
+- B) Verze B dostává kopii reálného provozu a odpovědi uživatelům neovlivňuje ✅
+
+*Slide 42*
+
 ---
 
 ## 11 Dokumentace, konfigurační řízení
