@@ -1135,6 +1135,18 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slide 49 · doplněno: slide uvádí jen název matice u profesního rozvoje*
 
+**4.44** Co je princip 4D v práci projektového manažera?
+- A) Třídění úkolů podle důležitosti a urgence na Do, Delay, Delegate a Delete ✅
+- B) Postup dodávky ve čtyřech navazujících krocích Define, Design, Develop a Deploy
+
+*Slide 23*
+
+**4.45** Co je Business Case projektu?
+- A) Popis obchodní situace zákazníka, ze které vzešly jeho požadavky na systém
+- B) Zdůvodnění projektu porovnáním očekávaných přínosů s náklady a riziky ✅
+
+*Slide 18 · doplněno: slide Business Case jen zmiňuje*
+
 ---
 
 ## 05 Architektura a design
