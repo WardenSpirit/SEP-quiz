@@ -2092,7 +2092,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 18*
 
 **11.13** Co je přístup „dokumentace jako první“ (Apiary.io)?
-- A) Automatické generování dokumentace z komentářů ve zdrojovém kódu po dokončení implementace
+- A) Nejdřív se sepíše dokumentace (specifikace i design) celého systému a po schválení začne implementace
 - B) API (Application Programming Interface) se nejdřív popíše a podle popisu se pak implementuje ✅
 
 *Slides 21–23*
@@ -2104,14 +2104,14 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 24*
 
 **11.15** Co je softwarová položka?
-- A) Úplný soubor programů, postupů, dokumentace a dat určený pro dodání uživateli
+- A) Jakákoli identifikovatelná část SW produktu, která už byla schválena k dodání uživateli
 - B) Jakákoli identifikovatelná část SW produktu v průběžném nebo konečném stadiu vývoje ✅
 
 *Slide 31*
 
 **11.16** Co je změnové řízení?
 - A) Požadavek na změnu funkcionality vzhledem k dohodnutému řešení ✅
-- B) Oprava chyby, která se projevila v produkčním provozu a vyžaduje urychlené nasazení
+- B) Evidence a verzování změn, které už byly v softwarových položkách provedeny
 
 *Slide 31*
 
@@ -2129,13 +2129,13 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.19** Co v sémantickém verzování (semver) znamená zvýšení MAJOR verze?
 - A) Nekompatibilní změnu API (Application Programming Interface), kterou musí převzít i závislé systémy ✅
-- B) Zpětně kompatibilní opravu chyby, kterou lze nasadit bez zásahu do ostatních systémů
+- B) Rozsáhlou novou funkcionalitu API (Application Programming Interface), která je zpětně kompatibilní
 
 *Slide 34 · doplněno: slide jen odkazuje na semver.org*
 
 **11.20** Na jakou otázku odpovídá verzovací systém?
 - A) Co platilo v čase T, tedy jaký byl stav položek tehdy ✅
-- B) Kdo má právo měnit kterou část systému
+- B) Co běží na prostředí P, tedy jaká verze je tam nasazená
 
 *Slide 34*
 
@@ -2159,7 +2159,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.24** Co je potřeba umět kvůli souběžným verzím SW produktu?
 - A) Pracovat souběžně na více verzích a prostředích, např. vývoj příští verze a oprava produkce ✅
-- B) Střídat práci na verzích: opravy produkce se řeší až po dokončení vývoje příští verze
+- B) Pracovat souběžně na více verzích v jedné společné větvi, např. vývoj i oprava produkce naráz
 
 *Slide 49*
 
@@ -2189,7 +2189,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.29** Co je sémantické verzování (semver)?
 - A) Číslování verzí ve tvaru MAJOR.MINOR.PATCH, které se zvyšuje podle povahy změny (nekompatibilní, nová funkce, oprava) ✅
-- B) Číslování verzí podle data vydání ve tvaru YYYY.MM.DD (rok, měsíc, den), které se zvyšuje podle dne nasazení
+- B) Číslování verzí ve tvaru MAJOR.MINOR.PATCH, které se zvyšuje podle objemu odpracované práce (velká, střední, malá)
 
 *Slide 34 · doplněno: slide jen odkazuje na semver.org*
 
