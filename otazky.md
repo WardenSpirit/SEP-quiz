@@ -296,7 +296,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 9*
 
 **2.6** Při otevírání obálek veřejné zakázky (portál MSp) se 14 nabídek na totéž zadání, seřazených podle soutěžené ceny, lišilo od 4,4 do 13,4 mil. Kč. Co to ilustruje?
-- A) Že se ceny nabídek na totéž zadání liší o desítky procent, protože dodavatelé kalkulují podle stejných sazeb a metodik
+- A) Že se ceny nabídek na totéž zadání liší o desítky procent kvůli rozdílným sazbám
 - B) Že se ceny nabídek na totéž zadání v realitě výběrových řízení liší i několikanásobně ✅
 
 *Slide 10*
@@ -368,7 +368,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 *Slide 24*
 
 **2.19** Co je nutnou podmínkou pro využití historie projektů?
-- A) Certifikace vývojového procesu, např. CMMI (Capability Maturity Model Integration) na třetí úrovni a výše
+- A) Certifikace procesu podle CMMI (Capability Maturity Model Integration)
 - B) Existence naměřených dat (čas, pracnost, rozsah) z dříve dokončených projektů ✅
 
 *Slide 26*
@@ -549,7 +549,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.12** Co je po kontextu nejdůležitějším vstupem do specifikace uživatelských požadavků?
 - A) Zadání a vymezení rozsahu (scope): čeho se specifikace týká a čeho ne ✅
-- B) Zvolená vývojová platforma a architektura (např. Java a mikroslužby): z nich plynou technická omezení
+- B) Volba platformy a architektury (např. Java): z nich plynou omezení
 
 *Slide 16*
 
@@ -579,7 +579,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.18** Jaké otázky klást při elicitaci?
 - A) Otevřené, protože nutí stakeholdera k přemýšlení, místo aby jen potvrzoval ✅
-- B) Uzavřené (ano/ne), protože vedou k jednoznačným odpovědím
+- B) Uzavřené, protože stakeholder odpoví jen ano či ne a nezabíhá jinam
 
 *Slide 20*
 
@@ -621,7 +621,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.25** V jakém rodě se mají formulovat funkční požadavky?
 - A) V aktivním: aktor → akce, např. „Uživatel musí zadat heslo“ ✅
-- B) V trpném, např. „Heslo je zadáno a přihlášení potvrzeno“, protože je formálnější
+- B) V trpném: objekt → akce, např. „Heslo musí být zadáno“
 
 *Slide 34*
 
@@ -693,7 +693,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 **3.37** Jak se v průběhu procesu RE (Requirements Engineering) mění možnost reagovat na změny?
 - A) Zmenšuje se a nepřímo úměrně tomu roste potřeba formalizovat řízení změn ✅
-- B) Zvětšuje se, protože s přibývajícími informacemi se snáze rozhoduje, a formální řízení změn proto ubývá
+- B) Zvětšuje se s přibývajícími informacemi a formální řízení změn ubývá
 
 *Slides 48, 51*
 
@@ -704,7 +704,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 48*
 
 **3.39** Co je výsledkem plánování a odhadu v requirements engineering?
-- A) Plán, odhad pracnosti a úplný seznam požadavků připravený ke schválení
+- A) Plán, odhad pracnosti a úplný seznam požadavků
 - B) Plán, odhad pracnosti a jasně formulované předpoklady ✅
 
 *Slides 49–50*
@@ -722,7 +722,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 53*
 
 **3.42** Co platí o fixaci rozsahu u projektů?
-- A) U projektů FTFP (Fix Time Fix Price) je méně důležitá, protože pevná cena rozsah hlídá; příčinou neúspěchu bývá podcenění pracnosti
+- A) U projektů s pevnou cenou je méně důležitá, protože cena hlídá rozsah sama; neúspěch bývá z odhadů
 - B) Je pro projekty zásadní a je nejčastější netriviální příčinou neúspěchu; i přes úsilí bývá „šedá zóna“ ✅
 
 *Slide 54*
@@ -921,7 +921,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.4** Která chyba patří mezi „10 nejsmrtelnějších chyb ve vývoji SW“ podle plakátu firmy Construx?
 - A) Přehnaně optimistické harmonogramy a záměna odhadů s cíli ✅
-- B) Nedostatečná dokumentace a příliš časté střídání technologií během projektu
+- B) Nedostatečná dokumentace a střídání technologií
 
 *Slide 8*
 
@@ -945,19 +945,19 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.9** U jakého druhu projektu je hlavním měřítkem úspěchu nízká chybovost?
 - A) U sondy na Mars nebo u life-critical systémů ✅
-- B) U marketingové akce nebo zákonem daného termínu spuštění
+- B) U marketingové akce nebo termínu ze zákona
 
 *Slide 18*
 
 **4.10** Co musí znát každý PM (project manager)?
 - A) Definici úspěchu svého projektu (business case, termín, spokojenost klientů, nízká chybovost) ✅
-- B) Metodiku řízení, kterou ve firmě zavedlo vedení, a její šablony dokumentů
+- B) Metodiku řízení projektů zavedenou ve firmě (role, procesy, šablony a reporty)
 
 *Slide 18*
 
 **4.11** Podle čeho je nutné přizpůsobovat styl řízení?
 - A) Podle úrovně: strategická, taktická nebo operativní ✅
-- B) Podle programovacího jazyka a technologie, kterou projekt používá
+- B) Podle technologie: webová, mobilní nebo datová
 
 *Slide 20*
 
@@ -998,7 +998,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 27*
 
 **4.19** Jak má PM (project manager) řešit konflikty?
-- A) Zasáhnout rychle a rozhodnout za strany bez diskuse, aby se konflikt neprotahoval
+- A) Rychle rozhodnout za obě strany, aby se konflikt neprotahoval
 - B) Udržet se v profesionální rovině a pojmenovat věci pravými jmény ✅
 
 *Slide 29*
@@ -1016,26 +1016,26 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slides 33–34*
 
 **4.22** Co je „SEP management“?
-- A) „Software Engineering Process“: PM (project manager) řídí striktně podle zavedeného procesu vývoje
+- A) „Software Engineering Process“: PM (project manager) lpí na procesu
 - B) „Someone else’s problem“: PM (project manager) přehazuje problémy na jiné ✅
 
 *Slides 33–34*
 
 **4.23** Co patří k základní práci projektového manažera?
-- A) Osobně programovat nejnáročnější části systému, aby tým viděl příklad a zvládl termín
+- A) Osobně programovat nejnáročnější části systému, jít tak týmu příkladem a dohlížet, aby stihl daný termín
 - B) Starat se o své lidi, mít aktuální plán, mít jasno v termínech, závazcích, zdrojích a rizicích a jasně reportovat dolů i nahoru ✅
 
 *Slide 36*
 
 **4.24** Jak postupovat při eskalaci problému?
 - A) Najít člověka, kterého problém trápí a zajímá a který ho může ovlivnit ✅
-- B) Eskalovat na formálního nadřízeného podle organizační struktury, aby mělo rozhodnutí pověření
+- B) Předat problém nadřízenému, kterého určuje organizační struktura
 
 *Slide 40*
 
 **4.25** Co patří k efektivní schůzce?
 - A) Agenda a cíle v pozvánce, moderování, dodržení času a vždy zápis ✅
-- B) Pozvat všechny členy týmu a řešit všechna aktuální témata, aby nikdo nezůstal bez informací
+- B) Pozvání celého týmu a vždy probrání všech aktuálních témat
 
 *Slide 41*
 
@@ -1057,8 +1057,8 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 *Slide 45*
 
-**4.30** Co je potřeba zvládnout dřív, než PM (project manager) stihne všechny své povinnosti?
-- A) Ovládnutí nástrojů pro řízení projektů (např. MS Project), aby šel plán rychle aktualizovat
+**4.30** Co musí PM (project manager) zvládnout, aby stihl všechny své povinnosti?
+- A) Ovládnutí nástrojů pro řízení projektů, aby šel každý plán rychle měnit
 - B) Organizaci vlastního času; každý má své limity a hrozí riziko vyhoření ✅
 
 *Slide 51*
@@ -1070,7 +1070,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slide 13 · doplněno: slide uvádí jen zkratku*
 
 **4.32** Co znamená zkratka PMI?
-- A) Project Management Index (index úspěšnosti projektů v organizaci)
+- A) Project Management Index (ukazatel, který měří úspěšnost řízení projektů v organizaci)
 - B) Project Management Institute (instituce, která vydává soubor standardů projektového řízení) ✅
 
 *Slide 13 · doplněno: slide uvádí jen zkratku*
@@ -1082,7 +1082,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slides 14–15 · doplněno: slide uvádí jen zkratku*
 
 **4.34** Co znamená zkratka SAFe?
-- A) Standard Agile Framework for Enterprises (standardní agilní framework pro podniky)
+- A) Standard Agile Framework (standardizovaný agilní rámec)
 - B) Scaled Agile Framework (framework pro škálování agilního vývoje) ✅
 
 *Slide 16*
@@ -1197,7 +1197,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.7** Co je „+1“ v modelu 4+1?
 - A) Scénáře, které propojují čtyři pohledy ✅
-- B) Datový pohled, který zachycuje model uložených dat
+- B) Datový pohled na model uložených dat
 
 *Slide 5*
 
@@ -1245,7 +1245,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.15** Jakou soudržnost a provázanost modulů chceme?
 - A) Vysokou soudržnost (high cohesion) a volnou provázanost (loose coupling) ✅
-- B) Vysokou soudržnost (high cohesion) a těsnou provázanost (tight coupling), kvůli sdíleným datům
+- B) Vysokou soudržnost (high cohesion) a těsnou provázanost (tight coupling)
 
 *Slide 27*
 
@@ -1280,7 +1280,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 31*
 
 **5.21** Jak je v moderním návrhu hodnocena dědičnost implementace?
-- A) Jako preferovaný způsob znovupoužití kódu: platí „prefer inheritance over composition“
+- A) Jako vhodná; platí „prefer inheritance over composition“
 - B) Jako nevhodná; platí „prefer composition over inheritance“ ✅
 
 *Slide 32*
@@ -1298,7 +1298,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slide 33*
 
 **5.24** Co nástroje měřící technický dluh v kódu (např. SonarQube) nezahrnují?
-- A) Duplicitu kódu a nedostatečné pokrytí testy
+- A) Duplicity a chybějící testy
 - B) Špatná architektonická rozhodnutí ✅
 
 *Slide 33*
@@ -1323,12 +1323,12 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.29** Co je typický symptom porušení SRP (Single Responsibility Principle)?
 - A) Inline komentáře typu „// krok 2: teď uděláme …“ uvnitř jedné metody ✅
-- B) Příliš mnoho malých tříd (např. UserNameUtils, UserAgeUtils), z nichž každá má jedinou metodu
+- B) Mnoho drobných tříd typu „Name2Utils“, které mají jedinou metodu
 
 *Slide 39*
 
 **5.30** Co vystihuje teorie rozbitých oken (Broken Windows) ve vývoji SW?
-- A) Okna aplikace je třeba před nasazením otestovat ve všech prohlížečích („cross-browser testing“)
+- A) Okna aplikace se testují v různých prohlížečích („cross-browser“)
 - B) Zanedbaný kód svádí k dalšímu zanedbávání („stejně už je to zprasený“) ✅
 
 *Slides 40–41*
@@ -1365,7 +1365,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.36** Co se doporučuje u vlastní implementace cache, transakcí nebo zámků?
 - A) Nedělat to a raději použít existující ověřené řešení ✅
-- B) Napsat si je vlastní, aby měl tým plnou kontrolu nad výkonem a chováním
+- B) Napsat si je vlastní a mít kontrolu nad výkonem
 
 *Slide 46*
 
@@ -1382,7 +1382,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 *Slides 48–51*
 
 **5.39** Proč je řádek `entity.id = new EntityId(this.allEntities.size())` chyba?
-- A) Volání size() u velké kolekce je pomalé, proto se ID generuje příliš dlouho
+- A) Volání size() musí u velké kolekce projít všechny prvky, takže se ID generuje příliš dlouho
 - B) Po odebrání entity se velikost kolekce sníží a může vzniknout duplicitní ID; fungovalo to jen náhodou ✅
 
 *Slide 54 · doplněno: slide ukazuje jen kód*
@@ -1443,7 +1443,7 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 **5.51** Co znamená zkratka DRY?
 - A) Don't Repeat Yourself (neopakuj se) ✅
-- B) Develop Rapidly, Yield (vyvíjej rychle a dodávej)
+- B) Develop Rapidly, Yield (dodávej)
 
 *Slide 38*
 
@@ -1593,7 +1593,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.3** Lze testováním prokázat, že v produktu neexistují defekty?
 - A) Ne, testováním lze ukázat přítomnost defektů, ne jejich absenci ✅
-- B) Ano, při 100% pokrytí kódu a průchodu všech testů lze prokázat, že defekty neexistují
+- B) Ano, úplným pokrytím kódu lze prokázat i jejich absenci
 
 *Slide 6 · doplněno: slide jen klade otázku*
 
@@ -1610,14 +1610,14 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 7*
 
 **6.6** Co říká V-model?
-- A) Vývoj a testování probíhají odděleně: tým testerů převezme hotový produkt a nezávisle ho ověří
+- A) Každý hotový produkt převezme od vývoje oddělený tým testerů
 - B) Ke každé vývojové aktivitě existuje odpovídající testovací činnost ✅
 
 *Slide 8*
 
 **6.7** Která testovací činnost odpovídá ve V-modelu fázi Requirements?
 - A) User acceptance testy (akceptační testy) ✅
-- B) Unit testy a statická analýza kódu (např. code review)
+- B) Unit testy (jednotkové testy kódu)
 
 *Slide 8*
 
@@ -1701,7 +1701,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.23** Co je negativní test?
 - A) Ověření, že se SW chová správně i při „nepřípustných“ hodnotách a operacích ✅
-- B) Test, který skončil chybou a odhalil defekt v testovaném SW
+- B) Test, který skončil „negativně“, tedy chybou, a odhalil defekt v SW
 
 *Slide 25*
 
@@ -1718,7 +1718,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 25*
 
 **6.26** Co platí pro třídy ekvivalence?
-- A) Testují se hlavně třídy platných hodnot a hodnota může patřit do více tříd, pokud se překrývají; 100% pokrytí znamená test pro každou platnou třídu
+- A) Hodnota může patřit do více překrývajících se tříd; 100% pokrytí znamená test pro každou platnou třídu
 - B) Každá hodnota patří právě do jedné třídy; 100% pokrytí znamená test pro každou třídu, platnou i neplatnou ✅
 
 *Slide 26*
@@ -1743,7 +1743,7 @@ Soubor: `přednášky/06_Testing.pdf`
 
 **6.30** Přihlášení závisí na třech podmínkách (ID v pořádku?, heslo v pořádku?, ověřovací kód v pořádku?), každá je ano/ne. Kolik kombinací má úplná rozhodovací tabulka?
 - A) 8, tedy 2³ (každá podmínka může být ano nebo ne) ✅
-- B) 6, tedy 3 podmínky po 2 hodnotách
+- B) 6, tedy 3 × 2 (každá podmínka má dvě hodnoty)
 
 *Slide 28*
 
@@ -1790,14 +1790,14 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 40*
 
 **6.38** Jaké je základní pravidlo bug reportingu?
-- A) Hlásit jen kritické chyby, aby vývojáři nebyli zahlceni drobnostmi
+- A) Hlásit jen kritické chyby přímo vývojáři, který je opraví, aby tým nezahltily drobnosti
 - B) Evidovat všechna issues na jednom místě pravdy a hlásit je tak, aby je šlo nasimulovat a opravit ✅
 
 *Slide 41*
 
 **6.39** Jak měřit rozsah testování?
 - A) Kombinací více metrik (pokrytí, pracnost, výsledky, rizika), protože žádná sama není dokonalá ✅
-- B) Procentem pokrytých řádků kódu, protože je objektivní a snadno měřitelné
+- B) Procentem pokrytých řádků kódu (code coverage), protože je objektivní a měřitelné
 
 *Slide 44*
 
@@ -1832,7 +1832,7 @@ Soubor: `přednášky/06_Testing.pdf`
 *Slide 8 · doplněno: slide V-modelu uvádí „User acceptance tests“ bez zkratky, zkratka UAT je na slidu 11 přednášky 10*
 
 **6.45** Co znamená zkratka SIT v testování?
-- A) Software Installation Test (test instalace software na cílovém prostředí)
+- A) Software Installation Test (test instalace SW)
 - B) System Integration Test (systémový integrační test) ✅
 
 *Slide 20 · doplněno: zkratka SIT je na slidu 13 přednášky 08*
@@ -1949,7 +1949,7 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 
 **8.4** Kolik a jaká testovací prostředí jsou potřeba minimálně?
 - A) Tři: AT (vývojové), INT (integrační) a PRS (podpora produkce) ✅
-- B) Čtyři: DEV (vývojové), INT (integrační), PRE (předprodukční) a PROD (produkční)
+- B) Čtyři: DEV (vývoj), INT (integrace), PRE (test) a PROD (provoz)
 
 *Slide 16*
 
@@ -2080,7 +2080,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 8*
 
 **9.5** Co je minimálně potřeba z dokumentace pro údržbu?
-- A) Zdrojový kód s komentáři (např. Javadoc) a testy, z nichž se dá zjistit většina potřebného pro údržbu (včetně rozsahu změn)
+- A) Kód s komentáři (např. Javadoc), testy (lze z nich poznat rozsah) a postupy nasazení
 - B) Specifikace (uhlídat rozsah), architektura a design (abyste je mohli ctít) a jasné postupy ✅
 
 *Slide 10*
@@ -2093,7 +2093,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 **9.7** Jak hrozí v údržbě „plíživé ničení“ architektury?
 - A) Nerespektováním původní architektury a nesystematickým zaváděním nových konceptů ✅
-- B) Příliš častým nasazováním nových verzí do produkce, kvůli kterému se nestíhá aktualizovat dokumentace architektury
+- B) Častým nasazováním, kvůli němuž se nestíhá dokumentace architektury
 
 *Slide 14*
 
@@ -2165,7 +2165,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 
 **9.20** Čím se v ukázkové rámcové smlouvě liší priorita 2 od priority 1?
 - A) Významná část je nefunkční, ale existuje náhradní řešení; reakční doba je 2 hodiny ✅
-- B) Jde o ostatní problémy s chodem aplikace, které nejsou priorita 1; reakce do konce prvního pracovního dne
+- B) Jde o ostatní problémy, ale ne priority 1; reakce do 1 pracovního dne
 
 *Slide 31*
 
@@ -2176,7 +2176,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 32*
 
 **9.22** Co se podle ukázkové rámcové smlouvy NEPOVAŽUJE za chybu?
-- A) Rozdíl funkčnosti oproti schválené specifikaci, který zákazník nahlásil do jednoho roku od dodání a který lze zreprodukovat
+- A) Rozdíl funkčnosti oproti schválené specifikaci, nahlášený do jednoho roku od dodání
 - B) Nespolupráce dodaného systému se SW třetích stran, který dodavatel netestoval ani nedoporučil ✅
 
 *Slide 33*
@@ -2188,7 +2188,7 @@ Soubor: `přednášky/09_Maintenance.pdf`
 *Slide 34*
 
 **9.24** Co znamená zkratka SLA?
-- A) System Load Analysis (analýza zatížení systému při provozu)
+- A) System Load Analysis (analýza zatížení systému, např. ve špičce provozu)
 - B) Service Level Agreement (dohoda o úrovni služeb, např. dostupnost a doby reakce) ✅
 
 *Slide 27*
@@ -2255,7 +2255,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.5** Jaké dva druhy instalačního setu se rozlišují?
 - A) En-block (celý systém najednou) a inkrementální (jen změny) ✅
-- B) Release (nová verze) a patch (oprava buildu)
+- B) Release (celá nová verze) a patch (jen oprava buildu)
 
 *Slide 13*
 
@@ -2308,7 +2308,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 *Slide 28*
 
 **10.15** Jak vypadá ideální cesta jednoho řádku kódu do produkce?
-- A) Vývojář → VCS (version control system) → ruční build → testovací prostředí → ruční testy → ruční schválení manažerem → produkce
+- A) Vývojář → VCS (version control system) → ruční build → testovací prostředí → ruční testy → stage prostředí → ruční schválení manažerem → produkce
 - B) Vývojář → VCS (version control system) → continuous integration → quality gate → testovací prostředí → testy → stage prostředí → produkce, s monitoringem a plánováním ✅
 
 *Slide 34*
@@ -2327,13 +2327,13 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.18** Která strategie nasazování způsobí výpadek (není zero-downtime)?
 - A) Recreate: verze A se ukončí a teprve poté se nasadí verze B ✅
-- B) Ramped: verze B postupně nahrazuje verzi A
+- B) Ramped: verze B po částech nahrazuje běžící verzi A
 
 *Slide 42*
 
 **10.19** Jak funguje blue/green nasazení?
 - A) Verze B se nasadí vedle verze A a poté se provoz přepne na B ✅
-- B) Verze B se nejdřív zpřístupní jen podmnožině uživatelů a poté se rozšíří na všechny
+- B) Verze B se zpřístupní části uživatelů a poté všem ostatním
 
 *Slide 42*
 
@@ -2387,7 +2387,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.29** Co znamená zkratka CI/CD?
 - A) Continuous Integration / Continuous Delivery nebo Deployment (průběžná integrace a průběžné dodávání či nasazování) ✅
-- B) Code Inspection / Code Development (průběžná kontrola a vývoj zdrojového kódu)
+- B) Code Inspection / Code Development nebo Deployment (průběžná kontrola kódu a průběžný vývoj či nasazování)
 
 *Slide 2*
 
@@ -2411,7 +2411,7 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 **10.33** Co znamená zkratka PaaS?
 - A) Platform as a Service (platforma pro vývoj a provoz aplikací bez správy infrastruktury) ✅
-- B) Package as a Service (balíčkovací systém pro distribuci knihoven)
+- B) Package as a Service (balíčkovací systém pro distribuci knihoven a jejich verzí)
 
 *Slide 7 · doplněno: slide uvádí jen zkratku*
 
@@ -2459,7 +2459,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.2** Jaká je standardní klasifikace dokumentace?
 - A) Metodická, procesní a produktová ✅
-- B) Uživatelská, administrátorská a vývojářská
+- B) Uživatelská, správní a technická
 
 *Slide 5*
 
@@ -2482,14 +2482,14 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 9*
 
 **11.6** Co patří do systémové (ne uživatelské) produktové dokumentace?
-- A) Introductory manual, functional description a system administrator’s manual
+- A) Introductory manual, functional description, system reference manual a administrator’s manual
 - B) Specifikace, architektura, design, zdrojový kód s komentáři, validační dokumenty a dokumenty údržby ✅
 
 *Slide 10*
 
 **11.7** Jak rychle se má měnit produktová dokumentace?
 - A) Stejně rychle jako aplikace, kterou popisuje ✅
-- B) Při větších releasech; drobné změny se promítají později
+- B) Skokově při větších releasech aplikace
 
 *Slide 10*
 
@@ -2506,14 +2506,14 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 *Slide 13*
 
 **11.10** Co platí pro formu dokumentace?
-- A) Nestrukturovaný text (např. poznámky v e-mailu) vyžaduje nejméně promyšlení dopředu a změny se do něj promítají snadno, ale nelze z něj nic generovat
+- A) Čím volnější text (např. e-maily), tím snáz se mění; z takového textu lze generovat i dokumentaci a kód
 - B) Čím větší strukturovanost (až po model), tím víc je rozmyšleno dopředu; z modelu lze generovat i dokumentaci a kód ✅
 
 *Slide 14*
 
 **11.11** Jaké jsou možnosti, když se upravuje existující dokumentace?
 - A) Nový dokument popisující úpravu, nebo aktualizace stávající dokumentace po úpravě ✅
-- B) Úpravy se dokumentují v kódu a v commit zprávách; samostatné dokumenty se aktualizují až při dalším větším releasu
+- B) Zápis úprav do commit zpráv, nebo aktualizace dokumentů až při větším releasu
 
 *Slide 17*
 
@@ -2531,7 +2531,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.14** Vyžaduje agilní vývoj dokumentaci?
 - A) Ano: manifest upřednostňuje fungující software před obsáhlou (comprehensive) dokumentací, ne před dokumentací vůbec ✅
-- B) Ne, manifest říká „working software over documentation“, takže dokumentace není potřeba
+- B) Ne, manifest dává přednost fungujícímu software (working software) před dokumentací, takže ji nevyžaduje
 
 *Slide 24*
 
@@ -2627,7 +2627,7 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 **11.30** Co je revision number ve verzovacím systému?
 - A) Identifikátor jedné uložené změny v repozitáři, který přidělí verzovací systém při commitu (např. r1042 v SVN (Subversion)) ✅
-- B) Číslo vydané verze produktu ve tvaru MAJOR.MINOR.PATCH, které zvolí tým při vydání (např. 2.4.1)
+- B) Číslo vydané verze produktu ve tvaru MAJOR.MINOR.PATCH, které tým zvolí a zapíše při jejím vydání (např. 2.4.1)
 
 *Slide 39 · doplněno: slide uvádí jen název „revision number“ mezi prostředky kontroly verzí*
 
@@ -2699,12 +2699,12 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 **12.7** Co říká pravidlo 100 % u WBS (Work Breakdown Structure)?
 - A) WBS pokrývá 100 % práce potřebné k cíli, nic nechybí ✅
-- B) Každá úloha musí být plně vytížena a nikdo nesmí mít volnou kapacitu
+- B) Každý člověk musí být na 100 % vytížen úlohami
 
 *Slide 17*
 
 **12.8** Co řeší WBS (Work Breakdown Structure)?
-- A) „Jak“: postup a pořadí činností
+- A) „Jak“: plánuje se postup a pořadí prací
 - B) „Co“: plánuje se, co má vzniknout, ne jak ✅
 
 *Slide 17*
@@ -2734,7 +2734,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 21*
 
 **12.13** Na co si dát pozor při plánu zdrojů?
-- A) Na počet lidí a jejich plánovanou utilizaci; dovolené a nemoci se do plánu nezahrnují, protože jsou nepředvídatelné
+- A) Na počet lidí a utilizaci (bez dovolených a nemocí, protože se nedají předvídat)
 - B) Na počet lidí vs. úvazek, tedy FTE (Full-Time Equivalent), dovolené, nemoci a svátky ✅
 
 *Slide 22*
@@ -2759,7 +2759,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 **12.18** Co je velocity?
 - A) Počet relativních jednotek, které tým dokončí za iteraci; měří dokončenou práci, ne efektivitu ✅
-- B) Míra efektivity týmu, podle které lze srovnávat týmy mezi sebou
+- B) Míra efektivity týmu v iteraci, podle které lze porovnávat výkonnost týmů mezi sebou
 
 *Slide 31*
 
@@ -2782,19 +2782,19 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 39*
 
 **12.23** Co znamená zkratka FTE v plánu zdrojů?
-- A) Fixed Time Effort (pevně daná pracnost úkolu)
+- A) Fixed Time Effort (pevně daná pracnost jako jednotka plánu)
 - B) Full-Time Equivalent (plný pracovní úvazek jako jednotka kapacity) ✅
 
 *Slide 22 · doplněno: slide uvádí jen zkratku*
 
 **12.24** Co znamená zkratka CR při práci s rozsahem projektu?
 - A) Change Request (změnový požadavek na rozsah projektu) ✅
-- B) Cost Reduction (snížení nákladů projektu)
+- B) Cost Reduction (snížení nákladů na rozsah projektu)
 
 *Slide 24 · doplněno: slide uvádí jen zkratku*
 
 **12.25** Co je earned value?
-- A) Hodnota, kterou zákazník zaplatí za dokončený milník (cena díla)
+- A) Hodnota odvedené práce, kterou zákazník dodavateli zaplatí po dokončení milníku
 - B) Metoda sledování projektu: odvedená práce se porovnává s plánem a s vykázanými náklady ✅
 
 *Slides 20–21 · doplněno: slide earned value nedefinuje*
