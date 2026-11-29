@@ -921,7 +921,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 
 **4.33** Co znamená zkratka PRINCE2?
 - A) PRojects IN Controlled Environments (projekty v řízeném prostředí) ✅
-- B) Project Resources and Integrated Cost Estimation (zdroje projektu a integrovaný odhad nákladů)
+- B) PRoject Resources and INtegrated Cost Estimation (zdroje projektu a integrovaný odhad nákladů)
 
 *Slides 14–15 · doplněno: slide uvádí jen zkratku*
 
@@ -944,7 +944,7 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 *Slides 33–34*
 
 **4.37** Co je „MSOD management“ jako způsob, jak nebýt dobrým PM (project manager)?
-- A) „Management, scheduling and delegation“: PM většinu času plánuje schůzky a deleguje
+- A) „Meetings, scheduling, ongoing delegation“: PM jen plánuje schůzky a průběžně deleguje
 - B) „Microsoft Office driven“: PM řídí projekt jen tabulkami a dokumenty z MS Office ✅
 
 *Slides 33–34*
