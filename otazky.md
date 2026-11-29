@@ -2285,21 +2285,9 @@ Soubor: `přednášky/12_Teamleading.pdf`
 
 **12.14** Co je „šedá zóna“ při práci s rozsahem?
 - A) Nejasná hranice toho, co je a co není ve scope (změnový požadavek vs. „favour“); je potřeba to evidovat ✅
-- B) Období (např. po neplánované dovolené či nemoci), kdy je tým jen částečně k dispozici („mrtvý čas“)
+- B) Nejasná hranice toho, kdo v týmu za kterou část scope odpovídá (vývojář vs. analytik); je potřeba to evidovat
 
 *Slide 24*
-
-**12.15** Jaký je rozdíl mezi rizikem a issue?
-- A) Riziko se týká kvality produktu, issue termínu a ceny projektu
-- B) Riziko může nastat (má pravděpodobnost), issue už nastalo ✅
-
-*Slide 26 · doplněno: slide uvádí jen „Riziko x Issue“*
-
-**12.16** Co se v registru rizik uvádí ve sloupci „Jak zamezit (mitigace)“?
-- A) Možné protiopatření, např. dodání služby v termínu nebo mock na straně dodavatele ✅
-- B) Kdo a kdy riziko nahlásil a kdy ho naposledy aktualizoval a řešil
-
-*Slide 27*
 
 **12.17** Které čtyři základní oblasti lze na projektu měřit?
 - A) Cost (náklady), Revenue (výnosy), Risk (riziko) a Satisfaction (spokojenost)
@@ -2314,7 +2302,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slide 31*
 
 **12.19** Co ukazuje burndown report?
-- A) Počet nově nalezených chyb za jednotlivé dny projektu
+- A) Hotovou práci v čase, jak roste k celkovému rozsahu
 - B) Zbývající práci v čase oproti ideálnímu průběhu ✅
 
 *Slide 33*
@@ -2330,12 +2318,6 @@ Soubor: `přednášky/12_Teamleading.pdf`
 - B) Dělat osobně nejnáročnější úkoly (aby šel týmu příkladem), mít přehled o všem sám a zástupce jmenovat až při dlouhé nepřítomnosti
 
 *Slide 39*
-
-**12.22** Co znamená zkratka TL v souvislosti s řízením vývojového týmu?
-- A) Test Lead (vedoucí testování celého projektu)
-- B) Team Leader (vedoucí malého týmu, který se sám podílí na práci) ✅
-
-*Slide 5*
 
 **12.23** Co znamená zkratka FTE v plánu zdrojů?
 - A) Fixed Time Effort (pevně daná pracnost úkolu)
@@ -2356,7 +2338,7 @@ Soubor: `přednášky/12_Teamleading.pdf`
 *Slides 20–21 · doplněno: slide earned value nedefinuje*
 
 **12.26** Co je utilizace při plánu zdrojů?
-- A) Podíl úkolů dokončených v termínu (např. 80 % z plánu)
+- A) Poměr odhadnuté a vykázané pracnosti hotových úkolů (např. 80 %)
 - B) Podíl kapacity člověka využitý na plánovanou práci (např. 80 % z úvazku) ✅
 
 *Slide 22 · doplněno: slide uvádí jen otázku „Co je utilizace?“*
