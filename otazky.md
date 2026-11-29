@@ -5,7 +5,7 @@ Vynecháno: 07_Construction_Fullstack_Developer.pdf (ve zkoušce nebude) a 01_Uv
 
 ## Pravidla pro podobu otázek
 
-1. **Formát.** Zadání `**N.M** text`, pod ním dvě možnosti `- A)` a `- B)`, správná je označená ` ✅` na konci řádku, pak řádek `*Slide N*`. Zatím jen dvě možnosti (skript zvládá i víc, ale nepřidávat). Číslo je identifikátor otázky, váží se na něj statistiky skriptu: existující otázky se nepřečíslovávají. Změní-li se význam samotného zadání, jde o jinou otázku: dostane nové číslo (další volné na konci přednášky). Samotná úprava možností nebo formulace se stejným významem číslo nemění. Čísla smazaných a nahrazených otázek se znovu nepoužívají.
+1. **Formát.** Zadání `**N.M** text`, pod ním dvě možnosti `- A)` a `- B)`, správná je označená ` ✅` na konci řádku, pak řádek `*Slide N*`. Zatím jen dvě možnosti (skript zvládá i víc, ale nepřidávat). Číslo je identifikátor otázky, váží se na něj statistiky skriptu, a existující otázky se nepřečíslovávají. Přepsaná otázka dostane nové číslo (další volné na konci přednášky) jen tehdy, když se změní význam zadání nebo význam správné odpovědi (pomůcka: kdo znal správnou odpověď před úpravou, musí podle toho poznat i tu po úpravě). Úprava špatné možnosti ani přeformulování se stejným významem číslo nemění. Číslo smazané nebo nahrazené otázky se nepoužije pro jinou; vrátí-li se otázka se stejným významem zadání i správné odpovědi, dostane ho zpět.
 2. **Zadání je srozumitelné samo o sobě.** Žádné „podle shrnutí“, „na slidu“, „v příkladu“, „v ukázce“, „podle přednášky“. Týká-li se otázka příkladu, grafu nebo případové studie, zadání ji pojmenuje (např. „v případové studii IB České spořitelny“) a uvede údaje potřebné k odpovědi (čísla, kód, zadání).
 3. **Ptát se na pojem nebo fakt, ne na to, co řekla přednáška.** Zdroj uvést jen u tvrzení konkrétního autora nebo standardu (Fowler, IEEE, ISO/IEC 14764, metodika Profinitu) a pojmenovat ho.
 4. **Obě možnosti zhruba stejně dlouhé a stejně konkrétní.** Rozdíl délky do cca 25 %, správná nesmí být systematicky delší. Má-li jedna možnost konkrétní údaje (čísla, roky, příklady, citace, rozvinutí v závorkách), má je i druhá, jinak správnou odpověď prozradí právě podrobnost.
@@ -289,12 +289,6 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 7*
 
-**2.4** Co je chybou při poptávání software?
-- A) Oslovit velký počet dodavatelů, aby mezi nimi vznikla silná konkurence ✅
-- B) Předepsat dodavatelům podobu odpovědí, aby šly snadno mezi sebou porovnat
-
-*Slide 8*
-
 **2.5** Co má dodavatel uvést v části „Compliance“ zadání RFP (Request For Proposal)?
 - A) Seznam referenčních projektů a certifikací, kterými prokazuje schopnost zadání splnit
 - B) Tabulku požadavků zadání, které jeho nabídka nesplňuje, s popisem a navrženou alternativou ✅
@@ -312,12 +306,6 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 - B) Kolik vývojářů bude na projektu pracovat, kolik bude stát jejich den práce a kdy projekt začne
 
 *Slide 12*
-
-**2.8** Jak spolu souvisí odhad, závazná pracnost a cena?
-- A) Jde o různé veličiny: závazek i cena se z odhadu spočítají pevným vzorcem se sazbou a rezervou
-- B) Jde o různé veličiny: závazek a cena z odhadu vycházejí a vznikají samostatným rozhodnutím ✅
-
-*Slide 13 · doplněno: slide uvádí jen, že se tyto tři veličiny liší*
 
 **2.9** Co vyjadřuje „kužel nejistoty“ u odhadů?
 - A) Nejistota odhadu roste s délkou projektu, takže nejpřesnější je odhad udělaný na samém začátku
@@ -492,6 +480,18 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 - B) Pronájem vývojářů aplikací, jejichž práci po dobu zakázky řídí zákazník
 
 *Slide 7 · doplněno: slide uvádí jen „aplikační podpora / převzetí“*
+
+**2.41** Co je chybou při poptávání software?
+- A) Oslovit velký počet dodavatelů, aby mezi nimi vznikla silná konkurence ✅
+- B) Předepsat dodavatelům podobu odpovědí, aby šly snadno mezi sebou porovnat
+
+*Slide 8*
+
+**2.42** Jak spolu souvisí odhad, závazná pracnost a cena?
+- A) Jde o různé veličiny: závazek i cena se z odhadu spočítají pevným vzorcem se sazbou a rezervou
+- B) Jde o různé veličiny: závazek a cena z odhadu vycházejí a vznikají samostatným rozhodnutím ✅
+
+*Slide 13 · doplněno: slide uvádí jen, že se tyto tři veličiny liší*
 
 ---
 
@@ -775,12 +775,6 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 15 · doplněno: slide uvádí jen pojem*
 
-**3.53** Co je elicitace požadavků?
-- A) Shromažďování informací o požadavcích, jehož výstupem jsou strukturované a ověřené požadavky (real requirements)
-- B) Shromažďování informací o požadavcích, jehož výstupem jsou zatím nestrukturované informace (stated requirements) ✅
-
-*Slide 20*
-
 **3.54** Čím se liší verifikace a validace požadavků?
 - A) Verifikace ověřuje formální a technickou správnost (úplnost, slučitelnost, realizovatelnost), validace že požadavky odpovídají potřebám zákazníka ✅
 - B) Verifikace ověřuje, že požadavky odpovídají potřebám zákazníka (spokojenost), validace formální a technickou správnost (úplnost, slučitelnost, realizovatelnost)
@@ -888,6 +882,12 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 - B) Dluh z toho, že znalosti o systému zůstávají v hlavách a nikde nejsou zapsané
 
 *Slides 53, 55 · doplněno: slidy pojem přímo nedefinují*
+
+**3.72** Co je elicitace požadavků?
+- A) Shromažďování informací o požadavcích, jehož výstupem jsou strukturované a ověřené požadavky (real requirements)
+- B) Shromažďování informací o požadavcích, jehož výstupem jsou zatím nestrukturované informace (stated requirements) ✅
+
+*Slide 20*
 
 ---
 
