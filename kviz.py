@@ -19,6 +19,11 @@ QUESTION_RE = re.compile(r"^\*\*(\d+\.\d+)\*\* (.+)$")
 OPTION_RE = re.compile(r"^- ([A-Z])\) (.+)$")
 SLIDE_RE = re.compile(r"^\*(Slides? .+)\*$")
 MARK = " ✅"
+BOLD = "\033[1;39m"  # ANSI: tučně, implicitní
+BOLD_CYAN = "\033[1;33m"  # ANSI: tučně, azurová
+GREEN = "\033[1;32m"  # ANSI: tučně, zelená
+RED = "\033[1;31m"  # ANSI: tučně, červená
+RESET = "\033[0m"  # ANSI: vrátí výchozí styl terminálu
 DONT_KNOW = ("?", "nevim", "nevím")
 
 
@@ -89,8 +94,9 @@ def ask(q: Question, index: int, total: int) -> bool | None:
     options = [q.correct, *q.wrong]
     random.shuffle(options)
     keys = string.ascii_lowercase[:len(options)]
-    print(f"\n[{index}/{total}]  {q.qid}  ({q.lecture})")
-    print(q.text)
+    print("")
+    print(f"{BOLD}[{index}/{total}]  {q.qid}  ({q.lecture}){RESET}")
+    print(f"{BOLD_CYAN}{q.text}{RESET}")
     for key, text in zip(keys, options):
         print(f"  {key}) {text}")
     while True:
@@ -101,8 +107,8 @@ def ask(q: Question, index: int, total: int) -> bool | None:
         if answer == "q":
             return None
         if answer in DONT_KNOW:
-            print("  ? nevím, započteno jako chyba")
-            print(f"  správně: {q.correct}")
+            print(f"  {RED}\"?\" započteno jako chyba{RESET}")
+            print(f"  správně: {BOLD}{q.correct}{RESET}")
             print(f"  {q.slide} · {q.pdf}")
             return False
         if len(answer) == 1 and answer in keys:
@@ -110,10 +116,10 @@ def ask(q: Question, index: int, total: int) -> bool | None:
         print(f"  {' / '.join(keys)}, ? (nevím), nebo q pro konec")
     ok = options[keys.index(answer)] == q.correct
     if ok:
-        print("  ✔ správně")
+        print(f"{GREEN}  ✔ správně{RESET}")
     else:
-        print("  ✘ špatně")
-        print(f"  správně: {q.correct}")
+        print(f"{RED}  ✘ chybně{RESET}")
+        print(f"  správně: {BOLD}{q.correct}{RESET}")
     print(f"  {q.slide} · {q.pdf}")
     return ok
 
