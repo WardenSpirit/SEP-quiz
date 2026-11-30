@@ -140,11 +140,15 @@ def main() -> None:
     parser.add_argument("-p", "--prednaska", nargs="+", metavar="ČÍSLO",
                         help="jen otázky z daných přednášek, např. -p 3 5")
     parser.add_argument("-n", "--pocet", type=int, help="počet otázek (výchozí: všechny vybrané)")
-    parser.add_argument("--chyby", action="store_true",
+    parser.add_argument("-x", "--chyby", action="store_true",
                         help="jen otázky, na které jsi naposledy odpověděl špatně")
-    parser.add_argument("--nove", action="store_true", help="jen otázky, které ještě nepadly")
+    parser.add_argument("-u", "--nove", action="store_true", help="jen otázky, které ještě nepadly")
     parser.add_argument("--prehled", action="store_true", help="vypíše úspěšnost po přednáškách a skončí")
-    args = parser.parse_args()
+    args, unknown = parser.parse_known_args()
+    if unknown:
+        print(f"neznámé argumenty: {' '.join(unknown)}", file=sys.stderr)
+        parser.print_help(sys.stderr)
+        sys.exit(2)
 
     questions = parse(QUESTIONS_FILE)
     stats = load_stats()
