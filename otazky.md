@@ -385,6 +385,12 @@ Soubor: `přednášky/01_zvlast/01_SoftwareProcess.pdf`
 
 *Slide 20*
 
+**1.64** Co jsou vývojáři (developers) ve Scrumu?
+- A) Členové týmu, kteří ve sprintu společně vytvářejí použitelný přírůstek produktu ✅
+- B) Programátoři, kteří píší kód, zatímco testování zajišťuje samostatná role mimo tým
+
+*Slide 8 · doplněno: slidy tuto roli nepopisují*
+
 ---
 
 ## 02 Odhady, nabídky, měření a historie
@@ -409,7 +415,7 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 *Slide 7*
 
-**2.5** Co má dodavatel uvést v části „Compliance“ zadání RFP (Request For Proposal)?
+**2.5** Co má dodavatel uvést v části „Compliance“ své nabídky na RFP (Request For Proposal)?
 - A) Seznam referenčních projektů a certifikací, kterými prokazuje schopnost zadání splnit
 - B) Tabulku požadavků zadání, které jeho nabídka nesplňuje, s popisem a navrženou alternativou ✅
 
@@ -585,11 +591,11 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 
 **2.38** Co je závazná pracnost?
 - A) Pracnost, ke které se dodavatel zavázal a za jejíž překročení nese odpovědnost ✅
-- B) Pracnost, kterou zákazník podle smlouvy zaplatí bez ohledu na odpracovaný čas
+- B) Odhad pracnosti, který dodavatel zpřesní až po podpisu smlouvy
 
 *Slide 13 · doplněno: slide uvádí jen pojem*
 
-**2.39** K čemu slouží RFQ?
+**2.39** K čemu slouží RFQ (Request for Quotation)?
 - A) K poptání orientační ceny ve chvíli, kdy zadavatel teprve zjišťuje, co by chtěl
 - B) K poptání cenové nabídky na plnění, které už má zadavatel přesně specifikované ✅
 
@@ -648,6 +654,174 @@ Soubor: `přednášky/02_ProposalsEstimationsMeasurement.pdf`
 - B) Request For Information (žádost o informace) ✅
 
 *Slide 6*
+
+**2.49** Co je Time & Material?
+- A) Zákazník platí skutečně odpracované hodiny nebo dny podle dohodnutých sazeb a nese riziko, že práce zabere víc času ✅
+- B) Zákazník platí pevnou cenu za dohodnutý výsledek a riziko delší práce nese dodavatel
+
+*Slide 7 · doplněno: slide uvádí jen název*
+
+**2.50** Co je Success Fee?
+- A) Odměna dodavatele závislá na dosaženém výsledku, např. na úspoře nebo přínosu pro zákazníka ✅
+- B) Pevná částka za hodiny, která se nemění ani při změně rozsahu zakázky
+
+*Slide 7 · doplněno: slide uvádí jen název*
+
+**2.51** Co se v nabídce uvádí jako návrh řešení?
+- A) Popis toho, jak dodavatel zadání splní, včetně detailního popisu řešení ✅
+- B) Seznam požadavků zadání, které dodavatel nesplní, s navrženou alternativou
+
+*Slide 9*
+
+**2.52** Co se v nabídce uvádí jako součinnost zadavatele?
+- A) Seznam toho, co musí zákazník dodat nebo zajistit, např. přístupy, místnosti nebo HW ✅
+- B) Odhad vlastní pracnosti dodavatele rozepsaný podle rolí jeho týmu a fází projektu
+
+*Slide 9*
+
+**2.53** Co se v nabídce uvádí jako harmonogram implementace?
+- A) Plán aktivit a termínů, včetně předpokládané součinnosti zadavatele a doporučení pro implementaci ✅
+- B) Rozpis ceny na jednotlivé členy týmu a jejich denní sazby po fázích projektu
+
+*Slide 9*
+
+**2.54** Co je v nabídce komerční část?
+- A) Samostatný dokument s cenou, platebními podmínkami a dalšími smluvními podmínkami ✅
+- B) Samostatný dokument s technickým návrhem řešení a popisem architektury systému
+
+*Slide 9*
+
+**2.55** Co se v nabídce uvádí jako rizika řešení?
+- A) Možné problémy, které mohou ohrozit realizaci, spolu s doporučením, jak je eliminovat ✅
+- B) Seznam referenčních projektů a certifikací, kterými dodavatel dokládá schopnosti
+
+*Slide 9*
+
+**2.56** Co znamená metoda odhadu top-down?
+- A) Celkový odhad projektu se rozdělí na dílčí části ✅
+- B) Odhady jednotlivých částí se sečtou do celkové pracnosti
+
+*Slide 14*
+
+**2.57** Co znamená metoda odhadu bottom-up?
+- A) Odhady jednotlivých částí se sečtou do celkové pracnosti ✅
+- B) Celkový odhad projektu se rozdělí na dílčí části
+
+*Slide 14*
+
+**2.58** Co je dekompozice v odhadu pracnosti?
+- A) Rozdělení práce na menší části, např. podle funkčních celků, které se odhadnou zvlášť ✅
+- B) Odvození pracnosti z naměřených dat podobného dokončeného projektu
+
+*Slide 14*
+
+**2.59** Co znamená odhad z počitatelných veličin?
+- A) Pracnost se spočítá z počtu věcí, například obrazovek, modulů nebo tabulek, a jejich průměrné pracnosti ✅
+- B) Pracnost se určí podle zkušeností experta bez rozpadu na části
+
+*Slide 14*
+
+**2.60** Co je basic COCOMO?
+- A) Nejjednodušší varianta, která počítá pracnost jen z velikosti systému v KLOC a typu projektu ✅
+- B) Varianta, která k velikosti přidává řadu nákladových faktorů a jejich koeficienty
+
+*Slide 15 · doplněno: slide uvádí jen název variant*
+
+**2.61** Co je intermediate COCOMO?
+- A) Varianta, která k velikosti přidává řadu nákladových faktorů (cost drivers) ✅
+- B) Varianta, která počítá pracnost zvlášť pro každou fázi projektu a faktory uplatňuje na jednotlivé moduly
+
+*Slide 15 · doplněno: slide uvádí jen název variant*
+
+**2.62** Co je detailed COCOMO?
+- A) Varianta, která počítá pracnost zvlášť pro každou fázi projektu a faktory uplatňuje na jednotlivé moduly ✅
+- B) Nejjednodušší varianta, která počítá pracnost jen z velikosti systému v KLOC a typu projektu
+
+*Slide 15 · doplněno: slide uvádí jen název variant*
+
+**2.63** Co je COCOMO II?
+- A) Novější verze modelu COCOMO s úpravami pro moderní vývojové postupy ✅
+- B) Model pro výpočet pracnosti z počtu user stories a velocity týmu
+
+*Slide 15 · doplněno: slide uvádí jen název variant*
+
+**2.64** Co zahrnuje kategorie Analýza v odhadu Profinitu?
+- A) Práci na zjištění a popisu toho, co má systém dělat ✅
+- B) Práci na kódování a programování jednotlivých funkcí systému
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.65** Co zahrnuje kategorie Design v odhadu Profinitu?
+- A) Návrh řešení a architektury systému, včetně návrhu rozhraní a datového modelu ✅
+- B) Ověřování, zda systém splňuje požadavky, spouštěním testovacích scénářů
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.66** Co zahrnuje kategorie Implementace v odhadu Profinitu?
+- A) Programování a vytváření kódu podle návrhu ✅
+- B) Ověřování hotového systému a hlášení nalezených chyb
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.67** Co zahrnuje kategorie Testování v odhadu Profinitu?
+- A) Ověřování, zda systém funguje podle specifikace, včetně testů a oprav chyb ✅
+- B) Programování a vytváření kódu podle návrhu
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.68** Co zahrnuje kategorie Project management v odhadu Profinitu?
+- A) Plánování, řízení a komunikace projektu, včetně koordinace týmu a reportingu ✅
+- B) Ověřování, zda výsledek odpovídá specifikaci, a hlášení chyb zákazníkovi
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.69** Co zahrnuje kategorie Tvorba dodávky v odhadu Profinitu?
+- A) Příprava a balení výsledného řešení do podoby předané zákazníkovi, např. instalace a nasazení ✅
+- B) Odhad rizik a rezerva pro nepředvídané události
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.70** Co zahrnuje kategorie Ostatní v odhadu Profinitu?
+- A) Pracnost, která nepatří do jiné kategorie, např. konzultace nebo školení ✅
+- B) Práce na programování a testování jednotlivých modulů systému
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.71** Co zahrnuje kategorie Záruka v odhadu Profinitu?
+- A) Podpora a opravy chyb po předání systému v dohodnutém záručním období ✅
+- B) Příprava a balení výsledného řešení do podoby předané zákazníkovi
+
+*Slide 20 · doplněno: slide uvádí jen názvy kategorií*
+
+**2.72** Co je metrika Time (čas) v měření projektu?
+- A) Kalendářní čas trvání projektu nebo jeho části ✅
+- B) Počet hodin, které členové týmu skutečně odpracovali
+
+*Slide 28 · doplněno: slide uvádí jen název*
+
+**2.73** Co je metrika Size (rozsah) v měření projektu?
+- A) Míra velikosti výsledku, např. počtem řádků kódu nebo funkčních bodů ✅
+- B) Počet chyb nalezených při testování a v provozu
+
+*Slide 28 · doplněno: slide uvádí jen název*
+
+**2.74** Co je metrika Effort (pracnost) v měření projektu?
+- A) Práce vynaložená na projekt, vyjádřená v člověkodnech nebo člověkohodinách ✅
+- B) Kalendářní čas, za který je projekt dokončen
+
+*Slide 28 · doplněno: slide uvádí jen název*
+
+**2.75** Co je metrika Quality (jakost) v měření projektu?
+- A) Míra kvality výsledku, např. počtem a závažností chyb nalezených po předání ✅
+- B) Míra velikosti výsledku, např. počtem řádků kódu nebo funkčních bodů
+
+*Slide 28 · doplněno: slide uvádí jen název*
+
+**2.76** Co je expertní předpoklad v odhadu?
+- A) Nejpravděpodobnější hodnota odhadu, kterou určí zkušený odborník ✅
+- B) Nejvyšší možná hodnota odhadu, kterou tým nepřekročí
+
+*Slide 20 · doplněno: slide uvádí jen název*
 
 ---
 
@@ -776,8 +950,8 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 *Slide 33*
 
 **3.25** V jakém rodě se mají formulovat funkční požadavky?
-- A) V aktivním: aktor → akce, např. „Uživatel musí zadat heslo“ ✅
-- B) V trpném: objekt → akce, např. „Heslo musí být zadáno“
+- A) V činném, např. „Uživatel musí zadat heslo“ ✅
+- B) V trpném, např. „Heslo musí být zadáno“
 
 *Slide 34*
 
@@ -985,7 +1159,7 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 
 *Slide 9*
 
-**3.62** Co jsou systémové (system) požadavky?
+**3.62** Co jsou systémové požadavky?
 - A) Požadavky na to, co má systém umět pro uživatele, např. vyhledávání a tisk
 - B) Požadavky z pohledu technické realizace, např. návrh řešení a platforma ✅
 
@@ -1062,6 +1236,126 @@ Soubor: `přednášky/03_Requirements_Engineering_Intro_2024_VŠ.pdf`
 - B) Věcná správnost, proveditelnost, testovatelnost, trasovatelnost a formální správnost ✅
 
 *Slide 46*
+
+**3.75** Co je požadavek (requirement) v IT kontextu?
+- A) Popis toho, co má být implementováno, tedy jak se má systém chovat nebo jakou vlastnost má mít ✅
+- B) Popis toho, jak má být systém implementován, tedy zvolená technologie, platforma a návrh tříd
+
+*Slide 7*
+
+**3.76** Co je v požadavku na IT systém akce (capability)?
+- A) Omezení, za jakých okolností se činnost provede, např. „do 2 sekund“ nebo „v novém okně“
+- B) Sloveso popisující, co aktor dělá, např. „zobrazí“, „označí“ nebo „stiskne“ ✅
+
+*Slide 8*
+
+**3.77** Co je v requirements engineeringu kontext?
+- A) Shrnutí toho, co je očekáváno, za jakých podmínek a s jakými omezeními ✅
+- B) Seznam uživatelských rolí a jejich oprávnění, který se připojuje ke specifikaci
+
+*Slide 15*
+
+**3.78** K čemu slouží 5 W's v requirements engineeringu?
+- A) K rozdělení požadavků na funkční a nefunkční, aby se snadno zařadily do kategorií
+- B) K popisu kontextu: co má vzniknout a proč, kdo je zadavatel a jaká jsou omezení a termíny ✅
+
+*Slide 15*
+
+**3.79** Co je fáze specifikace v procesu RE?
+- A) Zdokumentování real requirements tak, jak je v daném kontextu vyžadováno ✅
+- B) Ověření, zda jsou specifikované požadavky věcně a formálně správné
+
+*Slide 19*
+
+**3.80** Co je fáze management požadavků v procesu RE?
+- A) Jednorázová kontrola a schválení hotové specifikace před předáním týmu k návrhu
+- B) Průběžná činnost: odhadování, plánování a řízení změn požadavků ✅
+
+*Slide 19*
+
+**3.81** Čím se liší stated requirements od real requirements?
+- A) Stated jsou nestrukturované informace, jak zákazník problém vysvětlil; real jsou strukturované požadavky, které vzniknou analýzou ✅
+- B) Stated jsou požadavky schválené zadavatelem k podpisu; real jsou požadavky, které tým navrhne sám při návrhu řešení
+
+*Slides 20, 22*
+
+**3.82** Co je profilování uživatelů (user profiling)?
+- A) Měření, jak často jednotliví uživatelé systém používají, a řazení funkcí podle jejich využití
+- B) Vymezení skupin (profilů, rolí) budoucích uživatelů podle toho, co dělají a co pro to potřebují ✅
+
+*Slide 22*
+
+**3.83** Co je entitní modelování (Entity-Relationship modelling)?
+- A) Znázornění základních datových entit a jejich vazeb, např. v diagramu Entity-Relationship ✅
+- B) Znázornění posloupnosti akcí jednotlivých skupin uživatelů a jejich logických vazeb
+
+*Slide 22*
+
+**3.84** Co znamená, že je požadavek podle IEEE jednoznačný (unambiguous)?
+- A) Obsahuje významné požadavky, reakce na vstupy a definice použitých pojmů
+- B) Lze z něj vyvodit jeden výklad, takže jej čtenáři chápou stejně ✅
+
+*Slide 40 · doplněno: slide uvádí jen název vlastnosti*
+
+**3.85** Co znamená, že je specifikace podle IEEE úplná (complete)?
+- A) Obsahuje všechny významné požadavky, reakce na vstupy a definice použitých pojmů ✅
+- B) Všechny požadavky jsou seřazeny podle důležitosti a/nebo stability a jsou očíslované
+
+*Slide 40 · doplněno: slide uvádí jen název vlastnosti*
+
+**3.86** Co znamená, že je specifikace podle IEEE konzistentní (consistent)?
+- A) Lze z něj vyvodit jeden výklad, takže jej čtenáři chápou stejně
+- B) Požadavky si navzájem neodporují, takže nevznikají vzájemné konflikty ✅
+
+*Slide 40 · doplněno: slide uvádí jen název vlastnosti*
+
+**3.87** Co znamená, že je požadavek podle IEEE správný (correct)?
+- A) Přesně odpovídá skutečně požadované funkci nebo potřebě ✅
+- B) Lze jej ověřit inspekcí, analýzou, demonstrací nebo testem
+
+*Slide 40 · doplněno: slide uvádí jen název vlastnosti*
+
+**3.88** Co znamená, že je požadavek podle IEEE ověřitelný (verifiable)?
+- A) Struktura a styl umožňují změny provést snadno, úplně a konzistentně
+- B) Lze jej ověřit inspekcí, analýzou, demonstrací nebo testem ✅
+
+*Slide 40 · doplněno: slide uvádí jen název vlastnosti*
+
+**3.89** Co znamená, že je požadavek podle IEEE snadno měnitelný (modifiable)?
+- A) Struktura a styl umožňují změny provést snadno, úplně a konzistentně ✅
+- B) Lze jej dohledat k jeho zdroji a k navazujícím produktům, např. k testům
+
+*Slide 40 · doplněno: slide uvádí jen název vlastnosti*
+
+**3.90** Co znamená, že je specifikace podle IEEE seřazená (ranked)?
+- A) Požadavky jsou rozděleny do skupin podle fokusu, tedy byznysové, uživatelské a systémové
+- B) Požadavky jsou seřazeny podle důležitosti a/nebo stability, takže je jasné, co řešit dřív ✅
+
+*Slide 40 · doplněno: slide uvádí jen název vlastnosti*
+
+**3.91** Co je běžný (normal) požadavek?
+- A) Požadavek, který má být splněn přesně tak, jak byl specifikován, bez dalšího očekávání ✅
+- B) Požadavek, jehož splnění se předpokládá, a jehož nesplnění je výrazně negativně vnímáno
+
+*Slide 9*
+
+**3.92** Co je nevídaný (exciting) požadavek?
+- A) Požadavek, který má být splněn přesně tak, jak byl specifikován, bez dalšího očekávání
+- B) Požadavek, ve jehož splnění se příliš nedoufá, ale jehož splnění je vnímáno výrazně pozitivně ✅
+
+*Slide 9*
+
+**3.93** Co je samozřejmý (expected) požadavek?
+- A) Požadavek, jehož splnění se předpokládá, a jehož nesplnění je výrazně negativně vnímáno ✅
+- B) Požadavek, ve jehož splnění se příliš nedoufá, ale jehož splnění je vnímáno výrazně pozitivně
+
+*Slide 9*
+
+**3.94** Co je zbytečný (indifferent) požadavek?
+- A) Požadavek, který má být splněn přesně tak, jak byl specifikován, bez dalšího očekávání
+- B) Požadavek, kterým se nemá smysl zabývat, protože neovlivní hodnotu systému ✅
+
+*Slide 9*
 
 ---
 
@@ -1362,6 +1656,84 @@ Soubor: `přednášky/04_ProjectManagement.pdf`
 - B) Odloží se na pozdější termín, kdy se mu dá věnovat čas a pozornost ✅
 
 *Slide 23 · doplněno: slide ukazuje jen matici a názvy kvadrantů*
+
+**4.53** Co je Critical Path Method (CPM)?
+- A) Sekvenční metoda, která z návazností úkolů určí nejdelší cestu projektem a tím jeho minimální délku ✅
+- B) Agilní metoda, která řídí práci v krátkých iteracích a průběžně upravuje rozsah
+
+*Slide 13 · doplněno: slide uvádí jen název*
+
+**4.54** Co je Critical Chain Project Management (CCPM)?
+- A) Metoda, která z návazností úkolů určí nejdelší cestu projektem bez ohledu na dostupné zdroje
+- B) Metoda, která zohledňuje omezené zdroje a místo rezerv u úkolů používá společnou rezervu projektu ✅
+
+*Slide 13 · doplněno: slide uvádí jen název*
+
+**4.55** Co je Kanban?
+- A) Agilní metoda, která vizualizuje tok úkolů na tabuli a omezuje množství rozpracované práce ✅
+- B) Agilní metoda s pevnými iteracemi, na jejichž konci vzniká přírůstek produktu
+
+*Slide 13 · doplněno: slide uvádí jen název*
+
+**4.56** Co je Extreme Programming (XP)?
+- A) Agilní metodika zaměřená na řízení vývoje ve velkých organizacích s mnoha týmy
+- B) Agilní metodika zaměřená na inženýrské praktiky, např. párové programování a časté testování ✅
+
+*Slide 13 · doplněno: slide uvádí jen název*
+
+**4.57** Co je Lean?
+- A) Přístup, který odstraňuje plýtvání a soustředí se na hodnotu pro zákazníka ✅
+- B) Přístup, který snižuje variabilitu a chybovost procesu pomocí statistických metod
+
+*Slide 14 · doplněno: slide uvádí jen název*
+
+**4.58** Co je Six Sigma?
+- A) Přístup, který odstraňuje plýtvání a soustředí se na hodnotu pro zákazníka
+- B) Přístup, který snižuje variabilitu a chybovost procesu pomocí statistických metod ✅
+
+*Slide 14 · doplněno: slide uvádí jen název*
+
+**4.59** Co je SAFe (Scaled Agile Framework)?
+- A) Rámec pro škálování agilního vývoje na mnoho týmů v celé organizaci ✅
+- B) Metodika pro řízení projektů v řízeném prostředí, členěná do navazujících procesů
+
+*Slide 16 · doplněno: slide ukazuje jen stručnou charakteristiku*
+
+**4.60** Co se podle principu 4D dělá s úkolem, který není důležitý ani urgentní?
+- A) Odloží se na pozdější termín, kdy se mu dá věnovat čas a pozornost
+- B) Vypustí se ze seznamu úkolů, protože není důležitý ani urgentní ✅
+
+*Slide 23 · doplněno: slide ukazuje jen matici a názvy kvadrantů*
+
+**4.61** Co je earned value?
+- A) Hodnota skutečně odvedené práce k danému okamžiku, vyjádřená v plánované ceně nebo pracnosti ✅
+- B) Skutečné náklady vynaložené na projekt k danému okamžiku
+
+*Slide 45 · doplněno: slide uvádí jen název*
+
+**4.62** Co je WBS (Work Breakdown Structure)?
+- A) Harmonogram projektu, který ukazuje návaznosti úkolů a nejdelší cestu projektem
+- B) Hierarchický rozpad práce projektu na menší úkoly, ze kterých se odvozuje plán ✅
+
+*Slides 45, 49 · doplněno: slidy ukazují jen název a ilustraci*
+
+**4.63** Jak má být PM (project manager) kompetentní v oblasti projektového řízení a řízené domény?
+- A) Musí zvládat nástroje projektového řízení a rozumět řízené doméně, aniž by se pouštěl do technických detailů ✅
+- B) Stačí mu zvládat nástroje projektového řízení, protože řízené doméně rozumí tým a technické detaily řeší on
+
+*Slide 29*
+
+**4.64** Co je coaching?
+- A) Předávání vlastních zkušeností a hotových rad zkušenějším kolegou
+- B) Vedení člověka k tomu, aby sám našel řešení a rozvinul své schopnosti ✅
+
+*Slide 51 · doplněno: slide uvádí jen název*
+
+**4.65** Co je mentoring?
+- A) Předávání zkušeností zkušenějším kolegou, který radí a sdílí vlastní zkušenosti ✅
+- B) Vedení člověka k tomu, aby sám našel řešení, bez hotových rad
+
+*Slide 51 · doplněno: slide uvádí jen název*
 
 ---
 
@@ -1837,6 +2209,114 @@ Soubor: `přednášky/05_ArchitectureDesign.pdf`
 
 *Slide 5 · doplněno: slide uvádí jen názvy pohledů*
 
+**5.82** Co doporučuje IEEE 1471 pro popis softwarové architektury?
+- A) Popsat architekturu z více pohledů, které odpovídají potřebám různých zainteresovaných stran ✅
+- B) Popsat architekturu jediným diagramem, který zachycuje všechny komponenty a jejich vazby
+
+*Slide 6 · doplněno: slide uvádí jen názvy pohledů*
+
+**5.83** Co je softwarová architektura?
+- A) Struktura systému a dokumentace popisující tuto strukturu pro zainteresované strany ✅
+- B) Návod, jak naprogramovat jednotlivé funkce systému včetně použitých návrhových vzorů
+
+*Slide 2*
+
+**5.84** Co je v ArchiMate business vrstva?
+- A) Vrstva produktů a služeb poskytovaných zákazníkům ✅
+- B) Vrstva aplikací a aplikačních komponent, které podporují procesy
+
+*Slide 9*
+
+**5.85** Co je v ArchiMate aplikační vrstva?
+- A) Vrstva infrastruktury, tedy uzlů, zařízení a systémového softwaru
+- B) Vrstva aplikací, tedy aplikačních komponent ✅
+
+*Slide 9*
+
+**5.86** Co je v ArchiMate technologická vrstva?
+- A) Vrstva infrastruktury, tedy uzlů, zařízení a systémového softwaru ✅
+- B) Vrstva produktů a služeb poskytovaných zákazníkům
+
+*Slide 9*
+
+**5.87** Co obsahuje prezentační vrstva v logické struktuře vícevrstvé aplikace?
+- A) Komponenty uživatelského rozhraní a komponenty procesu uživatelského rozhraní ✅
+- B) Komponenty pro přístup k datům a k externím datovým službám
+
+*Slide 14*
+
+**5.88** Co obsahuje aplikační vrstva v logické struktuře vícevrstvé aplikace?
+- A) Komponenty pro přístup k datům, uložené procedury a datové úložiště
+- B) Komponenty a entity aplikační logiky, rozhraní služeb a průřezové funkce ✅
+
+*Slide 14*
+
+**5.89** Co obsahuje datová vrstva v logické struktuře vícevrstvé aplikace?
+- A) Komponenty pro přístup k datům a externím službám, uložené procedury a datové úložiště ✅
+- B) Komponenty a entity aplikační logiky, rozhraní služeb a průřezové funkce
+
+*Slide 14*
+
+**5.90** Co je dekompozice (decomposition) v návrhu software?
+- A) Rozdělení složitého úkolu nebo systému na několik jednodušších částí ✅
+- B) Vynechání detailů a ponechání jen podstatných vlastností pojmu
+
+*Slide 27 · doplněno: slide uvádí jen název*
+
+**5.91** Co je abstrakce (abstraction) v návrhu software?
+- A) Rozdělení složitého úkolu nebo systému na několik jednodušších částí
+- B) Vynechání detailů a ponechání jen podstatných vlastností pojmu ✅
+
+*Slide 27 · doplněno: slide uvádí jen název*
+
+**5.92** Jaké jsou základy dobrého objektově orientovaného návrhu?
+- A) Dekompozice, abstrakce, vysoká soudržnost, volná provázanost a zapouzdření ✅
+- B) Dědičnost, polymorfismus, vysoká soudržnost, těsná provázanost a zapouzdření
+
+*Slide 27*
+
+**5.93** Co je volná provázanost (loose coupling)?
+- A) Stav, kdy modul co nejméně závisí na svém okolí ✅
+- B) Stav, kdy věci uvnitř modulu spolu věcně těsně souvisejí
+
+*Slide 30*
+
+**5.94** Co říká výrok „premature optimization is the root of all evil“?
+- A) Příliš brzká optimalizace bez změřeného problému škodí návrhu i čitelnosti kódu ✅
+- B) Výkon se má optimalizovat až po nasazení, aby vývoj nezpomalovaly testy výkonu
+
+*Slide 46 · doplněno: slide výrok jen cituje*
+
+**5.95** Co je Primitive Obsession?
+- A) Používání primitivních typů, např. String nebo int, místo vlastních typů pro pojmy z domény ✅
+- B) Nadměrné používání návrhových vzorů tam, kde by stačilo jednoduché řešení
+
+*Slides 69–72*
+
+**5.96** Co znamená „stringly typed“ kód?
+- A) Kód, který používá textové řetězce místo vhodných datových typů, např. pro čísla nebo složené objekty ✅
+- B) Kód v jazyce s dynamickým typováním, kde se typy kontrolují až za běhu
+
+*Slide 66*
+
+**5.97** Proč je nevhodné mít u metody příliš mnoho parametrů?
+- A) Metoda je nepřehledná a při volání se snadno zamění pořadí hodnot ✅
+- B) Volání takové metody znatelně zpomaluje program, protože se předává mnoho hodnot
+
+*Slide 68 · doplněno: slide uvádí jen nepřehlednost*
+
+**5.98** Jaké má být jméno parametru metody?
+- A) Popisuje, co parametr představuje v kontextu použití, např. sourceGraph a targetGraph ✅
+- B) Co nejkratší, např. g1 a g2, aby se hlavička metody vešla na jeden řádek
+
+*Slide 66*
+
+**5.99** Co říká Cheathamův „pozměňovací návrh“ ke Conwayovu zákonu?
+- A) Skupina N lidí napíše kompilátor COBOLu s N−1 průchody, protože jeden musí být manažer ✅
+- B) Skupina N lidí napíše kompilátor COBOLu s N průchody, protože každý vytvoří jeden
+
+*Slide 7*
+
 ---
 
 ## 06 Testování
@@ -2233,6 +2713,102 @@ Soubor: `přednášky/06_Testing.pdf`
 
 *Slide 14*
 
+**6.68** Co jsou testovací data (test data)?
+- A) Data speciálně určená k použití v rámci testovacího případu ✅
+- B) Kopie produkčních dat, ze kterých se při testu čerpají vstupy
+
+*Slide 10*
+
+**6.69** Co ověřuje výkonový (performance) test?
+- A) Že výpočty netrvají déle, než je požadováno, a systém obslouží stanovený počet uživatelů ✅
+- B) Že je systém odolný vůči vyčerpání paměti či disku nebo pádu části systému
+
+*Slide 22*
+
+**6.70** Co ověřuje zátěžový (stress) test?
+- A) Že výpočty netrvají déle, než je požadováno, a systém obslouží stanovený počet uživatelů
+- B) Že je systém robustní: odolá vyčerpání paměti či disku nebo pádu části systému ✅
+
+*Slide 22*
+
+**6.71** Co jsou funkční testy?
+- A) Testy ověřující, zda systém dělá, co by měl vzhledem k zadání ✅
+- B) Testy hodnotící, jak se systém chová, např. jeho použitelnost, bezpečnost a výkonnost
+
+*Slide 19*
+
+**6.72** Co jsou nefunkční testy?
+- A) Testy ověřující, zda systém dělá, co by měl vzhledem k zadání
+- B) Testy hodnotící nefunkční charakteristiky systému, tedy jak se systém chová ✅
+
+*Slide 19*
+
+**6.73** Co je pozitivní test?
+- A) Ověření, že funguje to, co fungovat má, při přípustných hodnotách a operacích ✅
+- B) Test, který skončil úspěšně, tedy bez nalezení defektu v testovaném SW
+
+*Slide 25*
+
+**6.74** Co jsou hraniční hodnoty v analýze hraničních hodnot?
+- A) Hodnoty ležící uprostřed třídy ekvivalence, které ji nejlépe zastupují
+- B) Minimální a maximální (první a poslední) hodnoty třídy ekvivalence ✅
+
+*Slide 27*
+
+**6.75** Co je odhadování chyb (error guessing)?
+- A) Technika, která předvídá výskyt chyb podle znalosti typických omylů vývojářů a dřívějších selhání aplikace ✅
+- B) Technika, která z historie projektů odhaduje počet chyb zbývajících po testování
+
+*Slide 31*
+
+**6.76** Co je testovací analýza?
+- A) Napsání testovacích scénářů z high-level zadání včetně potřebných testovacích dat
+- B) Analyzování zadání za účelem určení, co vše se bude testovat v rámci konkrétního požadavku ✅
+
+*Slide 15*
+
+**6.77** Co je testovací proces?
+- A) Postup určující, jak se bude testovat, aby se dosáhlo cíle, s využitím sady testovacích činností ✅
+- B) Soupis testovacích případů, které se postupně provádějí a jejichž výsledky se evidují
+
+*Slide 13*
+
+**6.78** Co je retest?
+- A) Opakování celé sady testů po změně, aby se ověřilo, že nic dalšího nepřestalo fungovat
+- B) Opakování testu, který odhalil chybu, po její opravě, aby se ověřilo, že chyba zmizela ✅
+
+*Slide 16 · doplněno: slide uvádí jen „retest opravy“*
+
+**6.79** Co je bug tracking (trouble ticketing)?
+- A) Evidence a sledování nalezených chyb od nahlášení po opravu na jednom místě ✅
+- B) Měření, kolik chyb vývojáři zavedou při psaní kódu, pro hodnocení jejich práce
+
+*Slide 41 · doplněno: slide uvádí jen název*
+
+**6.80** Lze otestovat všechny varianty vstupních podmínek?
+- A) Ne, otestovat všechny varianty je kromě triviálních případů nemožné, proto se vybírají vhodné techniky a priority ✅
+- B) Ano, při dostatečném počtu testovacích případů a čase lze ověřit všechny varianty
+
+*Slide 6 · doplněno: slide jen klade otázku*
+
+**6.81** Je vhodné testovat stále nad stejnými daty?
+- A) Ano, stejná data zajistí opakovatelnost, a proto je lepší je neměnit
+- B) Ne, stejné testy nad stejnými daty časem přestanou nacházet nové chyby, proto se obměňují ✅
+
+*Slide 6 · doplněno: slide jen klade otázku*
+
+**6.82** Je testování kreativní a náročná práce?
+- A) Ano, vyžaduje kreativitu, znalost systému a promyšlený výběr testů ✅
+- B) Ne, jde o mechanické opakování předem daných kroků bez potřeby zkušeností
+
+*Slide 6 · doplněno: slide jen klade otázku*
+
+**6.83** Kdy má automatizace testů často smysl?
+- A) U akceptačních testů a průzkumného testování, kde se testy často mění
+- B) U smoke, stress a performance testování, kde se testy opakují a vyplatí se ✅
+
+*Slide 49*
+
 ---
 
 ## 08 Jak efektivně testovat internetové bankovnictví
@@ -2372,6 +2948,78 @@ Případová studie testování internetového bankovnictví (IB) České spoři
 - B) Dry Run, SIT (systémové integrační testy) 1 a 2, integrační testy, Core test, regresní testy a Core test final
 
 *Slide 13*
+
+**8.23** Jak se v případové studii IB (internetové bankovnictví) změnil počet lidí v testovacím týmu?
+- A) Z 33 lidí na 10–15 lidí ✅
+- B) Z 10–15 lidí na 33 lidí
+
+*Slide 38*
+
+**8.24** Které hlavní role má testovací tým v případové studii IB (internetové bankovnictví)?
+- A) Test architekt, test koordinátor a test analytik
+- B) Test manager, test lead a test analytik nebo tester ✅
+
+*Slide 38*
+
+**8.25** Co dělá test manager?
+- A) Řídí testování na úrovni celého projektu: plán, zdroje, rozpočet a komunikaci s vedením ✅
+- B) Vede skupinu testerů, přiděluje jim úkoly a hlídá postup testů v dané oblasti
+
+*Slide 38 · doplněno: slide uvádí jen názvy rolí*
+
+**8.26** Co dělá test lead?
+- A) Řídí testování na úrovni celého projektu: plán, zdroje, rozpočet a komunikaci s vedením
+- B) Vede skupinu testerů, přiděluje jim úkoly a hlídá postup testů v dané oblasti ✅
+
+*Slide 38 · doplněno: slide uvádí jen názvy rolí*
+
+**8.27** Co dělá test analytik (tester)?
+- A) Analyzuje zadání, navrhuje a píše testy, spouští je a hlásí chyby ✅
+- B) Vede skupinu testerů, přiděluje jim úkoly a hlídá postup testů v dané oblasti
+
+*Slide 38 · doplněno: slide uvádí jen názvy rolí*
+
+**8.28** Co je asistovaná akceptace?
+- A) Akceptační testování zadavatelem, při kterém mu tým testerů pomáhá a vysvětluje chování systému ✅
+- B) Automatizované akceptační testy, které se spouštějí bez zásahu testera
+
+*Slide 10 · doplněno: slide uvádí jen název činnosti*
+
+**8.29** Jaké výhody měla automatizace testů v případové studii IB (internetové bankovnictví)?
+- A) Odstranění potřeby testovacích prostředí a nižší pracnost údržby testů
+- B) Odstranění rutiny, násobně rychlejší exekuce a zápis výsledků přímo do HP ALM včetně screenů ✅
+
+*Slide 42*
+
+**8.30** Jaké nástroje se používaly pro automatizaci testů v případové studii IB (internetové bankovnictví)?
+- A) Původně HP UFT/QTP s VBScriptem, poté Selenium ✅
+- B) Původně Selenium, poté HP UFT/QTP s VBScriptem
+
+*Slide 42*
+
+**8.31** Jaké informace o chování aplikace byly v případové studii IB (internetové bankovnictví) uloženy v Enterprise Architectu?
+- A) Zdrojový kód, build skripty, konfigurace prostředí a testovací data
+- B) Analýza a technický design, activity diagramy, obrazovky a flow obrazovek ✅
+
+*Slides 24–28*
+
+**8.32** Jakou architekturu má IB (internetové bankovnictví) z pohledu testování?
+- A) Čtyřvrstvá architektura, jejíž druhá vrstva je společná pro více frontendů ✅
+- B) Třívrstvá architektura, v níž má každý frontend vlastní druhou vrstvu
+
+*Slide 8*
+
+**8.33** Co je S24 v případové studii internetového bankovnictví České spořitelny?
+- A) Business 24, internetové bankovnictví pro firemní klienty
+- B) Servis 24, internetové bankovnictví pro občany, které už bylo ukončeno ✅
+
+*Slide 4 · doplněno: slide uvádí jen název a „RIP“*
+
+**8.34** Co je B24 v případové studii internetového bankovnictví České spořitelny?
+- A) Business 24, internetové bankovnictví pro firemní klienty ✅
+- B) Servis 24, internetové bankovnictví pro občany, které už bylo ukončeno
+
+*Slide 5 · doplněno: slide uvádí jen název*
 
 ---
 
@@ -2558,6 +3206,54 @@ Soubor: `přednášky/09_Maintenance.pdf`
 - B) Do korektivní údržby, která opravuje chyby zjištěné v provozu ✅
 
 *Slide 4*
+
+**9.34** Co je podle ukázkové rámcové smlouvy priorita 3?
+- A) Ostatní problémy mimo priority 1 a 2, s reakční dobou během prvního pracovního dne po nahlášení ✅
+- B) Významná část aplikace nefunguje, ale existuje náhradní řešení, s reakční dobou 2 hodiny
+
+*Slide 32*
+
+**9.35** Co je technická podpora?
+- A) Záruční oprava vad dodaného systému po dobu stanovenou smlouvou
+- B) Služba zajišťující pomoc uživatelům a řešení hlášených chyb ✅
+
+*Slide 25*
+
+**9.36** K čemu slouží měření v údržbě?
+- A) K řízení ekonomiky údržby a jako podklad pro servisní smlouvu na další roky ✅
+- B) K hodnocení výkonu jednotlivých vývojářů při ročním hodnocení
+
+*Slide 9*
+
+**9.37** Co je potřeba pro provádění údržby?
+- A) Tým, licence vývojových nástrojů, zdrojový kód od autorů a smlouva s původním dodavatelem
+- B) Tým, konfigurační řízení, sledování změn a chyb, prostředí, zálohování, automatické akce a přístupy ✅
+
+*Slide 6*
+
+**9.38** Co obnáší údržba akceschopného týmu?
+- A) Dostatek práce, profesní růst členů, řešení technického dluhu a rozumné pracovní prostředí ✅
+- B) Pravidelnou výměnu členů, aby se vyhnuli rutině, a postupné snižování počtu lidí
+
+*Slide 22*
+
+**9.39** Co dělat, když není budget ani množství požadavků na samostatný tým údržby?
+- A) Snížit počet členů pod čtyři a zvýšit jejich vytížení
+- B) Postavit tým na údržbu více systémů dohromady ✅
+
+*Slide 21*
+
+**9.40** Co je pohotovost v rámcové smlouvě o údržbě?
+- A) Služba držená v pracovní dny kvalifikovaným zaměstnancem se znalostí prostředí s danou reakční dobou ✅
+- B) Nepřetržitá dostupnost libovolného vývojáře dodavatele i mimo pracovní dny
+
+*Slide 30*
+
+**9.41** Jaké jsou zásadní otázky dokumentace v údržbě?
+- A) Jazyk, formát souborů a licence dokumentace
+- B) Forma, množství s uspořádáním a orientací a ekonomie tvorby, údržby a používání ✅
+
+*Slide 10*
 
 ---
 
@@ -2805,6 +3501,84 @@ Soubor: `přednášky/10_ReleaseMngm.pdf`
 
 *Slide 7 · doplněno: slide uvádí jen „Cloud (SaaS, PaaS, …)“*
 
+**10.43** Co je release (build)?
+- A) Dokument s popisem instalace a změn, který se předává provozu spolu s dodávkou
+- B) Sestavená a otestovaná verze software připravená k předání nebo nasazení ✅
+
+*Slide 13 · doplněno: slide uvádí jen název*
+
+**10.44** Co je oprava buildu (patch)?
+- A) Malá dodávka, která opravuje chybu v existující verzi, bez nasazení celé nové verze ✅
+- B) Celá nová verze software, která nahrazuje předchozí build
+
+*Slide 13 · doplněno: slide uvádí jen název*
+
+**10.45** Co musí plán release postihnout minimálně?
+- A) Rozpočet projektu, složení týmu, výběr technologií a harmonogram sprintů
+- B) Celkový proces, klíčové milníky, dopady na okolní systémy a prerekvizity i kvalitativní nároky ✅
+
+*Slide 12*
+
+**10.46** Co je daily build?
+- A) Každodenní automatické sestavení aplikace z aktuálního kódu a jeho základní ověření ✅
+- B) Denní nasazení nové verze do produkce pro všechny uživatele
+
+*Slide 19 · doplněno: slide uvádí jen název*
+
+**10.47** Co je provisioning v DevOps?
+- A) Správa verzí zdrojového kódu a jeho změn mezi vývojáři
+- B) Automatické zřízení a připravení prostředí (servery, sítě, závislosti) podle popisu ✅
+
+*Slide 20 · doplněno: slide uvádí jen název*
+
+**10.48** Co je configuration management v DevOps?
+- A) Správa a automatizované nasazování konfigurace systémů, aby byla konzistentní a opakovatelná ✅
+- B) Evidence změn požadavků a jejich schvalování v procesu řízení změn
+
+*Slide 20 · doplněno: slide uvádí jen název*
+
+**10.49** Co je build automation?
+- A) Automatizace nasazení aplikace na všechna prostředí jedním kliknutím
+- B) Automatizace sestavení aplikace ze zdrojového kódu včetně závislostí, např. nástrojem Maven ✅
+
+*Slide 20 · doplněno: slide uvádí jen název*
+
+**10.50** Co je statická analýza kódu?
+- A) Automatická kontrola zdrojového kódu bez jeho spuštění, např. na chyby a porušení pravidel ✅
+- B) Měření výkonu aplikace při pevně daném počtu uživatelů
+
+*Slide 20 · doplněno: slide uvádí jen název*
+
+**10.51** Co je monolit?
+- A) Sada malých nezávislých služeb, které se nasazují samostatně
+- B) Aplikace nasazovaná jako jeden celek, ve kterém jsou všechny části propojené ✅
+
+*Slide 24 · doplněno: slide uvádí jen název*
+
+**10.52** Co jsou mikroslužby (microservices)?
+- A) Sada malých nezávislých služeb, které se nasazují samostatně ✅
+- B) Aplikace nasazovaná jako jeden celek, ve kterém jsou všechny části propojené
+
+*Slide 25 · doplněno: slide uvádí jen název*
+
+**10.53** Co znamená self-service v souvislosti s DevOps?
+- A) Uživatelé aplikace si sami opravují chyby bez podpory dodavatele
+- B) Tým si prostředí a nasazení zajišťuje sám bez čekání na jiná oddělení ✅
+
+*Slide 22 · doplněno: slide uvádí jen název*
+
+**10.54** Proč rozšířit aplikaci o monitoring z pohledu business?
+- A) Nahradí testování, protože chyby se zjistí z chování uživatelů
+- B) Odhalí chyby aplikace i chybná byznysová rozhodnutí a data lze využít v Data Science ✅
+
+*Slide 29*
+
+**10.55** Co je GitHub Flow?
+- A) Jednoduchý postup práce s větvemi: feature větev, pull request, review, merge do hlavní větve a nasazení ✅
+- B) Postup, v němž se vývoj vede v jedné větvi a verze se označují štítky podle release
+
+*Slide 37 · doplněno: slide ukazuje jen ilustraci*
+
 ---
 
 ## 11 Dokumentace, konfigurační řízení
@@ -3021,6 +3795,84 @@ Soubor: `přednášky/11_DocumentationConfigurationManagement.pdf`
 
 *Slide 10*
 
+**11.36** Co jsou schedules v procesní dokumentaci?
+- A) Plány a odhady používané k odhadům a řízení softwarového procesu ✅
+- B) Přehledy o užívání prostředků během vývoje, např. dosažená pracnost a plnění termínů
+
+*Slide 8*
+
+**11.37** Co jsou reports (zprávy) v procesní dokumentaci?
+- A) Plány a odhady používané k odhadům a řízení softwarového procesu
+- B) Přehledy o užívání prostředků během vývoje, např. dosažená pracnost a plnění termínů ✅
+
+*Slide 8*
+
+**11.38** Co jsou working papers (pracovní dokumenty) v procesní dokumentaci?
+- A) Dokumenty, které bývají hlavním komunikačním prostředkem mezi týmem a vedením a rychle zastarávají ✅
+- B) Přehledy o užívání prostředků během vývoje, např. dosažená pracnost a plnění termínů
+
+*Slide 8*
+
+**11.39** Co potřebují zkušení uživatelé?
+- A) Screenshoty, detailní postupy a typické případy užití
+- B) Seznam funkcí a jejich popis ✅
+
+*Slide 11*
+
+**11.40** Co by měla obsahovat struktura dokumentu?
+- A) Identifikaci projektu a dokumentu, autora a schvalovatele, verzi s historií, distribuční seznam a stupeň důvěrnosti ✅
+- B) Datum vzniku, jméno vedoucího projektu, počet stran a seznam použitých nástrojů
+
+*Slide 17*
+
+**11.41** Co je softwarový produkt?
+- A) Libovolný program, který tým vytvořil, bez související dokumentace a dat
+- B) Úplný soubor programů, postupů, související dokumentace a dat určený k dodání uživateli ✅
+
+*Slide 31*
+
+**11.42** Je konfigurační řízení totéž co konfigurace systému?
+- A) Ne, řídí softwarové položky a jejich verze, ne nutně nastavení systému ✅
+- B) Ano, jde o správu parametrů a nastavení systému na všech prostředích
+
+*Slide 32*
+
+**11.43** Co znamená zvýšení MINOR verze v sémantickém verzování?
+- A) Nekompatibilní změnu API (Application Programming Interface), kterou musí převzít i závislé systémy
+- B) Novou zpětně kompatibilní funkci ✅
+
+*Slide 34 · doplněno: slide jen odkazuje na semver.org*
+
+**11.44** Co znamená zvýšení PATCH verze v sémantickém verzování?
+- A) Zpětně kompatibilní opravu chyby ✅
+- B) Novou zpětně kompatibilní funkci
+
+*Slide 34 · doplněno: slide jen odkazuje na semver.org*
+
+**11.45** Co je ITIL?
+- A) Norma pro certifikaci kvality softwarových produktů
+- B) Soubor osvědčených postupů pro řízení IT služeb ✅
+
+*Slide 36 · doplněno: slide uvádí jen název „ITIL / ITSM“*
+
+**11.46** Co musí obsahovat definovaný proces řízení změn?
+- A) Odpovědnosti, přechodové stavy změny a vazbu na zadání a na kontrolu verzí ✅
+- B) Schvalovatele změn, termín nasazení a archiv zápisů ze schůzek
+
+*Slide 41*
+
+**11.47** Proč je v konfiguračním řízení důležité rozlišovat typy SW položek?
+- A) Všechny položky se verzují stejným způsobem, takže stačí jeden postup a jeden nástroj bez rozlišení typů
+- B) Různé položky (programy, data, schémata, dokumentace) mají různý vývojový cyklus, proto je třeba promyslet, co a jak verzovat ✅
+
+*Slide 49*
+
+**11.48** Proč používat nástroje pro konfigurační řízení?
+- A) Ušetří čas a peníze a zpřehlední a zjednoduší konfigurační řízení ✅
+- B) Nahradí potřebu definovaného procesu, protože pravidla vynutí sám nástroj
+
+*Slide 50*
+
 ---
 
 ## 12 Teamleading
@@ -3194,4 +4046,82 @@ Soubor: `přednášky/12_Teamleading.pdf`
 - B) ID, popis rizika, kategorie, nahlašovatel, pravděpodobnost, náklady na dopad, priorita, mitigace, stav, datum uzavření a poučení z rizika
 
 *Slide 27*
+
+**12.31** Co je TL (team leader)?
+- A) Vedoucí malého týmu (do 7 lidí), který se přímo účastní projektových činností a zná projekt do detailu ✅
+- B) Vedoucí celého projektu, který řídí rozpočet a komunikaci se zákazníkem, ale do vývoje nezasahuje
+
+*Slides 3, 12 · doplněno: slidy TL nedefinují*
+
+**12.32** Co je favour při práci s rozsahem projektu?
+- A) Změnový požadavek formálně schválený zadavatelem s úpravou ceny a termínu
+- B) Drobná úprava nad rámec rozsahu provedená jako laskavost zákazníkovi bez změnového řízení ✅
+
+*Slide 24 · doplněno: slide uvádí jen „CR vs Favour“*
+
+**12.33** Co je riziko v projektovém řízení?
+- A) Ohrožení projektu, ceny, termínu, kvality nebo business case, které může nastat ✅
+- B) Problém, který už nastal a ohrožuje plnění cílů projektu
+
+*Slide 26*
+
+**12.34** Čím se liší riziko a issue?
+- A) Riziko už nastalo a řeší se; issue je možný problém, který teprve může nastat
+- B) Riziko je možný problém, který teprve může nastat; issue už nastal a řeší se ✅
+
+*Slide 26 · doplněno: slide uvádí jen „Riziko x Issue“*
+
+**12.35** Co je burndown report?
+- A) Graf zbývající práce v čase porovnávaný s ideálním průběhem jejího ubývání ✅
+- B) Graf počtu nalezených chyb v čase porovnávaný s plánovaným počtem
+
+*Slide 33 · doplněno: slide uvádí jen název*
+
+**12.36** Co je resolution time?
+- A) Doba od nahlášení problému do předání první informace o stavu řešení
+- B) Doba od nahlášení problému do jeho vyřešení ✅
+
+*Slide 34 · doplněno: slide uvádí jen název*
+
+**12.37** Co je status report?
+- A) Pravidelný přehled stavu projektu pro vedení nebo zákazníka: postup, rizika, problémy a další kroky ✅
+- B) Záznam odpracovaných hodin jednotlivých členů týmu za sledované období
+
+*Slide 37 · doplněno: slide ukazuje jen ukázku*
+
+**12.38** Co je protestovanost?
+- A) Podíl testů, které skončily chybou, z provedených testů
+- B) Podíl plánovaného testování, který už byl proveden ✅
+
+*Slide 36 · doplněno: slide pojem nedefinuje*
+
+**12.39** Co říká teorém plavajícího osla?
+- A) Člověk si nemá nechat naložit víc práce, než unese, jinak se přetíží a „utopí“ ✅
+- B) Nejlepší technik se má stát vedoucím, protože unese nejvíc práce celého týmu
+
+*Slide 39 · doplněno: slide uvádí jen název teorému*
+
+**12.40** Která základní pravidla platí pro tvorbu WBS (Work Breakdown Structure)?
+- A) Pravidlo 100 %, nepřekrývání obsahu úloh, plánování činností (ne vstupů) a úroveň detailu
+- B) Pravidlo 100 %, nepřekrývání obsahu úloh, plánování vstupů (ne činností) a úroveň detailu ✅
+
+*Slide 17*
+
+**12.41** Co říká u WBS (Work Breakdown Structure) pravidlo o nepřekrývání obsahu úloh?
+- A) Tatáž práce není ve dvou úlohách ✅
+- B) Úlohy se časově nepřekrývají, takže neběží souběžně
+
+*Slide 17 · doplněno: slide uvádí jen větu „Obsah úloh se nepřekrývá“*
+
+**12.42** Co je plán zdrojů?
+- A) Seznam úloh WBS (Work Breakdown Structure) s odhadem pracnosti a pořadím jejich provedení
+- B) Rozvrh kapacit lidí vůči WBS (Work Breakdown Structure), odhadu, harmonogramu a milníkům, ze kterého je vidět, zda se projekt stihne ✅
+
+*Slides 22–23 · doplněno: slidy uvádějí jen otázky*
+
+**12.43** Co je milník (milestone) v projektu?
+- A) Klíčový bod projektu, např. dodání nebo schválení významného výstupu ✅
+- B) Úloha na nejnižší úrovni WBS (Work Breakdown Structure) s odhadem do 16 hodin
+
+*Slide 23 · doplněno: slide uvádí jen slovo „milníky“*
 
